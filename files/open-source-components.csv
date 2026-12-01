@@ -1,0 +1,1178 @@
+component,package,version,license,url,direct
+Mobile and web app (Flutter),_flutterfire_internals,1.3.75,BSD-3-Clause,https://pub.dev/packages/_flutterfire_internals,no
+Mobile and web app (Flutter),ansicolor,2.0.3,Apache-2.0,https://pub.dev/packages/ansicolor,no
+Mobile and web app (Flutter),app_links,6.4.1,Apache-2.0,https://pub.dev/packages/app_links,yes
+Mobile and web app (Flutter),app_links_linux,1.0.3,Apache-2.0,https://pub.dev/packages/app_links_linux,no
+Mobile and web app (Flutter),app_links_platform_interface,2.0.2,Apache-2.0,https://pub.dev/packages/app_links_platform_interface,no
+Mobile and web app (Flutter),app_links_web,1.0.4,Apache-2.0,https://pub.dev/packages/app_links_web,no
+Mobile and web app (Flutter),archive,4.0.9,MIT,https://pub.dev/packages/archive,yes
+Mobile and web app (Flutter),args,2.7.0,BSD-3-Clause,https://pub.dev/packages/args,no
+Mobile and web app (Flutter),async,2.13.1,BSD-3-Clause,https://pub.dev/packages/async,no
+Mobile and web app (Flutter),barcode,2.2.9,Apache-2.0,https://pub.dev/packages/barcode,no
+Mobile and web app (Flutter),bidi,2.0.13,MIT,https://pub.dev/packages/bidi,no
+Mobile and web app (Flutter),bloc,8.1.4,MIT,https://pub.dev/packages/bloc,no
+Mobile and web app (Flutter),boolean_selector,2.1.2,BSD-3-Clause,https://pub.dev/packages/boolean_selector,no
+Mobile and web app (Flutter),camerawesome,2.5.0,MIT,https://pub.dev/packages/camerawesome,yes
+Mobile and web app (Flutter),carousel_slider,5.1.2,MIT,https://pub.dev/packages/carousel_slider,no
+Mobile and web app (Flutter),characters,1.4.1,BSD-3-Clause,https://pub.dev/packages/characters,no
+Mobile and web app (Flutter),chopper,8.4.0,MIT,https://pub.dev/packages/chopper,no
+Mobile and web app (Flutter),chucker_flutter,1.9.2,MIT,https://pub.dev/packages/chucker_flutter,yes
+Mobile and web app (Flutter),clock,1.1.2,Apache-2.0,https://pub.dev/packages/clock,no
+Mobile and web app (Flutter),collection,1.19.1,BSD-3-Clause,https://pub.dev/packages/collection,no
+Mobile and web app (Flutter),colorfilter_generator,0.0.8,MIT,https://pub.dev/packages/colorfilter_generator,no
+Mobile and web app (Flutter),connectivity_plus,6.1.5,BSD-3-Clause,https://pub.dev/packages/connectivity_plus,yes
+Mobile and web app (Flutter),connectivity_plus_platform_interface,2.1.0,BSD-3-Clause,https://pub.dev/packages/connectivity_plus_platform_interface,no
+Mobile and web app (Flutter),convert,3.1.2,BSD-3-Clause,https://pub.dev/packages/convert,no
+Mobile and web app (Flutter),cross_file,0.3.5+2,BSD-3-Clause,https://pub.dev/packages/cross_file,no
+Mobile and web app (Flutter),crypto,3.0.7,BSD-3-Clause,https://pub.dev/packages/crypto,no
+Mobile and web app (Flutter),csslib,1.0.2,BSD-3-Clause,https://pub.dev/packages/csslib,no
+Mobile and web app (Flutter),cupertino_icons,1.0.9,MIT,https://pub.dev/packages/cupertino_icons,yes
+Mobile and web app (Flutter),dart_pubspec_licenses,3.0.12,MIT,https://pub.dev/packages/dart_pubspec_licenses,no
+Mobile and web app (Flutter),dart_webrtc,1.8.1,MIT,https://pub.dev/packages/dart_webrtc,no
+Mobile and web app (Flutter),dbus,0.7.12,MPL-2.0,https://pub.dev/packages/dbus,no
+Mobile and web app (Flutter),desktop_drop,0.8.4,Apache-2.0,https://pub.dev/packages/desktop_drop,yes
+Mobile and web app (Flutter),device_info_plus,10.1.2,BSD-3-Clause,https://pub.dev/packages/device_info_plus,yes
+Mobile and web app (Flutter),device_info_plus_platform_interface,7.0.3,BSD-3-Clause,https://pub.dev/packages/device_info_plus_platform_interface,no
+Mobile and web app (Flutter),dio,5.9.2,MIT,https://pub.dev/packages/dio,yes
+Mobile and web app (Flutter),dio_web_adapter,2.1.2,MIT,https://pub.dev/packages/dio_web_adapter,no
+Mobile and web app (Flutter),equatable,2.0.8,MIT,https://pub.dev/packages/equatable,yes
+Mobile and web app (Flutter),ffi,2.2.0,BSD-3-Clause,https://pub.dev/packages/ffi,no
+Mobile and web app (Flutter),file,7.0.1,BSD-3-Clause,https://pub.dev/packages/file,no
+Mobile and web app (Flutter),file_picker,10.3.10,MIT,https://pub.dev/packages/file_picker,yes
+Mobile and web app (Flutter),file_selector_linux,0.9.4,BSD-3-Clause,https://pub.dev/packages/file_selector_linux,no
+Mobile and web app (Flutter),file_selector_macos,0.9.5,BSD-3-Clause,https://pub.dev/packages/file_selector_macos,no
+Mobile and web app (Flutter),file_selector_platform_interface,2.7.0,BSD-3-Clause,https://pub.dev/packages/file_selector_platform_interface,no
+Mobile and web app (Flutter),file_selector_windows,0.9.3+5,BSD-3-Clause,https://pub.dev/packages/file_selector_windows,no
+Mobile and web app (Flutter),firebase_core,4.12.1,BSD-3-Clause,https://pub.dev/packages/firebase_core,yes
+Mobile and web app (Flutter),firebase_core_platform_interface,8.0.0,BSD-3-Clause,https://pub.dev/packages/firebase_core_platform_interface,no
+Mobile and web app (Flutter),firebase_core_web,3.9.1,BSD-3-Clause,https://pub.dev/packages/firebase_core_web,no
+Mobile and web app (Flutter),firebase_messaging,16.4.3,BSD-3-Clause,https://pub.dev/packages/firebase_messaging,yes
+Mobile and web app (Flutter),firebase_messaging_platform_interface,4.9.2,BSD-3-Clause,https://pub.dev/packages/firebase_messaging_platform_interface,no
+Mobile and web app (Flutter),firebase_messaging_web,4.2.3,BSD-3-Clause,https://pub.dev/packages/firebase_messaging_web,no
+Mobile and web app (Flutter),firebase_remote_config,6.5.5,BSD-3-Clause,https://pub.dev/packages/firebase_remote_config,yes
+Mobile and web app (Flutter),firebase_remote_config_platform_interface,3.0.5,BSD-3-Clause,https://pub.dev/packages/firebase_remote_config_platform_interface,no
+Mobile and web app (Flutter),firebase_remote_config_web,1.10.12,BSD-3-Clause,https://pub.dev/packages/firebase_remote_config_web,no
+Mobile and web app (Flutter),fixnum,1.1.1,BSD-3-Clause,https://pub.dev/packages/fixnum,no
+Mobile and web app (Flutter),flutter,SDK,"Flutter SDK, BSD-3-Clause",https://github.com/flutter/flutter,yes
+Mobile and web app (Flutter),flutter_bloc,8.1.6,MIT,https://pub.dev/packages/flutter_bloc,yes
+Mobile and web app (Flutter),flutter_colorpicker,1.1.0,MIT,https://pub.dev/packages/flutter_colorpicker,yes
+Mobile and web app (Flutter),flutter_dotenv,5.2.1,MIT,https://pub.dev/packages/flutter_dotenv,yes
+Mobile and web app (Flutter),flutter_image_compress,2.5.1,MIT,https://pub.dev/packages/flutter_image_compress,yes
+Mobile and web app (Flutter),flutter_image_compress_common,1.1.1,MIT,https://pub.dev/packages/flutter_image_compress_common,no
+Mobile and web app (Flutter),flutter_image_compress_macos,1.1.0,MIT,https://pub.dev/packages/flutter_image_compress_macos,no
+Mobile and web app (Flutter),flutter_image_compress_ohos,0.0.3+1,MIT,https://pub.dev/packages/flutter_image_compress_ohos,no
+Mobile and web app (Flutter),flutter_image_compress_platform_interface,1.1.0,MIT,https://pub.dev/packages/flutter_image_compress_platform_interface,no
+Mobile and web app (Flutter),flutter_image_compress_web,0.1.5+1,MIT,https://pub.dev/packages/flutter_image_compress_web,no
+Mobile and web app (Flutter),flutter_local_notifications,20.1.0,BSD-3-Clause,https://pub.dev/packages/flutter_local_notifications,yes
+Mobile and web app (Flutter),flutter_local_notifications_linux,7.0.0,BSD-3-Clause,https://pub.dev/packages/flutter_local_notifications_linux,no
+Mobile and web app (Flutter),flutter_local_notifications_platform_interface,10.0.0,BSD-3-Clause,https://pub.dev/packages/flutter_local_notifications_platform_interface,no
+Mobile and web app (Flutter),flutter_local_notifications_windows,2.0.1,BSD-3-Clause,https://pub.dev/packages/flutter_local_notifications_windows,no
+Mobile and web app (Flutter),flutter_localizations,SDK,"Flutter SDK, BSD-3-Clause",https://github.com/flutter/flutter,yes
+Mobile and web app (Flutter),flutter_markdown_plus,1.0.12,BSD-3-Clause,https://pub.dev/packages/flutter_markdown_plus,yes
+Mobile and web app (Flutter),flutter_plugin_android_lifecycle,2.0.34,BSD-3-Clause,https://pub.dev/packages/flutter_plugin_android_lifecycle,no
+Mobile and web app (Flutter),flutter_secure_storage,9.2.4,BSD-3-Clause,https://pub.dev/packages/flutter_secure_storage,yes
+Mobile and web app (Flutter),flutter_secure_storage_linux,1.2.3,BSD-3-Clause,https://pub.dev/packages/flutter_secure_storage_linux,no
+Mobile and web app (Flutter),flutter_secure_storage_macos,3.1.3,BSD-3-Clause,https://pub.dev/packages/flutter_secure_storage_macos,no
+Mobile and web app (Flutter),flutter_secure_storage_platform_interface,1.1.2,BSD-3-Clause,https://pub.dev/packages/flutter_secure_storage_platform_interface,no
+Mobile and web app (Flutter),flutter_secure_storage_web,1.2.1,BSD-3-Clause,https://pub.dev/packages/flutter_secure_storage_web,no
+Mobile and web app (Flutter),flutter_secure_storage_windows,3.1.2,BSD-3-Clause,https://pub.dev/packages/flutter_secure_storage_windows,no
+Mobile and web app (Flutter),flutter_svg,2.3.0,MIT,https://pub.dev/packages/flutter_svg,yes
+Mobile and web app (Flutter),flutter_tts,3.8.5,MIT,https://pub.dev/packages/flutter_tts,yes
+Mobile and web app (Flutter),flutter_web_plugins,SDK,"Flutter SDK, BSD-3-Clause",https://github.com/flutter/flutter,yes
+Mobile and web app (Flutter),flutter_webrtc,0.12.12+hotfix.1,MIT,https://pub.dev/packages/flutter_webrtc,no
+Mobile and web app (Flutter),freerasp,8.2.2,MIT,https://pub.dev/packages/freerasp,yes
+Mobile and web app (Flutter),geolocator,13.0.4,MIT,https://pub.dev/packages/geolocator,yes
+Mobile and web app (Flutter),geolocator_android,4.6.2,MIT,https://pub.dev/packages/geolocator_android,no
+Mobile and web app (Flutter),geolocator_apple,2.3.13,MIT,https://pub.dev/packages/geolocator_apple,no
+Mobile and web app (Flutter),geolocator_platform_interface,4.2.6,MIT,https://pub.dev/packages/geolocator_platform_interface,no
+Mobile and web app (Flutter),geolocator_web,4.1.3,MIT,https://pub.dev/packages/geolocator_web,no
+Mobile and web app (Flutter),geolocator_windows,0.2.5,MIT,https://pub.dev/packages/geolocator_windows,no
+Mobile and web app (Flutter),go_router,14.8.1,BSD-3-Clause,https://pub.dev/packages/go_router,yes
+Mobile and web app (Flutter),google_fonts,6.3.3,BSD-3-Clause,https://pub.dev/packages/google_fonts,yes
+Mobile and web app (Flutter),gtk,2.2.0,MPL-2.0,https://pub.dev/packages/gtk,no
+Mobile and web app (Flutter),hive,2.2.3,Apache-2.0,https://pub.dev/packages/hive,no
+Mobile and web app (Flutter),hive_flutter,1.1.0,Apache-2.0,https://pub.dev/packages/hive_flutter,yes
+Mobile and web app (Flutter),html,0.15.6,MIT,https://pub.dev/packages/html,no
+Mobile and web app (Flutter),http,1.6.0,BSD-3-Clause,https://pub.dev/packages/http,no
+Mobile and web app (Flutter),http_parser,4.1.2,BSD-3-Clause,https://pub.dev/packages/http_parser,yes
+Mobile and web app (Flutter),image,4.8.0,MIT,https://pub.dev/packages/image,no
+Mobile and web app (Flutter),image_picker,1.2.2,Apache-2.0,https://pub.dev/packages/image_picker,yes
+Mobile and web app (Flutter),image_picker_android,0.8.13+17,Apache-2.0,https://pub.dev/packages/image_picker_android,no
+Mobile and web app (Flutter),image_picker_for_web,3.1.1,BSD-3-Clause,https://pub.dev/packages/image_picker_for_web,no
+Mobile and web app (Flutter),image_picker_ios,0.8.13+3,Apache-2.0,https://pub.dev/packages/image_picker_ios,no
+Mobile and web app (Flutter),image_picker_linux,0.2.2,BSD-3-Clause,https://pub.dev/packages/image_picker_linux,no
+Mobile and web app (Flutter),image_picker_macos,0.2.2+1,BSD-3-Clause,https://pub.dev/packages/image_picker_macos,no
+Mobile and web app (Flutter),image_picker_platform_interface,2.11.1,BSD-3-Clause,https://pub.dev/packages/image_picker_platform_interface,no
+Mobile and web app (Flutter),image_picker_windows,0.2.2,BSD-3-Clause,https://pub.dev/packages/image_picker_windows,no
+Mobile and web app (Flutter),intl,0.20.2,BSD-3-Clause,https://pub.dev/packages/intl,yes
+Mobile and web app (Flutter),jni,0.14.2,BSD-3-Clause,https://pub.dev/packages/jni,no
+Mobile and web app (Flutter),js,0.6.7,BSD-3-Clause,https://pub.dev/packages/js,no
+Mobile and web app (Flutter),json_annotation,4.12.0,BSD-3-Clause,https://pub.dev/packages/json_annotation,no
+Mobile and web app (Flutter),leak_tracker,11.0.2,BSD-3-Clause,https://pub.dev/packages/leak_tracker,no
+Mobile and web app (Flutter),leak_tracker_flutter_testing,3.0.10,BSD-3-Clause,https://pub.dev/packages/leak_tracker_flutter_testing,no
+Mobile and web app (Flutter),leak_tracker_testing,3.0.2,BSD-3-Clause,https://pub.dev/packages/leak_tracker_testing,no
+Mobile and web app (Flutter),lints,5.1.1,BSD-3-Clause,https://pub.dev/packages/lints,no
+Mobile and web app (Flutter),livekit_client,2.3.1+hotfix.1,Apache-2.0,https://pub.dev/packages/livekit_client,yes
+Mobile and web app (Flutter),logger,2.7.0,MIT,https://pub.dev/packages/logger,yes
+Mobile and web app (Flutter),logging,1.3.0,BSD-3-Clause,https://pub.dev/packages/logging,no
+Mobile and web app (Flutter),lottie,3.3.3,MIT,https://pub.dev/packages/lottie,yes
+Mobile and web app (Flutter),markdown,7.3.1,BSD-3-Clause,https://pub.dev/packages/markdown,no
+Mobile and web app (Flutter),matcher,0.12.19,See package,https://pub.dev/packages/matcher,no
+Mobile and web app (Flutter),material_color_utilities,0.13.0,Apache-2.0,https://pub.dev/packages/material_color_utilities,no
+Mobile and web app (Flutter),matrix2d,1.0.4,MIT,https://pub.dev/packages/matrix2d,no
+Mobile and web app (Flutter),meta,1.18.0,See package,https://pub.dev/packages/meta,no
+Mobile and web app (Flutter),mime,2.0.0,BSD-3-Clause,https://pub.dev/packages/mime,no
+Mobile and web app (Flutter),native_exif,0.7.0,MIT,https://pub.dev/packages/native_exif,yes
+Mobile and web app (Flutter),nested,1.0.0,MIT,https://pub.dev/packages/nested,no
+Mobile and web app (Flutter),nm,0.5.0,MPL-2.0,https://pub.dev/packages/nm,no
+Mobile and web app (Flutter),package_config,2.2.0,BSD-3-Clause,https://pub.dev/packages/package_config,no
+Mobile and web app (Flutter),package_info_plus,8.3.1,BSD-3-Clause,https://pub.dev/packages/package_info_plus,yes
+Mobile and web app (Flutter),package_info_plus_platform_interface,3.2.1,BSD-3-Clause,https://pub.dev/packages/package_info_plus_platform_interface,no
+Mobile and web app (Flutter),path,1.9.1,BSD-3-Clause,https://pub.dev/packages/path,no
+Mobile and web app (Flutter),path_parsing,1.1.0,MIT,https://pub.dev/packages/path_parsing,no
+Mobile and web app (Flutter),path_provider,2.1.5,BSD-3-Clause,https://pub.dev/packages/path_provider,yes
+Mobile and web app (Flutter),path_provider_android,2.2.23,BSD-3-Clause,https://pub.dev/packages/path_provider_android,no
+Mobile and web app (Flutter),path_provider_foundation,2.5.1,BSD-3-Clause,https://pub.dev/packages/path_provider_foundation,no
+Mobile and web app (Flutter),path_provider_linux,2.2.1,BSD-3-Clause,https://pub.dev/packages/path_provider_linux,no
+Mobile and web app (Flutter),path_provider_platform_interface,2.1.2,BSD-3-Clause,https://pub.dev/packages/path_provider_platform_interface,no
+Mobile and web app (Flutter),path_provider_windows,2.3.0,BSD-3-Clause,https://pub.dev/packages/path_provider_windows,no
+Mobile and web app (Flutter),pdf,3.12.0,Apache-2.0,https://pub.dev/packages/pdf,no
+Mobile and web app (Flutter),pdf_widget_wrapper,1.0.4,Apache-2.0,https://pub.dev/packages/pdf_widget_wrapper,no
+Mobile and web app (Flutter),pdfrx,1.3.5,MIT,https://pub.dev/packages/pdfrx,yes
+Mobile and web app (Flutter),petitparser,7.0.2,MIT,https://pub.dev/packages/petitparser,no
+Mobile and web app (Flutter),pinput,6.0.2,MIT,https://pub.dev/packages/pinput,yes
+Mobile and web app (Flutter),platform,3.1.6,BSD-3-Clause,https://pub.dev/packages/platform,no
+Mobile and web app (Flutter),platform_detect,2.1.6,Apache-2.0,https://pub.dev/packages/platform_detect,no
+Mobile and web app (Flutter),plugin_platform_interface,2.1.8,BSD-3-Clause,https://pub.dev/packages/plugin_platform_interface,no
+Mobile and web app (Flutter),posix,6.5.0,MIT,https://pub.dev/packages/posix,no
+Mobile and web app (Flutter),pretty_dio_logger,1.4.0,MIT,https://pub.dev/packages/pretty_dio_logger,yes
+Mobile and web app (Flutter),printing,5.14.3,Apache-2.0,https://pub.dev/packages/printing,yes
+Mobile and web app (Flutter),protobuf,3.1.0,BSD-3-Clause,https://pub.dev/packages/protobuf,no
+Mobile and web app (Flutter),provider,6.1.5+1,MIT,https://pub.dev/packages/provider,yes
+Mobile and web app (Flutter),pub_semver,2.2.0,BSD-3-Clause,https://pub.dev/packages/pub_semver,no
+Mobile and web app (Flutter),qr,3.0.2,BSD-3-Clause,https://pub.dev/packages/qr,no
+Mobile and web app (Flutter),qs_dart,1.7.6,BSD-3-Clause,https://pub.dev/packages/qs_dart,no
+Mobile and web app (Flutter),rxdart,0.28.0,Apache-2.0,https://pub.dev/packages/rxdart,no
+Mobile and web app (Flutter),sdp_transform,0.3.2,MIT,https://pub.dev/packages/sdp_transform,no
+Mobile and web app (Flutter),sentry,9.20.0,BSD-3-Clause,https://pub.dev/packages/sentry,no
+Mobile and web app (Flutter),sentry_dio,9.20.0,MIT,https://pub.dev/packages/sentry_dio,yes
+Mobile and web app (Flutter),sentry_flutter,9.20.0,MIT,https://pub.dev/packages/sentry_flutter,yes
+Mobile and web app (Flutter),share_plus,12.0.2,BSD-3-Clause,https://pub.dev/packages/share_plus,yes
+Mobile and web app (Flutter),share_plus_platform_interface,6.1.0,BSD-3-Clause,https://pub.dev/packages/share_plus_platform_interface,no
+Mobile and web app (Flutter),shared_preferences,2.5.5,BSD-3-Clause,https://pub.dev/packages/shared_preferences,yes
+Mobile and web app (Flutter),shared_preferences_android,2.4.23,BSD-3-Clause,https://pub.dev/packages/shared_preferences_android,no
+Mobile and web app (Flutter),shared_preferences_foundation,2.5.6,BSD-3-Clause,https://pub.dev/packages/shared_preferences_foundation,no
+Mobile and web app (Flutter),shared_preferences_linux,2.4.1,BSD-3-Clause,https://pub.dev/packages/shared_preferences_linux,no
+Mobile and web app (Flutter),shared_preferences_platform_interface,2.4.2,BSD-3-Clause,https://pub.dev/packages/shared_preferences_platform_interface,no
+Mobile and web app (Flutter),shared_preferences_web,2.4.3,BSD-3-Clause,https://pub.dev/packages/shared_preferences_web,no
+Mobile and web app (Flutter),shared_preferences_windows,2.4.1,BSD-3-Clause,https://pub.dev/packages/shared_preferences_windows,no
+Mobile and web app (Flutter),signature,5.5.0,MIT,https://pub.dev/packages/signature,yes
+Mobile and web app (Flutter),sky_engine,SDK,"Flutter SDK, BSD-3-Clause",https://github.com/flutter/flutter,no
+Mobile and web app (Flutter),source_span,1.10.2,BSD-3-Clause,https://pub.dev/packages/source_span,no
+Mobile and web app (Flutter),speech_to_text,7.4.0,BSD-3-Clause,https://pub.dev/packages/speech_to_text,yes
+Mobile and web app (Flutter),speech_to_text_platform_interface,2.4.0,BSD-3-Clause,https://pub.dev/packages/speech_to_text_platform_interface,no
+Mobile and web app (Flutter),speech_to_text_windows,1.0.1,BSD-3-Clause,https://pub.dev/packages/speech_to_text_windows,no
+Mobile and web app (Flutter),stack_trace,1.12.1,BSD-3-Clause,https://pub.dev/packages/stack_trace,no
+Mobile and web app (Flutter),stream_channel,2.1.4,BSD-3-Clause,https://pub.dev/packages/stream_channel,no
+Mobile and web app (Flutter),string_scanner,1.4.1,BSD-3-Clause,https://pub.dev/packages/string_scanner,no
+Mobile and web app (Flutter),synchronized,3.4.0,MIT,https://pub.dev/packages/synchronized,no
+Mobile and web app (Flutter),term_glyph,1.2.2,BSD-3-Clause,https://pub.dev/packages/term_glyph,no
+Mobile and web app (Flutter),test_api,0.7.11,See package,https://pub.dev/packages/test_api,no
+Mobile and web app (Flutter),timezone,0.10.1,BSD-3-Clause,https://pub.dev/packages/timezone,no
+Mobile and web app (Flutter),typed_data,1.4.0,BSD-3-Clause,https://pub.dev/packages/typed_data,no
+Mobile and web app (Flutter),universal_io,2.3.1,Apache-2.0,https://pub.dev/packages/universal_io,no
+Mobile and web app (Flutter),universal_platform,1.1.0,MIT,https://pub.dev/packages/universal_platform,no
+Mobile and web app (Flutter),url_launcher,6.3.2,BSD-3-Clause,https://pub.dev/packages/url_launcher,yes
+Mobile and web app (Flutter),url_launcher_android,6.3.29,BSD-3-Clause,https://pub.dev/packages/url_launcher_android,no
+Mobile and web app (Flutter),url_launcher_ios,6.3.6,BSD-3-Clause,https://pub.dev/packages/url_launcher_ios,no
+Mobile and web app (Flutter),url_launcher_linux,3.2.2,BSD-3-Clause,https://pub.dev/packages/url_launcher_linux,no
+Mobile and web app (Flutter),url_launcher_macos,3.2.5,BSD-3-Clause,https://pub.dev/packages/url_launcher_macos,no
+Mobile and web app (Flutter),url_launcher_platform_interface,2.3.2,BSD-3-Clause,https://pub.dev/packages/url_launcher_platform_interface,no
+Mobile and web app (Flutter),url_launcher_web,2.4.1,Apache-2.0,https://pub.dev/packages/url_launcher_web,no
+Mobile and web app (Flutter),url_launcher_windows,3.1.5,BSD-3-Clause,https://pub.dev/packages/url_launcher_windows,no
+Mobile and web app (Flutter),uuid,4.5.3,MIT,https://pub.dev/packages/uuid,yes
+Mobile and web app (Flutter),vector_graphics,1.2.2,BSD-3-Clause,https://pub.dev/packages/vector_graphics,no
+Mobile and web app (Flutter),vector_graphics_codec,1.1.13,BSD-3-Clause,https://pub.dev/packages/vector_graphics_codec,no
+Mobile and web app (Flutter),vector_graphics_compiler,1.2.3,BSD-3-Clause,https://pub.dev/packages/vector_graphics_compiler,no
+Mobile and web app (Flutter),vector_math,2.2.0,BSD-3-Clause,https://pub.dev/packages/vector_math,no
+Mobile and web app (Flutter),vm_service,15.2.0,BSD-3-Clause,https://pub.dev/packages/vm_service,no
+Mobile and web app (Flutter),web,1.1.1,BSD-3-Clause,https://pub.dev/packages/web,yes
+Mobile and web app (Flutter),webrtc_interface,1.5.1,MIT,https://pub.dev/packages/webrtc_interface,no
+Mobile and web app (Flutter),win32,5.15.0,BSD-3-Clause,https://pub.dev/packages/win32,no
+Mobile and web app (Flutter),win32_registry,1.1.5,BSD-3-Clause,https://pub.dev/packages/win32_registry,no
+Mobile and web app (Flutter),xdg_directories,1.1.0,BSD-3-Clause,https://pub.dev/packages/xdg_directories,no
+Mobile and web app (Flutter),xml,6.6.1,MIT,https://pub.dev/packages/xml,no
+Mobile and web app (Flutter),yaml,3.1.3,MIT,https://pub.dev/packages/yaml,no
+Backend services (Node.js),@apm-js-collab/code-transformer,0.18.1,Apache-2.0,https://www.npmjs.com/package/@apm-js-collab/code-transformer,no
+Backend services (Node.js),@apm-js-collab/code-transformer-bundler-plugins,0.7.4,MIT,https://www.npmjs.com/package/@apm-js-collab/code-transformer-bundler-plugins,no
+Backend services (Node.js),@apm-js-collab/tracing-hooks,0.13.0,Apache-2.0,https://www.npmjs.com/package/@apm-js-collab/tracing-hooks,no
+Backend services (Node.js),@aws-crypto/sha256-browser,5.2.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/sha256-browser,no
+Backend services (Node.js),@aws-crypto/sha256-browser/node_modules/@smithy/is-array-buffer,2.2.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/sha256-browser/node_modules/@smithy/is-array-buffer,no
+Backend services (Node.js),@aws-crypto/sha256-browser/node_modules/@smithy/util-buffer-from,2.2.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/sha256-browser/node_modules/@smithy/util-buffer-from,no
+Backend services (Node.js),@aws-crypto/sha256-browser/node_modules/@smithy/util-utf8,2.3.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/sha256-browser/node_modules/@smithy/util-utf8,no
+Backend services (Node.js),@aws-crypto/sha256-js,5.2.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/sha256-js,no
+Backend services (Node.js),@aws-crypto/supports-web-crypto,5.2.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/supports-web-crypto,no
+Backend services (Node.js),@aws-crypto/util,5.2.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/util,no
+Backend services (Node.js),@aws-crypto/util/node_modules/@smithy/is-array-buffer,2.2.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/util/node_modules/@smithy/is-array-buffer,no
+Backend services (Node.js),@aws-crypto/util/node_modules/@smithy/util-buffer-from,2.2.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/util/node_modules/@smithy/util-buffer-from,no
+Backend services (Node.js),@aws-crypto/util/node_modules/@smithy/util-utf8,2.3.0,Apache-2.0,https://www.npmjs.com/package/@aws-crypto/util/node_modules/@smithy/util-utf8,no
+Backend services (Node.js),@aws-sdk/core,3.974.6,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/core,no
+Backend services (Node.js),@aws-sdk/credential-provider-env,3.972.32,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/credential-provider-env,no
+Backend services (Node.js),@aws-sdk/credential-provider-http,3.972.34,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/credential-provider-http,no
+Backend services (Node.js),@aws-sdk/credential-provider-ini,3.972.36,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/credential-provider-ini,no
+Backend services (Node.js),@aws-sdk/credential-provider-login,3.972.36,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/credential-provider-login,no
+Backend services (Node.js),@aws-sdk/credential-provider-node,3.972.37,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/credential-provider-node,no
+Backend services (Node.js),@aws-sdk/credential-provider-process,3.972.32,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/credential-provider-process,no
+Backend services (Node.js),@aws-sdk/credential-provider-sso,3.972.36,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/credential-provider-sso,no
+Backend services (Node.js),@aws-sdk/credential-provider-web-identity,3.972.36,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/credential-provider-web-identity,no
+Backend services (Node.js),@aws-sdk/middleware-host-header,3.972.10,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/middleware-host-header,no
+Backend services (Node.js),@aws-sdk/middleware-logger,3.972.10,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/middleware-logger,no
+Backend services (Node.js),@aws-sdk/middleware-recursion-detection,3.972.11,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/middleware-recursion-detection,no
+Backend services (Node.js),@aws-sdk/middleware-sdk-s3,3.972.35,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/middleware-sdk-s3,no
+Backend services (Node.js),@aws-sdk/middleware-user-agent,3.972.36,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/middleware-user-agent,no
+Backend services (Node.js),@aws-sdk/nested-clients,3.997.4,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/nested-clients,no
+Backend services (Node.js),@aws-sdk/region-config-resolver,3.972.13,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/region-config-resolver,no
+Backend services (Node.js),@aws-sdk/signature-v4-multi-region,3.996.23,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/signature-v4-multi-region,no
+Backend services (Node.js),@aws-sdk/token-providers,3.1038.0,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/token-providers,no
+Backend services (Node.js),@aws-sdk/types,3.973.8,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/types,no
+Backend services (Node.js),@aws-sdk/util-arn-parser,3.972.3,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/util-arn-parser,no
+Backend services (Node.js),@aws-sdk/util-endpoints,3.996.8,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/util-endpoints,no
+Backend services (Node.js),@aws-sdk/util-locate-window,3.965.5,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/util-locate-window,no
+Backend services (Node.js),@aws-sdk/util-user-agent-browser,3.972.10,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/util-user-agent-browser,no
+Backend services (Node.js),@aws-sdk/util-user-agent-node,3.973.22,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/util-user-agent-node,no
+Backend services (Node.js),@aws-sdk/xml-builder,3.972.21,Apache-2.0,https://www.npmjs.com/package/@aws-sdk/xml-builder,no
+Backend services (Node.js),@aws/lambda-invoke-store,0.2.4,Apache-2.0,https://www.npmjs.com/package/@aws/lambda-invoke-store,no
+Backend services (Node.js),@bufbuild/protobuf,1.10.1,(Apache-2.0 AND BSD-3-Clause),https://www.npmjs.com/package/@bufbuild/protobuf,no
+Backend services (Node.js),@clerk/backend,3.4.4,MIT,https://www.npmjs.com/package/@clerk/backend,yes
+Backend services (Node.js),@clerk/shared,4.9.0,MIT,https://www.npmjs.com/package/@clerk/shared,no
+Backend services (Node.js),@datastructures-js/deque,1.0.8,MIT,https://www.npmjs.com/package/@datastructures-js/deque,no
+Backend services (Node.js),@emnapi/runtime,1.11.3,MIT,https://www.npmjs.com/package/@emnapi/runtime,no
+Backend services (Node.js),@fast-csv/format,4.3.5,MIT,https://www.npmjs.com/package/@fast-csv/format,no
+Backend services (Node.js),@fast-csv/format/node_modules/@types/node,14.18.63,MIT,https://www.npmjs.com/package/@fast-csv/format/node_modules/@types/node,no
+Backend services (Node.js),@fast-csv/parse,4.3.6,MIT,https://www.npmjs.com/package/@fast-csv/parse,no
+Backend services (Node.js),@fast-csv/parse/node_modules/@types/node,14.18.63,MIT,https://www.npmjs.com/package/@fast-csv/parse/node_modules/@types/node,no
+Backend services (Node.js),@fastify/accept-negotiator,2.0.1,MIT,https://www.npmjs.com/package/@fastify/accept-negotiator,no
+Backend services (Node.js),@fastify/ajv-compiler,4.0.5,MIT,https://www.npmjs.com/package/@fastify/ajv-compiler,no
+Backend services (Node.js),@fastify/busboy,3.2.0,MIT,https://www.npmjs.com/package/@fastify/busboy,no
+Backend services (Node.js),@fastify/cors,10.1.0,MIT,https://www.npmjs.com/package/@fastify/cors,yes
+Backend services (Node.js),@fastify/deepmerge,3.2.1,MIT,https://www.npmjs.com/package/@fastify/deepmerge,no
+Backend services (Node.js),@fastify/error,4.2.0,MIT,https://www.npmjs.com/package/@fastify/error,no
+Backend services (Node.js),@fastify/fast-json-stringify-compiler,5.0.3,MIT,https://www.npmjs.com/package/@fastify/fast-json-stringify-compiler,no
+Backend services (Node.js),@fastify/forwarded,3.0.1,MIT,https://www.npmjs.com/package/@fastify/forwarded,no
+Backend services (Node.js),@fastify/helmet,13.0.2,MIT,https://www.npmjs.com/package/@fastify/helmet,yes
+Backend services (Node.js),@fastify/merge-json-schemas,0.2.1,MIT,https://www.npmjs.com/package/@fastify/merge-json-schemas,no
+Backend services (Node.js),@fastify/multipart,10.0.0,MIT,https://www.npmjs.com/package/@fastify/multipart,yes
+Backend services (Node.js),@fastify/proxy-addr,5.1.0,MIT,https://www.npmjs.com/package/@fastify/proxy-addr,no
+Backend services (Node.js),@fastify/send,4.1.0,MIT,https://www.npmjs.com/package/@fastify/send,no
+Backend services (Node.js),@fastify/static,9.1.3,MIT,https://www.npmjs.com/package/@fastify/static,no
+Backend services (Node.js),@fastify/swagger,9.7.0,MIT,https://www.npmjs.com/package/@fastify/swagger,yes
+Backend services (Node.js),@fastify/swagger-ui,5.2.6,MIT,https://www.npmjs.com/package/@fastify/swagger-ui,yes
+Backend services (Node.js),@firebase/app-check-interop-types,0.3.4,Apache-2.0,https://www.npmjs.com/package/@firebase/app-check-interop-types,no
+Backend services (Node.js),@firebase/app-types,0.9.5,Apache-2.0,https://www.npmjs.com/package/@firebase/app-types,no
+Backend services (Node.js),@firebase/auth-interop-types,0.2.5,Apache-2.0,https://www.npmjs.com/package/@firebase/auth-interop-types,no
+Backend services (Node.js),@firebase/component,0.7.3,Apache-2.0,https://www.npmjs.com/package/@firebase/component,no
+Backend services (Node.js),@firebase/database,1.1.3,Apache-2.0,https://www.npmjs.com/package/@firebase/database,no
+Backend services (Node.js),@firebase/database-compat,2.1.4,Apache-2.0,https://www.npmjs.com/package/@firebase/database-compat,no
+Backend services (Node.js),@firebase/database-types,1.0.20,Apache-2.0,https://www.npmjs.com/package/@firebase/database-types,no
+Backend services (Node.js),@firebase/logger,0.5.1,Apache-2.0,https://www.npmjs.com/package/@firebase/logger,no
+Backend services (Node.js),@firebase/util,1.15.1,Apache-2.0,https://www.npmjs.com/package/@firebase/util,no
+Backend services (Node.js),@google-cloud/firestore,7.11.6,Apache-2.0,https://www.npmjs.com/package/@google-cloud/firestore,no
+Backend services (Node.js),@google-cloud/paginator,5.0.2,Apache-2.0,https://www.npmjs.com/package/@google-cloud/paginator,no
+Backend services (Node.js),@google-cloud/projectify,4.0.0,Apache-2.0,https://www.npmjs.com/package/@google-cloud/projectify,no
+Backend services (Node.js),@google-cloud/promisify,4.0.0,Apache-2.0,https://www.npmjs.com/package/@google-cloud/promisify,no
+Backend services (Node.js),@google-cloud/storage,7.21.0,Apache-2.0,https://www.npmjs.com/package/@google-cloud/storage,no
+Backend services (Node.js),@google-cloud/storage/node_modules/gaxios,6.7.1,Apache-2.0,https://www.npmjs.com/package/@google-cloud/storage/node_modules/gaxios,no
+Backend services (Node.js),@google-cloud/storage/node_modules/gcp-metadata,6.1.1,Apache-2.0,https://www.npmjs.com/package/@google-cloud/storage/node_modules/gcp-metadata,no
+Backend services (Node.js),@google-cloud/storage/node_modules/google-auth-library,9.15.1,Apache-2.0,https://www.npmjs.com/package/@google-cloud/storage/node_modules/google-auth-library,no
+Backend services (Node.js),@google-cloud/storage/node_modules/google-logging-utils,0.0.2,Apache-2.0,https://www.npmjs.com/package/@google-cloud/storage/node_modules/google-logging-utils,no
+Backend services (Node.js),@google-cloud/storage/node_modules/p-limit,3.1.0,MIT,https://www.npmjs.com/package/@google-cloud/storage/node_modules/p-limit,no
+Backend services (Node.js),@google-cloud/storage/node_modules/uuid,9.0.1,MIT,https://www.npmjs.com/package/@google-cloud/storage/node_modules/uuid,no
+Backend services (Node.js),@google/genai,1.52.0,Apache-2.0,https://www.npmjs.com/package/@google/genai,yes
+Backend services (Node.js),@grpc/grpc-js,1.14.3,Apache-2.0,https://www.npmjs.com/package/@grpc/grpc-js,no
+Backend services (Node.js),@grpc/grpc-js/node_modules/@grpc/proto-loader,0.8.0,Apache-2.0,https://www.npmjs.com/package/@grpc/grpc-js/node_modules/@grpc/proto-loader,no
+Backend services (Node.js),@grpc/proto-loader,0.7.15,Apache-2.0,https://www.npmjs.com/package/@grpc/proto-loader,no
+Backend services (Node.js),@img/colour,1.1.0,MIT,https://www.npmjs.com/package/@img/colour,no
+Backend services (Node.js),@img/sharp-darwin-arm64,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-darwin-arm64,no
+Backend services (Node.js),@img/sharp-darwin-x64,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-darwin-x64,no
+Backend services (Node.js),@img/sharp-libvips-darwin-arm64,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-darwin-arm64,no
+Backend services (Node.js),@img/sharp-libvips-darwin-x64,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-darwin-x64,no
+Backend services (Node.js),@img/sharp-libvips-linux-arm,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-linux-arm,no
+Backend services (Node.js),@img/sharp-libvips-linux-arm64,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-linux-arm64,no
+Backend services (Node.js),@img/sharp-libvips-linux-ppc64,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-linux-ppc64,no
+Backend services (Node.js),@img/sharp-libvips-linux-riscv64,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-linux-riscv64,no
+Backend services (Node.js),@img/sharp-libvips-linux-s390x,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-linux-s390x,no
+Backend services (Node.js),@img/sharp-libvips-linux-x64,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-linux-x64,no
+Backend services (Node.js),@img/sharp-libvips-linuxmusl-arm64,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-linuxmusl-arm64,no
+Backend services (Node.js),@img/sharp-libvips-linuxmusl-x64,1.2.4,LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-libvips-linuxmusl-x64,no
+Backend services (Node.js),@img/sharp-linux-arm,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-linux-arm,no
+Backend services (Node.js),@img/sharp-linux-arm64,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-linux-arm64,no
+Backend services (Node.js),@img/sharp-linux-ppc64,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-linux-ppc64,no
+Backend services (Node.js),@img/sharp-linux-riscv64,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-linux-riscv64,no
+Backend services (Node.js),@img/sharp-linux-s390x,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-linux-s390x,no
+Backend services (Node.js),@img/sharp-linux-x64,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-linux-x64,no
+Backend services (Node.js),@img/sharp-linuxmusl-arm64,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-linuxmusl-arm64,no
+Backend services (Node.js),@img/sharp-linuxmusl-x64,0.34.5,Apache-2.0,https://www.npmjs.com/package/@img/sharp-linuxmusl-x64,no
+Backend services (Node.js),@img/sharp-wasm32,0.34.5,Apache-2.0 AND LGPL-3.0-or-later AND MIT,https://www.npmjs.com/package/@img/sharp-wasm32,no
+Backend services (Node.js),@img/sharp-win32-arm64,0.34.5,Apache-2.0 AND LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-win32-arm64,no
+Backend services (Node.js),@img/sharp-win32-ia32,0.34.5,Apache-2.0 AND LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-win32-ia32,no
+Backend services (Node.js),@img/sharp-win32-x64,0.34.5,Apache-2.0 AND LGPL-3.0-or-later,https://www.npmjs.com/package/@img/sharp-win32-x64,no
+Backend services (Node.js),@ioredis/commands,1.5.1,MIT,https://www.npmjs.com/package/@ioredis/commands,no
+Backend services (Node.js),@jridgewell/sourcemap-codec,1.5.5,MIT,https://www.npmjs.com/package/@jridgewell/sourcemap-codec,no
+Backend services (Node.js),@js-sdsl/ordered-map,4.4.2,MIT,https://www.npmjs.com/package/@js-sdsl/ordered-map,no
+Backend services (Node.js),@livekit/agents,1.5.3,Apache-2.0,https://www.npmjs.com/package/@livekit/agents,yes
+Backend services (Node.js),@livekit/agents-plugin-silero,1.5.3,Apache-2.0,https://www.npmjs.com/package/@livekit/agents-plugin-silero,yes
+Backend services (Node.js),@livekit/agents/node_modules/@opentelemetry/api-logs,0.54.2,Apache-2.0,https://www.npmjs.com/package/@livekit/agents/node_modules/@opentelemetry/api-logs,no
+Backend services (Node.js),@livekit/agents/node_modules/@opentelemetry/sdk-trace-base,1.30.1,Apache-2.0,https://www.npmjs.com/package/@livekit/agents/node_modules/@opentelemetry/sdk-trace-base,no
+Backend services (Node.js),@livekit/agents/node_modules/@opentelemetry/sdk-trace-base/node_modules/@opentelemetry/core,1.30.1,Apache-2.0,https://www.npmjs.com/package/@livekit/agents/node_modules/@opentelemetry/sdk-trace-base/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@livekit/agents/node_modules/@opentelemetry/semantic-conventions,1.28.0,Apache-2.0,https://www.npmjs.com/package/@livekit/agents/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@livekit/agents/node_modules/form-data,4.0.6,MIT,https://www.npmjs.com/package/@livekit/agents/node_modules/form-data,no
+Backend services (Node.js),@livekit/agents/node_modules/pino,8.21.0,MIT,https://www.npmjs.com/package/@livekit/agents/node_modules/pino,no
+Backend services (Node.js),@livekit/agents/node_modules/pino-abstract-transport,1.2.0,MIT,https://www.npmjs.com/package/@livekit/agents/node_modules/pino-abstract-transport,no
+Backend services (Node.js),@livekit/agents/node_modules/pino-std-serializers,6.2.2,MIT,https://www.npmjs.com/package/@livekit/agents/node_modules/pino-std-serializers,no
+Backend services (Node.js),@livekit/agents/node_modules/process-warning,3.0.0,MIT,https://www.npmjs.com/package/@livekit/agents/node_modules/process-warning,no
+Backend services (Node.js),@livekit/agents/node_modules/readable-stream,4.7.0,MIT,https://www.npmjs.com/package/@livekit/agents/node_modules/readable-stream,no
+Backend services (Node.js),@livekit/agents/node_modules/sonic-boom,3.8.1,MIT,https://www.npmjs.com/package/@livekit/agents/node_modules/sonic-boom,no
+Backend services (Node.js),@livekit/agents/node_modules/thread-stream,2.7.0,MIT,https://www.npmjs.com/package/@livekit/agents/node_modules/thread-stream,no
+Backend services (Node.js),@livekit/av,10.0.0,Apache-2.0,https://www.npmjs.com/package/@livekit/av,no
+Backend services (Node.js),@livekit/av-darwin-arm64,10.0.0,LGPL-2.1-or-later,https://www.npmjs.com/package/@livekit/av-darwin-arm64,no
+Backend services (Node.js),@livekit/av-darwin-x64,10.0.0,LGPL-2.1-or-later,https://www.npmjs.com/package/@livekit/av-darwin-x64,no
+Backend services (Node.js),@livekit/av-linux-arm64,10.0.0,LGPL-2.1-or-later,https://www.npmjs.com/package/@livekit/av-linux-arm64,no
+Backend services (Node.js),@livekit/av-linux-x64,10.0.0,LGPL-2.1-or-later,https://www.npmjs.com/package/@livekit/av-linux-x64,no
+Backend services (Node.js),@livekit/av-win32-x64,10.0.0,LGPL-2.1-or-later,https://www.npmjs.com/package/@livekit/av-win32-x64,no
+Backend services (Node.js),@livekit/local-inference,0.2.7,Apache-2.0 AND LicenseRef-LiveKit-Model,https://www.npmjs.com/package/@livekit/local-inference,no
+Backend services (Node.js),@livekit/local-inference-darwin-arm64,0.2.7,Apache-2.0,https://www.npmjs.com/package/@livekit/local-inference-darwin-arm64,no
+Backend services (Node.js),@livekit/local-inference-darwin-x64,0.2.7,Apache-2.0,https://www.npmjs.com/package/@livekit/local-inference-darwin-x64,no
+Backend services (Node.js),@livekit/local-inference-linux-arm64-gnu,0.2.7,Apache-2.0,https://www.npmjs.com/package/@livekit/local-inference-linux-arm64-gnu,no
+Backend services (Node.js),@livekit/local-inference-linux-x64-gnu,0.2.7,Apache-2.0,https://www.npmjs.com/package/@livekit/local-inference-linux-x64-gnu,no
+Backend services (Node.js),@livekit/local-inference-win32-x64-msvc,0.2.7,Apache-2.0,https://www.npmjs.com/package/@livekit/local-inference-win32-x64-msvc,no
+Backend services (Node.js),@livekit/mutex,1.1.1,Apache-2.0,https://www.npmjs.com/package/@livekit/mutex,no
+Backend services (Node.js),@livekit/protocol,1.54.0,Apache-2.0,https://www.npmjs.com/package/@livekit/protocol,no
+Backend services (Node.js),@livekit/rtc-ffi-bindings,0.12.73,Apache-2.0,https://www.npmjs.com/package/@livekit/rtc-ffi-bindings,no
+Backend services (Node.js),@livekit/rtc-ffi-bindings-darwin-arm64,0.12.73,Apache-2.0,https://www.npmjs.com/package/@livekit/rtc-ffi-bindings-darwin-arm64,no
+Backend services (Node.js),@livekit/rtc-ffi-bindings-darwin-x64,0.12.73,Apache-2.0,https://www.npmjs.com/package/@livekit/rtc-ffi-bindings-darwin-x64,no
+Backend services (Node.js),@livekit/rtc-ffi-bindings-linux-arm64-gnu,0.12.73,Apache-2.0,https://www.npmjs.com/package/@livekit/rtc-ffi-bindings-linux-arm64-gnu,no
+Backend services (Node.js),@livekit/rtc-ffi-bindings-linux-x64-gnu,0.12.73,Apache-2.0,https://www.npmjs.com/package/@livekit/rtc-ffi-bindings-linux-x64-gnu,no
+Backend services (Node.js),@livekit/rtc-ffi-bindings-win32-x64-msvc,0.12.73,Apache-2.0,https://www.npmjs.com/package/@livekit/rtc-ffi-bindings-win32-x64-msvc,no
+Backend services (Node.js),@livekit/rtc-node,0.13.35,Apache-2.0,https://www.npmjs.com/package/@livekit/rtc-node,no
+Backend services (Node.js),@livekit/rtc-node/node_modules/fast-copy,4.3.1,MIT,https://www.npmjs.com/package/@livekit/rtc-node/node_modules/fast-copy,no
+Backend services (Node.js),@livekit/rtc-node/node_modules/pino,9.14.0,MIT,https://www.npmjs.com/package/@livekit/rtc-node/node_modules/pino,no
+Backend services (Node.js),@livekit/rtc-node/node_modules/pino-pretty,13.2.0,MIT,https://www.npmjs.com/package/@livekit/rtc-node/node_modules/pino-pretty,no
+Backend services (Node.js),@livekit/rtc-node/node_modules/pino-pretty/node_modules/sonic-boom,5.0.2,MIT,https://www.npmjs.com/package/@livekit/rtc-node/node_modules/pino-pretty/node_modules/sonic-boom,no
+Backend services (Node.js),@livekit/rtc-node/node_modules/pino/node_modules/pino-abstract-transport,2.0.0,MIT,https://www.npmjs.com/package/@livekit/rtc-node/node_modules/pino/node_modules/pino-abstract-transport,no
+Backend services (Node.js),@livekit/rtc-node/node_modules/strip-json-comments,5.0.3,MIT,https://www.npmjs.com/package/@livekit/rtc-node/node_modules/strip-json-comments,no
+Backend services (Node.js),@livekit/rtc-node/node_modules/thread-stream,3.2.0,MIT,https://www.npmjs.com/package/@livekit/rtc-node/node_modules/thread-stream,no
+Backend services (Node.js),@livekit/throws-transformer,0.1.8,Apache-2.0,https://www.npmjs.com/package/@livekit/throws-transformer,no
+Backend services (Node.js),@livekit/typed-emitter,3.0.0,MIT,https://www.npmjs.com/package/@livekit/typed-emitter,no
+Backend services (Node.js),@lukeed/ms,2.0.2,MIT,https://www.npmjs.com/package/@lukeed/ms,no
+Backend services (Node.js),@msgpackr-extract/msgpackr-extract-darwin-arm64,3.0.3,MIT,https://www.npmjs.com/package/@msgpackr-extract/msgpackr-extract-darwin-arm64,no
+Backend services (Node.js),@msgpackr-extract/msgpackr-extract-darwin-x64,3.0.3,MIT,https://www.npmjs.com/package/@msgpackr-extract/msgpackr-extract-darwin-x64,no
+Backend services (Node.js),@msgpackr-extract/msgpackr-extract-linux-arm,3.0.3,MIT,https://www.npmjs.com/package/@msgpackr-extract/msgpackr-extract-linux-arm,no
+Backend services (Node.js),@msgpackr-extract/msgpackr-extract-linux-arm64,3.0.3,MIT,https://www.npmjs.com/package/@msgpackr-extract/msgpackr-extract-linux-arm64,no
+Backend services (Node.js),@msgpackr-extract/msgpackr-extract-linux-x64,3.0.3,MIT,https://www.npmjs.com/package/@msgpackr-extract/msgpackr-extract-linux-x64,no
+Backend services (Node.js),@msgpackr-extract/msgpackr-extract-win32-x64,3.0.3,MIT,https://www.npmjs.com/package/@msgpackr-extract/msgpackr-extract-win32-x64,no
+Backend services (Node.js),@napi-rs/canvas,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas,no
+Backend services (Node.js),@napi-rs/canvas-android-arm64,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-android-arm64,no
+Backend services (Node.js),@napi-rs/canvas-darwin-arm64,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-darwin-arm64,no
+Backend services (Node.js),@napi-rs/canvas-darwin-x64,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-darwin-x64,no
+Backend services (Node.js),@napi-rs/canvas-linux-arm-gnueabihf,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-linux-arm-gnueabihf,no
+Backend services (Node.js),@napi-rs/canvas-linux-arm64-gnu,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-linux-arm64-gnu,no
+Backend services (Node.js),@napi-rs/canvas-linux-arm64-musl,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-linux-arm64-musl,no
+Backend services (Node.js),@napi-rs/canvas-linux-riscv64-gnu,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-linux-riscv64-gnu,no
+Backend services (Node.js),@napi-rs/canvas-linux-x64-gnu,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-linux-x64-gnu,no
+Backend services (Node.js),@napi-rs/canvas-linux-x64-musl,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-linux-x64-musl,no
+Backend services (Node.js),@napi-rs/canvas-win32-arm64-msvc,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-win32-arm64-msvc,no
+Backend services (Node.js),@napi-rs/canvas-win32-x64-msvc,0.1.100,MIT,https://www.npmjs.com/package/@napi-rs/canvas-win32-x64-msvc,no
+Backend services (Node.js),@noble/ciphers,1.3.0,MIT,https://www.npmjs.com/package/@noble/ciphers,no
+Backend services (Node.js),@noble/hashes,1.8.0,MIT,https://www.npmjs.com/package/@noble/hashes,no
+Backend services (Node.js),@nodable/entities,2.1.0,MIT,https://www.npmjs.com/package/@nodable/entities,no
+Backend services (Node.js),@opentelemetry/api,1.9.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/api,no
+Backend services (Node.js),@opentelemetry/api-logs,0.220.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/api-logs,no
+Backend services (Node.js),@opentelemetry/context-async-hooks,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/context-async-hooks,no
+Backend services (Node.js),@opentelemetry/core,2.12.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/exporter-logs-otlp-proto,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-logs-otlp-proto,no
+Backend services (Node.js),@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/api-logs,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/api-logs,no
+Backend services (Node.js),@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/core,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/otlp-exporter-base,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/otlp-exporter-base,no
+Backend services (Node.js),@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/resources,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/resources,no
+Backend services (Node.js),@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/sdk-trace-base,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/sdk-trace-base,no
+Backend services (Node.js),@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/semantic-conventions,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-logs-otlp-proto/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/exporter-trace-otlp-proto,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-trace-otlp-proto,no
+Backend services (Node.js),@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/otlp-exporter-base,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/otlp-exporter-base,no
+Backend services (Node.js),@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/resources,no
+Backend services (Node.js),@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/sdk-trace-base,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/sdk-trace-base,no
+Backend services (Node.js),@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/semantic-conventions,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/exporter-trace-otlp-proto/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/instrumentation,0.220.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/instrumentation,no
+Backend services (Node.js),@opentelemetry/instrumentation-pino,0.43.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/instrumentation-pino,no
+Backend services (Node.js),@opentelemetry/instrumentation-pino/node_modules/@opentelemetry/api-logs,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/instrumentation-pino/node_modules/@opentelemetry/api-logs,no
+Backend services (Node.js),@opentelemetry/instrumentation-pino/node_modules/@opentelemetry/core,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/instrumentation-pino/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/instrumentation-pino/node_modules/@opentelemetry/instrumentation,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/instrumentation-pino/node_modules/@opentelemetry/instrumentation,no
+Backend services (Node.js),@opentelemetry/instrumentation-pino/node_modules/@opentelemetry/semantic-conventions,1.28.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/instrumentation-pino/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/instrumentation-pino/node_modules/cjs-module-lexer,1.4.3,MIT,https://www.npmjs.com/package/@opentelemetry/instrumentation-pino/node_modules/cjs-module-lexer,no
+Backend services (Node.js),@opentelemetry/instrumentation-pino/node_modules/import-in-the-middle,1.15.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/instrumentation-pino/node_modules/import-in-the-middle,no
+Backend services (Node.js),@opentelemetry/instrumentation-pino/node_modules/require-in-the-middle,7.5.2,MIT,https://www.npmjs.com/package/@opentelemetry/instrumentation-pino/node_modules/require-in-the-middle,no
+Backend services (Node.js),@opentelemetry/otlp-exporter-base,0.208.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-exporter-base,no
+Backend services (Node.js),@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/api-logs,0.208.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/api-logs,no
+Backend services (Node.js),@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/core,2.2.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/otlp-transformer,0.208.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/otlp-transformer,no
+Backend services (Node.js),@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/resources,2.2.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/resources,no
+Backend services (Node.js),@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/sdk-logs,0.208.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/sdk-logs,no
+Backend services (Node.js),@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/sdk-metrics,2.2.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/sdk-metrics,no
+Backend services (Node.js),@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/sdk-trace-base,2.2.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-exporter-base/node_modules/@opentelemetry/sdk-trace-base,no
+Backend services (Node.js),@opentelemetry/otlp-transformer,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-transformer,no
+Backend services (Node.js),@opentelemetry/otlp-transformer/node_modules/@opentelemetry/api-logs,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-transformer/node_modules/@opentelemetry/api-logs,no
+Backend services (Node.js),@opentelemetry/otlp-transformer/node_modules/@opentelemetry/core,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-transformer/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/otlp-transformer/node_modules/@opentelemetry/resources,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-transformer/node_modules/@opentelemetry/resources,no
+Backend services (Node.js),@opentelemetry/otlp-transformer/node_modules/@opentelemetry/sdk-trace-base,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-transformer/node_modules/@opentelemetry/sdk-trace-base,no
+Backend services (Node.js),@opentelemetry/otlp-transformer/node_modules/@opentelemetry/semantic-conventions,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/otlp-transformer/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/propagator-b3,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/propagator-b3,no
+Backend services (Node.js),@opentelemetry/propagator-b3/node_modules/@opentelemetry/core,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/propagator-b3/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/propagator-b3/node_modules/@opentelemetry/semantic-conventions,1.28.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/propagator-b3/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/propagator-jaeger,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/propagator-jaeger,no
+Backend services (Node.js),@opentelemetry/propagator-jaeger/node_modules/@opentelemetry/core,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/propagator-jaeger/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/propagator-jaeger/node_modules/@opentelemetry/semantic-conventions,1.28.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/propagator-jaeger/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/resources,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/resources,no
+Backend services (Node.js),@opentelemetry/resources/node_modules/@opentelemetry/core,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/resources/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/resources/node_modules/@opentelemetry/semantic-conventions,1.28.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/resources/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/sdk-logs,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-logs,no
+Backend services (Node.js),@opentelemetry/sdk-logs/node_modules/@opentelemetry/api-logs,0.54.2,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-logs/node_modules/@opentelemetry/api-logs,no
+Backend services (Node.js),@opentelemetry/sdk-logs/node_modules/@opentelemetry/core,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-logs/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/sdk-logs/node_modules/@opentelemetry/resources,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-logs/node_modules/@opentelemetry/resources,no
+Backend services (Node.js),@opentelemetry/sdk-logs/node_modules/@opentelemetry/semantic-conventions,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-logs/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/sdk-metrics,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-metrics,no
+Backend services (Node.js),@opentelemetry/sdk-metrics/node_modules/@opentelemetry/core,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-metrics/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/sdk-metrics/node_modules/@opentelemetry/resources,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-metrics/node_modules/@opentelemetry/resources,no
+Backend services (Node.js),@opentelemetry/sdk-metrics/node_modules/@opentelemetry/semantic-conventions,1.27.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-metrics/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/sdk-trace-base,2.12.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-trace-base,no
+Backend services (Node.js),@opentelemetry/sdk-trace-base/node_modules/@opentelemetry/resources,2.12.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-trace-base/node_modules/@opentelemetry/resources,no
+Backend services (Node.js),@opentelemetry/sdk-trace-base/node_modules/@opentelemetry/sdk-trace,2.12.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-trace-base/node_modules/@opentelemetry/sdk-trace,no
+Backend services (Node.js),@opentelemetry/sdk-trace-node,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-trace-node,no
+Backend services (Node.js),@opentelemetry/sdk-trace-node/node_modules/@opentelemetry/core,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-trace-node/node_modules/@opentelemetry/core,no
+Backend services (Node.js),@opentelemetry/sdk-trace-node/node_modules/@opentelemetry/sdk-trace-base,1.30.1,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-trace-node/node_modules/@opentelemetry/sdk-trace-base,no
+Backend services (Node.js),@opentelemetry/sdk-trace-node/node_modules/@opentelemetry/semantic-conventions,1.28.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/sdk-trace-node/node_modules/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@opentelemetry/semantic-conventions,1.43.0,Apache-2.0,https://www.npmjs.com/package/@opentelemetry/semantic-conventions,no
+Backend services (Node.js),@pdf-lib/standard-fonts,1.0.0,MIT,https://www.npmjs.com/package/@pdf-lib/standard-fonts,no
+Backend services (Node.js),@pdf-lib/upng,1.0.1,MIT,https://www.npmjs.com/package/@pdf-lib/upng,no
+Backend services (Node.js),@pinojs/redact,0.4.0,MIT,https://www.npmjs.com/package/@pinojs/redact,no
+Backend services (Node.js),@protobufjs/aspromise,1.1.2,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/aspromise,no
+Backend services (Node.js),@protobufjs/base64,1.1.2,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/base64,no
+Backend services (Node.js),@protobufjs/codegen,2.0.5,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/codegen,no
+Backend services (Node.js),@protobufjs/eventemitter,1.1.0,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/eventemitter,no
+Backend services (Node.js),@protobufjs/fetch,1.1.0,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/fetch,no
+Backend services (Node.js),@protobufjs/float,1.0.2,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/float,no
+Backend services (Node.js),@protobufjs/inquire,1.1.1,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/inquire,no
+Backend services (Node.js),@protobufjs/path,1.1.2,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/path,no
+Backend services (Node.js),@protobufjs/pool,1.1.0,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/pool,no
+Backend services (Node.js),@protobufjs/utf8,1.1.1,BSD-3-Clause,https://www.npmjs.com/package/@protobufjs/utf8,no
+Backend services (Node.js),@puppeteer/browsers,3.0.4,Apache-2.0,https://www.npmjs.com/package/@puppeteer/browsers,no
+Backend services (Node.js),@sentry/conventions,0.16.0,MIT,https://www.npmjs.com/package/@sentry/conventions,no
+Backend services (Node.js),@sentry/core,10.71.0,MIT,https://www.npmjs.com/package/@sentry/core,no
+Backend services (Node.js),@sentry/node,10.71.0,MIT,https://www.npmjs.com/package/@sentry/node,yes
+Backend services (Node.js),@sentry/node-cpu-profiler,2.4.3,MIT,https://www.npmjs.com/package/@sentry/node-cpu-profiler,no
+Backend services (Node.js),@sentry/node/node_modules/@sentry/node-core,10.71.0,MIT,https://www.npmjs.com/package/@sentry/node/node_modules/@sentry/node-core,no
+Backend services (Node.js),@sentry/opentelemetry,10.71.0,MIT,https://www.npmjs.com/package/@sentry/opentelemetry,no
+Backend services (Node.js),@sentry/profiling-node,10.71.0,MIT,https://www.npmjs.com/package/@sentry/profiling-node,yes
+Backend services (Node.js),@sentry/server-utils,10.71.0,MIT,https://www.npmjs.com/package/@sentry/server-utils,no
+Backend services (Node.js),@smithy/config-resolver,4.4.17,Apache-2.0,https://www.npmjs.com/package/@smithy/config-resolver,no
+Backend services (Node.js),@smithy/core,3.29.5,Apache-2.0,https://www.npmjs.com/package/@smithy/core,no
+Backend services (Node.js),@smithy/credential-provider-imds,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/credential-provider-imds,no
+Backend services (Node.js),@smithy/fetch-http-handler,5.3.17,Apache-2.0,https://www.npmjs.com/package/@smithy/fetch-http-handler,no
+Backend services (Node.js),@smithy/hash-node,4.4.10,Apache-2.0,https://www.npmjs.com/package/@smithy/hash-node,no
+Backend services (Node.js),@smithy/invalid-dependency,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/invalid-dependency,no
+Backend services (Node.js),@smithy/is-array-buffer,4.2.2,Apache-2.0,https://www.npmjs.com/package/@smithy/is-array-buffer,no
+Backend services (Node.js),@smithy/middleware-content-length,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/middleware-content-length,no
+Backend services (Node.js),@smithy/middleware-endpoint,4.4.32,Apache-2.0,https://www.npmjs.com/package/@smithy/middleware-endpoint,no
+Backend services (Node.js),@smithy/middleware-retry,4.5.7,Apache-2.0,https://www.npmjs.com/package/@smithy/middleware-retry,no
+Backend services (Node.js),@smithy/middleware-serde,4.2.20,Apache-2.0,https://www.npmjs.com/package/@smithy/middleware-serde,no
+Backend services (Node.js),@smithy/middleware-stack,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/middleware-stack,no
+Backend services (Node.js),@smithy/node-config-provider,4.3.14,Apache-2.0,https://www.npmjs.com/package/@smithy/node-config-provider,no
+Backend services (Node.js),@smithy/node-http-handler,4.6.1,Apache-2.0,https://www.npmjs.com/package/@smithy/node-http-handler,no
+Backend services (Node.js),@smithy/property-provider,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/property-provider,no
+Backend services (Node.js),@smithy/protocol-http,5.3.14,Apache-2.0,https://www.npmjs.com/package/@smithy/protocol-http,no
+Backend services (Node.js),@smithy/querystring-builder,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/querystring-builder,no
+Backend services (Node.js),@smithy/querystring-parser,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/querystring-parser,no
+Backend services (Node.js),@smithy/service-error-classification,4.3.1,Apache-2.0,https://www.npmjs.com/package/@smithy/service-error-classification,no
+Backend services (Node.js),@smithy/shared-ini-file-loader,4.4.9,Apache-2.0,https://www.npmjs.com/package/@smithy/shared-ini-file-loader,no
+Backend services (Node.js),@smithy/signature-v4,5.6.6,Apache-2.0,https://www.npmjs.com/package/@smithy/signature-v4,no
+Backend services (Node.js),@smithy/smithy-client,4.12.13,Apache-2.0,https://www.npmjs.com/package/@smithy/smithy-client,no
+Backend services (Node.js),@smithy/types,4.16.1,Apache-2.0,https://www.npmjs.com/package/@smithy/types,no
+Backend services (Node.js),@smithy/url-parser,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/url-parser,no
+Backend services (Node.js),@smithy/util-base64,4.3.2,Apache-2.0,https://www.npmjs.com/package/@smithy/util-base64,no
+Backend services (Node.js),@smithy/util-body-length-browser,4.2.2,Apache-2.0,https://www.npmjs.com/package/@smithy/util-body-length-browser,no
+Backend services (Node.js),@smithy/util-body-length-node,4.2.3,Apache-2.0,https://www.npmjs.com/package/@smithy/util-body-length-node,no
+Backend services (Node.js),@smithy/util-buffer-from,4.2.2,Apache-2.0,https://www.npmjs.com/package/@smithy/util-buffer-from,no
+Backend services (Node.js),@smithy/util-config-provider,4.2.2,Apache-2.0,https://www.npmjs.com/package/@smithy/util-config-provider,no
+Backend services (Node.js),@smithy/util-defaults-mode-browser,4.3.49,Apache-2.0,https://www.npmjs.com/package/@smithy/util-defaults-mode-browser,no
+Backend services (Node.js),@smithy/util-defaults-mode-node,4.2.54,Apache-2.0,https://www.npmjs.com/package/@smithy/util-defaults-mode-node,no
+Backend services (Node.js),@smithy/util-endpoints,3.4.2,Apache-2.0,https://www.npmjs.com/package/@smithy/util-endpoints,no
+Backend services (Node.js),@smithy/util-hex-encoding,4.2.2,Apache-2.0,https://www.npmjs.com/package/@smithy/util-hex-encoding,no
+Backend services (Node.js),@smithy/util-middleware,4.2.14,Apache-2.0,https://www.npmjs.com/package/@smithy/util-middleware,no
+Backend services (Node.js),@smithy/util-retry,4.3.6,Apache-2.0,https://www.npmjs.com/package/@smithy/util-retry,no
+Backend services (Node.js),@smithy/util-stream,4.5.25,Apache-2.0,https://www.npmjs.com/package/@smithy/util-stream,no
+Backend services (Node.js),@smithy/util-uri-escape,4.2.2,Apache-2.0,https://www.npmjs.com/package/@smithy/util-uri-escape,no
+Backend services (Node.js),@smithy/util-utf8,4.2.2,Apache-2.0,https://www.npmjs.com/package/@smithy/util-utf8,no
+Backend services (Node.js),@smithy/uuid,1.1.2,Apache-2.0,https://www.npmjs.com/package/@smithy/uuid,no
+Backend services (Node.js),@sparticuz/chromium,147.0.0,MIT,https://www.npmjs.com/package/@sparticuz/chromium,yes
+Backend services (Node.js),@stablelib/base64,1.0.1,MIT,https://www.npmjs.com/package/@stablelib/base64,no
+Backend services (Node.js),@supabase/auth-js,2.105.1,MIT,https://www.npmjs.com/package/@supabase/auth-js,no
+Backend services (Node.js),@supabase/functions-js,2.105.1,MIT,https://www.npmjs.com/package/@supabase/functions-js,no
+Backend services (Node.js),@supabase/phoenix,0.4.1,MIT,https://www.npmjs.com/package/@supabase/phoenix,no
+Backend services (Node.js),@supabase/postgrest-js,2.105.1,MIT,https://www.npmjs.com/package/@supabase/postgrest-js,no
+Backend services (Node.js),@supabase/realtime-js,2.105.1,MIT,https://www.npmjs.com/package/@supabase/realtime-js,no
+Backend services (Node.js),@supabase/storage-js,2.105.1,MIT,https://www.npmjs.com/package/@supabase/storage-js,no
+Backend services (Node.js),@supabase/supabase-js,2.105.1,MIT,https://www.npmjs.com/package/@supabase/supabase-js,yes
+Backend services (Node.js),@swc/helpers,0.5.23,Apache-2.0,https://www.npmjs.com/package/@swc/helpers,no
+Backend services (Node.js),@tanstack/query-core,5.100.8,MIT,https://www.npmjs.com/package/@tanstack/query-core,no
+Backend services (Node.js),@tootallnate/once,2.0.1,MIT,https://www.npmjs.com/package/@tootallnate/once,no
+Backend services (Node.js),@turf/boolean-point-in-polygon,7.4.0,MIT,https://www.npmjs.com/package/@turf/boolean-point-in-polygon,no
+Backend services (Node.js),@turf/helpers,7.4.0,MIT,https://www.npmjs.com/package/@turf/helpers,no
+Backend services (Node.js),@turf/invariant,7.4.0,MIT,https://www.npmjs.com/package/@turf/invariant,no
+Backend services (Node.js),@types/caseless,0.12.5,MIT,https://www.npmjs.com/package/@types/caseless,no
+Backend services (Node.js),@types/estree,1.0.8,MIT,https://www.npmjs.com/package/@types/estree,no
+Backend services (Node.js),@types/geojson,7946.0.16,MIT,https://www.npmjs.com/package/@types/geojson,no
+Backend services (Node.js),@types/jsonwebtoken,9.0.10,MIT,https://www.npmjs.com/package/@types/jsonwebtoken,no
+Backend services (Node.js),@types/long,4.0.2,MIT,https://www.npmjs.com/package/@types/long,no
+Backend services (Node.js),@types/ms,2.1.0,MIT,https://www.npmjs.com/package/@types/ms,no
+Backend services (Node.js),@types/node,22.19.17,MIT,https://www.npmjs.com/package/@types/node,no
+Backend services (Node.js),@types/pg,8.20.0,MIT,https://www.npmjs.com/package/@types/pg,no
+Backend services (Node.js),@types/pidusage,2.0.5,MIT,https://www.npmjs.com/package/@types/pidusage,no
+Backend services (Node.js),@types/request,2.48.13,MIT,https://www.npmjs.com/package/@types/request,no
+Backend services (Node.js),@types/request/node_modules/form-data,2.5.6,MIT,https://www.npmjs.com/package/@types/request/node_modules/form-data,no
+Backend services (Node.js),@types/retry,0.12.0,MIT,https://www.npmjs.com/package/@types/retry,no
+Backend services (Node.js),@types/shimmer,1.2.0,MIT,https://www.npmjs.com/package/@types/shimmer,no
+Backend services (Node.js),@types/tough-cookie,4.0.5,MIT,https://www.npmjs.com/package/@types/tough-cookie,no
+Backend services (Node.js),@types/ws,8.18.1,MIT,https://www.npmjs.com/package/@types/ws,no
+Backend services (Node.js),@xmldom/xmldom,0.8.15,MIT,https://www.npmjs.com/package/@xmldom/xmldom,no
+Backend services (Node.js),abort-controller,3.0.0,MIT,https://www.npmjs.com/package/abort-controller,no
+Backend services (Node.js),abstract-logging,2.0.1,MIT,https://www.npmjs.com/package/abstract-logging,no
+Backend services (Node.js),acorn,8.19.0,MIT,https://www.npmjs.com/package/acorn,no
+Backend services (Node.js),acorn-import-attributes,1.9.5,MIT,https://www.npmjs.com/package/acorn-import-attributes,no
+Backend services (Node.js),adm-zip,0.5.18,MIT,https://www.npmjs.com/package/adm-zip,no
+Backend services (Node.js),agent-base,7.1.4,MIT,https://www.npmjs.com/package/agent-base,no
+Backend services (Node.js),ajv,8.20.0,MIT,https://www.npmjs.com/package/ajv,no
+Backend services (Node.js),ajv-formats,3.0.1,MIT,https://www.npmjs.com/package/ajv-formats,no
+Backend services (Node.js),ansi-styles,4.3.0,MIT,https://www.npmjs.com/package/ansi-styles,no
+Backend services (Node.js),archiver,5.3.2,MIT,https://www.npmjs.com/package/archiver,no
+Backend services (Node.js),archiver-utils,2.1.0,MIT,https://www.npmjs.com/package/archiver-utils,no
+Backend services (Node.js),archiver-utils/node_modules/balanced-match,1.0.2,MIT,https://www.npmjs.com/package/archiver-utils/node_modules/balanced-match,no
+Backend services (Node.js),archiver-utils/node_modules/brace-expansion,1.1.21,MIT,https://www.npmjs.com/package/archiver-utils/node_modules/brace-expansion,no
+Backend services (Node.js),archiver-utils/node_modules/glob,7.2.3,ISC,https://www.npmjs.com/package/archiver-utils/node_modules/glob,no
+Backend services (Node.js),archiver-utils/node_modules/minimatch,3.1.5,ISC,https://www.npmjs.com/package/archiver-utils/node_modules/minimatch,no
+Backend services (Node.js),archiver-utils/node_modules/readable-stream,2.3.8,MIT,https://www.npmjs.com/package/archiver-utils/node_modules/readable-stream,no
+Backend services (Node.js),archiver-utils/node_modules/safe-buffer,5.1.2,MIT,https://www.npmjs.com/package/archiver-utils/node_modules/safe-buffer,no
+Backend services (Node.js),archiver-utils/node_modules/string_decoder,1.1.1,MIT,https://www.npmjs.com/package/archiver-utils/node_modules/string_decoder,no
+Backend services (Node.js),archiver/node_modules/async,3.2.6,MIT,https://www.npmjs.com/package/archiver/node_modules/async,no
+Backend services (Node.js),archiver/node_modules/tar-stream,2.2.0,MIT,https://www.npmjs.com/package/archiver/node_modules/tar-stream,no
+Backend services (Node.js),array-buffer-byte-length,1.0.2,MIT,https://www.npmjs.com/package/array-buffer-byte-length,no
+Backend services (Node.js),array-source,0.0.4,BSD-3-Clause,https://www.npmjs.com/package/array-source,no
+Backend services (Node.js),arraybuffer.prototype.slice,1.0.4,MIT,https://www.npmjs.com/package/arraybuffer.prototype.slice,no
+Backend services (Node.js),arrify,2.0.1,MIT,https://www.npmjs.com/package/arrify,no
+Backend services (Node.js),astring,1.9.0,MIT,https://www.npmjs.com/package/astring,no
+Backend services (Node.js),async,0.2.10,See package,https://www.npmjs.com/package/async,no
+Backend services (Node.js),async-function,1.0.0,MIT,https://www.npmjs.com/package/async-function,no
+Backend services (Node.js),async-retry,1.3.3,MIT,https://www.npmjs.com/package/async-retry,no
+Backend services (Node.js),asynckit,0.4.0,MIT,https://www.npmjs.com/package/asynckit,no
+Backend services (Node.js),atomic-sleep,1.0.0,MIT,https://www.npmjs.com/package/atomic-sleep,no
+Backend services (Node.js),available-typed-arrays,1.0.7,MIT,https://www.npmjs.com/package/available-typed-arrays,no
+Backend services (Node.js),avvio,9.2.0,MIT,https://www.npmjs.com/package/avvio,no
+Backend services (Node.js),axios,1.13.6,MIT,https://www.npmjs.com/package/axios,no
+Backend services (Node.js),axios/node_modules/form-data,4.0.5,MIT,https://www.npmjs.com/package/axios/node_modules/form-data,no
+Backend services (Node.js),b4a,1.8.1,Apache-2.0,https://www.npmjs.com/package/b4a,no
+Backend services (Node.js),balanced-match,4.0.4,MIT,https://www.npmjs.com/package/balanced-match,no
+Backend services (Node.js),bare-events,2.9.1,Apache-2.0,https://www.npmjs.com/package/bare-events,no
+Backend services (Node.js),bare-fs,4.7.2,Apache-2.0,https://www.npmjs.com/package/bare-fs,no
+Backend services (Node.js),bare-os,3.9.1,Apache-2.0,https://www.npmjs.com/package/bare-os,no
+Backend services (Node.js),bare-path,3.0.1,Apache-2.0,https://www.npmjs.com/package/bare-path,no
+Backend services (Node.js),bare-stream,2.13.3,Apache-2.0,https://www.npmjs.com/package/bare-stream,no
+Backend services (Node.js),bare-url,2.4.5,Apache-2.0,https://www.npmjs.com/package/bare-url,no
+Backend services (Node.js),base64-js,1.5.1,MIT,https://www.npmjs.com/package/base64-js,no
+Backend services (Node.js),bcryptjs,3.0.3,BSD-3-Clause,https://www.npmjs.com/package/bcryptjs,yes
+Backend services (Node.js),big-integer,1.6.52,Unlicense,https://www.npmjs.com/package/big-integer,no
+Backend services (Node.js),bignumber.js,9.3.1,MIT,https://www.npmjs.com/package/bignumber.js,no
+Backend services (Node.js),binary,0.3.0,MIT,https://www.npmjs.com/package/binary,no
+Backend services (Node.js),bl,4.1.0,MIT,https://www.npmjs.com/package/bl,no
+Backend services (Node.js),bl/node_modules/buffer,5.7.1,MIT,https://www.npmjs.com/package/bl/node_modules/buffer,no
+Backend services (Node.js),bluebird,3.4.7,MIT,https://www.npmjs.com/package/bluebird,no
+Backend services (Node.js),boolean,3.2.0,MIT,https://www.npmjs.com/package/boolean,no
+Backend services (Node.js),bowser,2.14.1,MIT,https://www.npmjs.com/package/bowser,no
+Backend services (Node.js),brace-expansion,5.0.5,MIT,https://www.npmjs.com/package/brace-expansion,no
+Backend services (Node.js),brotli,1.3.3,MIT,https://www.npmjs.com/package/brotli,no
+Backend services (Node.js),browserify-zlib,0.2.0,MIT,https://www.npmjs.com/package/browserify-zlib,no
+Backend services (Node.js),buffer,6.0.3,MIT,https://www.npmjs.com/package/buffer,no
+Backend services (Node.js),buffer-crc32,0.2.13,MIT,https://www.npmjs.com/package/buffer-crc32,no
+Backend services (Node.js),buffer-equal-constant-time,1.0.1,BSD-3-Clause,https://www.npmjs.com/package/buffer-equal-constant-time,no
+Backend services (Node.js),buffer-from,1.1.2,MIT,https://www.npmjs.com/package/buffer-from,no
+Backend services (Node.js),buffer-indexof-polyfill,1.0.2,MIT,https://www.npmjs.com/package/buffer-indexof-polyfill,no
+Backend services (Node.js),buffers,0.1.1,See package,https://www.npmjs.com/package/buffers,no
+Backend services (Node.js),bullmq,5.76.6,MIT,https://www.npmjs.com/package/bullmq,yes
+Backend services (Node.js),call-bind,1.0.9,MIT,https://www.npmjs.com/package/call-bind,no
+Backend services (Node.js),call-bind-apply-helpers,1.0.2,MIT,https://www.npmjs.com/package/call-bind-apply-helpers,no
+Backend services (Node.js),call-bound,1.0.4,MIT,https://www.npmjs.com/package/call-bound,no
+Backend services (Node.js),chainsaw,0.1.0,MIT/X11,https://www.npmjs.com/package/chainsaw,no
+Backend services (Node.js),chromium-bidi,16.0.1,Apache-2.0,https://www.npmjs.com/package/chromium-bidi,no
+Backend services (Node.js),cjs-module-lexer,2.3.0,MIT,https://www.npmjs.com/package/cjs-module-lexer,no
+Backend services (Node.js),cliui,8.0.1,ISC,https://www.npmjs.com/package/cliui,no
+Backend services (Node.js),cliui/node_modules/ansi-regex,5.0.1,MIT,https://www.npmjs.com/package/cliui/node_modules/ansi-regex,no
+Backend services (Node.js),cliui/node_modules/strip-ansi,6.0.1,MIT,https://www.npmjs.com/package/cliui/node_modules/strip-ansi,no
+Backend services (Node.js),clone,2.1.2,MIT,https://www.npmjs.com/package/clone,no
+Backend services (Node.js),cluster-key-slot,1.1.2,Apache-2.0,https://www.npmjs.com/package/cluster-key-slot,no
+Backend services (Node.js),color-convert,2.0.1,MIT,https://www.npmjs.com/package/color-convert,no
+Backend services (Node.js),color-name,1.1.4,MIT,https://www.npmjs.com/package/color-name,no
+Backend services (Node.js),colorette,2.0.20,MIT,https://www.npmjs.com/package/colorette,no
+Backend services (Node.js),combined-stream,1.0.8,MIT,https://www.npmjs.com/package/combined-stream,no
+Backend services (Node.js),commander,12.1.0,MIT,https://www.npmjs.com/package/commander,no
+Backend services (Node.js),compress-commons,4.1.2,MIT,https://www.npmjs.com/package/compress-commons,no
+Backend services (Node.js),concat-map,0.0.1,MIT,https://www.npmjs.com/package/concat-map,no
+Backend services (Node.js),concat-stream,2.0.0,MIT,https://www.npmjs.com/package/concat-stream,no
+Backend services (Node.js),content-disposition,1.1.0,MIT,https://www.npmjs.com/package/content-disposition,no
+Backend services (Node.js),cookie,1.1.1,MIT,https://www.npmjs.com/package/cookie,no
+Backend services (Node.js),core-util-is,1.0.3,MIT,https://www.npmjs.com/package/core-util-is,no
+Backend services (Node.js),crc-32,1.2.2,Apache-2.0,https://www.npmjs.com/package/crc-32,no
+Backend services (Node.js),crc32-stream,4.0.3,MIT,https://www.npmjs.com/package/crc32-stream,no
+Backend services (Node.js),cron-parser,4.9.0,MIT,https://www.npmjs.com/package/cron-parser,no
+Backend services (Node.js),data-uri-to-buffer,4.0.1,MIT,https://www.npmjs.com/package/data-uri-to-buffer,no
+Backend services (Node.js),data-view-buffer,1.0.2,MIT,https://www.npmjs.com/package/data-view-buffer,no
+Backend services (Node.js),data-view-byte-length,1.0.2,MIT,https://www.npmjs.com/package/data-view-byte-length,no
+Backend services (Node.js),data-view-byte-offset,1.0.1,MIT,https://www.npmjs.com/package/data-view-byte-offset,no
+Backend services (Node.js),dateformat,4.6.3,MIT,https://www.npmjs.com/package/dateformat,no
+Backend services (Node.js),dayjs,1.11.21,MIT,https://www.npmjs.com/package/dayjs,no
+Backend services (Node.js),debug,4.4.3,MIT,https://www.npmjs.com/package/debug,no
+Backend services (Node.js),debug/node_modules/supports-color,7.2.0,MIT,https://www.npmjs.com/package/debug/node_modules/supports-color,no
+Backend services (Node.js),define-data-property,1.1.4,MIT,https://www.npmjs.com/package/define-data-property,no
+Backend services (Node.js),define-properties,1.2.1,MIT,https://www.npmjs.com/package/define-properties,no
+Backend services (Node.js),delayed-stream,1.0.0,MIT,https://www.npmjs.com/package/delayed-stream,no
+Backend services (Node.js),denque,2.1.0,Apache-2.0,https://www.npmjs.com/package/denque,no
+Backend services (Node.js),depd,2.0.0,MIT,https://www.npmjs.com/package/depd,no
+Backend services (Node.js),dequal,2.0.3,MIT,https://www.npmjs.com/package/dequal,no
+Backend services (Node.js),destr,2.0.5,MIT,https://www.npmjs.com/package/destr,no
+Backend services (Node.js),detect-libc,2.1.2,Apache-2.0,https://www.npmjs.com/package/detect-libc,no
+Backend services (Node.js),detect-node,2.1.0,MIT,https://www.npmjs.com/package/detect-node,no
+Backend services (Node.js),devtools-protocol,0.0.1624250,BSD-3-Clause,https://www.npmjs.com/package/devtools-protocol,no
+Backend services (Node.js),dfa,1.2.0,MIT,https://www.npmjs.com/package/dfa,no
+Backend services (Node.js),dingbat-to-unicode,1.0.1,BSD-2-Clause,https://www.npmjs.com/package/dingbat-to-unicode,no
+Backend services (Node.js),dotenv,16.6.1,BSD-2-Clause,https://www.npmjs.com/package/dotenv,yes
+Backend services (Node.js),drizzle-orm,0.44.7,Apache-2.0,https://www.npmjs.com/package/drizzle-orm,yes
+Backend services (Node.js),duck,0.1.12,BSD,https://www.npmjs.com/package/duck,no
+Backend services (Node.js),dunder-proto,1.0.1,MIT,https://www.npmjs.com/package/dunder-proto,no
+Backend services (Node.js),duplexer2,0.1.4,BSD-3-Clause,https://www.npmjs.com/package/duplexer2,no
+Backend services (Node.js),duplexer2/node_modules/readable-stream,2.3.8,MIT,https://www.npmjs.com/package/duplexer2/node_modules/readable-stream,no
+Backend services (Node.js),duplexer2/node_modules/safe-buffer,5.1.2,MIT,https://www.npmjs.com/package/duplexer2/node_modules/safe-buffer,no
+Backend services (Node.js),duplexer2/node_modules/string_decoder,1.1.1,MIT,https://www.npmjs.com/package/duplexer2/node_modules/string_decoder,no
+Backend services (Node.js),duplexify,4.1.3,MIT,https://www.npmjs.com/package/duplexify,no
+Backend services (Node.js),ecdsa-sig-formatter,1.0.11,Apache-2.0,https://www.npmjs.com/package/ecdsa-sig-formatter,no
+Backend services (Node.js),emoji-regex,8.0.0,MIT,https://www.npmjs.com/package/emoji-regex,no
+Backend services (Node.js),end-of-stream,1.4.5,MIT,https://www.npmjs.com/package/end-of-stream,no
+Backend services (Node.js),es-abstract,1.24.2,MIT,https://www.npmjs.com/package/es-abstract,no
+Backend services (Node.js),es-abstract-get,1.0.0,MIT,https://www.npmjs.com/package/es-abstract-get,no
+Backend services (Node.js),es-define-property,1.0.1,MIT,https://www.npmjs.com/package/es-define-property,no
+Backend services (Node.js),es-errors,1.3.0,MIT,https://www.npmjs.com/package/es-errors,no
+Backend services (Node.js),es-module-lexer,2.3.2,MIT,https://www.npmjs.com/package/es-module-lexer,no
+Backend services (Node.js),es-object-atoms,1.1.2,MIT,https://www.npmjs.com/package/es-object-atoms,no
+Backend services (Node.js),es-set-tostringtag,2.1.0,MIT,https://www.npmjs.com/package/es-set-tostringtag,no
+Backend services (Node.js),es-to-primitive,1.3.4,MIT,https://www.npmjs.com/package/es-to-primitive,no
+Backend services (Node.js),es6-error,4.1.1,MIT,https://www.npmjs.com/package/es6-error,no
+Backend services (Node.js),escalade,3.2.0,MIT,https://www.npmjs.com/package/escalade,no
+Backend services (Node.js),escape-html,1.0.3,MIT,https://www.npmjs.com/package/escape-html,no
+Backend services (Node.js),escape-string-regexp,4.0.0,MIT,https://www.npmjs.com/package/escape-string-regexp,no
+Backend services (Node.js),esquery,1.7.0,BSD-3-Clause,https://www.npmjs.com/package/esquery,no
+Backend services (Node.js),estraverse,5.3.0,BSD-2-Clause,https://www.npmjs.com/package/estraverse,no
+Backend services (Node.js),event-target-shim,5.0.1,MIT,https://www.npmjs.com/package/event-target-shim,no
+Backend services (Node.js),events,3.3.0,MIT,https://www.npmjs.com/package/events,no
+Backend services (Node.js),events-universal,1.0.1,Apache-2.0,https://www.npmjs.com/package/events-universal,no
+Backend services (Node.js),exceljs,4.4.0,MIT,https://www.npmjs.com/package/exceljs,yes
+Backend services (Node.js),exceljs/node_modules/uuid,8.3.2,MIT,https://www.npmjs.com/package/exceljs/node_modules/uuid,no
+Backend services (Node.js),extend,3.0.2,MIT,https://www.npmjs.com/package/extend,no
+Backend services (Node.js),farmhash-modern,1.1.0,MIT,https://www.npmjs.com/package/farmhash-modern,no
+Backend services (Node.js),fast-copy,3.0.2,MIT,https://www.npmjs.com/package/fast-copy,no
+Backend services (Node.js),fast-csv,4.3.6,MIT,https://www.npmjs.com/package/fast-csv,no
+Backend services (Node.js),fast-decode-uri-component,1.0.1,MIT,https://www.npmjs.com/package/fast-decode-uri-component,no
+Backend services (Node.js),fast-deep-equal,3.1.3,MIT,https://www.npmjs.com/package/fast-deep-equal,no
+Backend services (Node.js),fast-fifo,1.3.2,MIT,https://www.npmjs.com/package/fast-fifo,no
+Backend services (Node.js),fast-json-stringify,6.3.0,MIT,https://www.npmjs.com/package/fast-json-stringify,no
+Backend services (Node.js),fast-querystring,1.1.2,MIT,https://www.npmjs.com/package/fast-querystring,no
+Backend services (Node.js),fast-redact,3.5.0,MIT,https://www.npmjs.com/package/fast-redact,no
+Backend services (Node.js),fast-safe-stringify,2.1.1,MIT,https://www.npmjs.com/package/fast-safe-stringify,no
+Backend services (Node.js),fast-sha256,1.3.0,Unlicense,https://www.npmjs.com/package/fast-sha256,no
+Backend services (Node.js),fast-uri,3.1.0,BSD-3-Clause,https://www.npmjs.com/package/fast-uri,no
+Backend services (Node.js),fast-xml-builder,1.1.5,MIT,https://www.npmjs.com/package/fast-xml-builder,no
+Backend services (Node.js),fast-xml-parser,5.7.2,MIT,https://www.npmjs.com/package/fast-xml-parser,no
+Backend services (Node.js),fastify,5.8.5,MIT,https://www.npmjs.com/package/fastify,yes
+Backend services (Node.js),fastify-plugin,5.1.0,MIT,https://www.npmjs.com/package/fastify-plugin,no
+Backend services (Node.js),fastq,1.20.1,ISC,https://www.npmjs.com/package/fastq,no
+Backend services (Node.js),faye-websocket,0.11.4,Apache-2.0,https://www.npmjs.com/package/faye-websocket,no
+Backend services (Node.js),fetch-blob,3.2.0,MIT,https://www.npmjs.com/package/fetch-blob,no
+Backend services (Node.js),file-source,0.6.1,BSD-3-Clause,https://www.npmjs.com/package/file-source,no
+Backend services (Node.js),find-my-way,9.5.0,MIT,https://www.npmjs.com/package/find-my-way,no
+Backend services (Node.js),firebase-admin,13.10.0,Apache-2.0,https://www.npmjs.com/package/firebase-admin,yes
+Backend services (Node.js),fluent-ffmpeg,2.1.3,MIT,https://www.npmjs.com/package/fluent-ffmpeg,no
+Backend services (Node.js),fluent-ffmpeg/node_modules/which,1.3.1,ISC,https://www.npmjs.com/package/fluent-ffmpeg/node_modules/which,no
+Backend services (Node.js),follow-redirects,1.16.0,MIT,https://www.npmjs.com/package/follow-redirects,no
+Backend services (Node.js),fontkit,2.0.4,MIT,https://www.npmjs.com/package/fontkit,no
+Backend services (Node.js),for-each,0.3.5,MIT,https://www.npmjs.com/package/for-each,no
+Backend services (Node.js),formdata-polyfill,4.0.10,MIT,https://www.npmjs.com/package/formdata-polyfill,no
+Backend services (Node.js),fs-constants,1.0.0,MIT,https://www.npmjs.com/package/fs-constants,no
+Backend services (Node.js),fs.realpath,1.0.0,ISC,https://www.npmjs.com/package/fs.realpath,no
+Backend services (Node.js),fstream,1.0.12,ISC,https://www.npmjs.com/package/fstream,no
+Backend services (Node.js),function-bind,1.1.2,MIT,https://www.npmjs.com/package/function-bind,no
+Backend services (Node.js),function.prototype.name,1.2.0,MIT,https://www.npmjs.com/package/function.prototype.name,no
+Backend services (Node.js),functional-red-black-tree,1.0.1,MIT,https://www.npmjs.com/package/functional-red-black-tree,no
+Backend services (Node.js),functions-have-names,1.2.3,MIT,https://www.npmjs.com/package/functions-have-names,no
+Backend services (Node.js),gaxios,7.1.4,Apache-2.0,https://www.npmjs.com/package/gaxios,no
+Backend services (Node.js),gaxios/node_modules/node-fetch,3.3.2,MIT,https://www.npmjs.com/package/gaxios/node_modules/node-fetch,no
+Backend services (Node.js),gcp-metadata,8.1.2,Apache-2.0,https://www.npmjs.com/package/gcp-metadata,no
+Backend services (Node.js),generator-function,2.0.1,MIT,https://www.npmjs.com/package/generator-function,no
+Backend services (Node.js),geo-tz,8.1.8,MIT,https://www.npmjs.com/package/geo-tz,yes
+Backend services (Node.js),geobuf,3.0.2,ISC,https://www.npmjs.com/package/geobuf,no
+Backend services (Node.js),get-caller-file,2.0.5,ISC,https://www.npmjs.com/package/get-caller-file,no
+Backend services (Node.js),get-func-name,2.0.2,MIT,https://www.npmjs.com/package/get-func-name,no
+Backend services (Node.js),get-intrinsic,1.3.0,MIT,https://www.npmjs.com/package/get-intrinsic,no
+Backend services (Node.js),get-proto,1.0.1,MIT,https://www.npmjs.com/package/get-proto,no
+Backend services (Node.js),get-symbol-description,1.1.0,MIT,https://www.npmjs.com/package/get-symbol-description,no
+Backend services (Node.js),glob,13.0.6,BlueOak-1.0.0,https://www.npmjs.com/package/glob,no
+Backend services (Node.js),glob-to-regexp,0.4.1,BSD-2-Clause,https://www.npmjs.com/package/glob-to-regexp,no
+Backend services (Node.js),global-agent,3.0.0,BSD-3-Clause,https://www.npmjs.com/package/global-agent,no
+Backend services (Node.js),globalthis,1.0.4,MIT,https://www.npmjs.com/package/globalthis,no
+Backend services (Node.js),google-auth-library,10.6.2,Apache-2.0,https://www.npmjs.com/package/google-auth-library,no
+Backend services (Node.js),google-gax,4.6.1,Apache-2.0,https://www.npmjs.com/package/google-gax,no
+Backend services (Node.js),google-gax/node_modules/gaxios,6.7.1,Apache-2.0,https://www.npmjs.com/package/google-gax/node_modules/gaxios,no
+Backend services (Node.js),google-gax/node_modules/gcp-metadata,6.1.1,Apache-2.0,https://www.npmjs.com/package/google-gax/node_modules/gcp-metadata,no
+Backend services (Node.js),google-gax/node_modules/google-auth-library,9.15.1,Apache-2.0,https://www.npmjs.com/package/google-gax/node_modules/google-auth-library,no
+Backend services (Node.js),google-gax/node_modules/google-logging-utils,0.0.2,Apache-2.0,https://www.npmjs.com/package/google-gax/node_modules/google-logging-utils,no
+Backend services (Node.js),google-gax/node_modules/uuid,9.0.1,MIT,https://www.npmjs.com/package/google-gax/node_modules/uuid,no
+Backend services (Node.js),google-logging-utils,1.1.3,Apache-2.0,https://www.npmjs.com/package/google-logging-utils,no
+Backend services (Node.js),gopd,1.2.0,MIT,https://www.npmjs.com/package/gopd,no
+Backend services (Node.js),graceful-fs,4.2.11,ISC,https://www.npmjs.com/package/graceful-fs,no
+Backend services (Node.js),gtoken,7.1.0,MIT,https://www.npmjs.com/package/gtoken,no
+Backend services (Node.js),gtoken/node_modules/gaxios,6.7.1,Apache-2.0,https://www.npmjs.com/package/gtoken/node_modules/gaxios,no
+Backend services (Node.js),gtoken/node_modules/uuid,9.0.1,MIT,https://www.npmjs.com/package/gtoken/node_modules/uuid,no
+Backend services (Node.js),handlebars,4.7.9,MIT,https://www.npmjs.com/package/handlebars,yes
+Backend services (Node.js),has-bigints,1.1.0,MIT,https://www.npmjs.com/package/has-bigints,no
+Backend services (Node.js),has-flag,4.0.0,MIT,https://www.npmjs.com/package/has-flag,no
+Backend services (Node.js),has-property-descriptors,1.0.2,MIT,https://www.npmjs.com/package/has-property-descriptors,no
+Backend services (Node.js),has-proto,1.2.0,MIT,https://www.npmjs.com/package/has-proto,no
+Backend services (Node.js),has-symbols,1.1.0,MIT,https://www.npmjs.com/package/has-symbols,no
+Backend services (Node.js),has-tostringtag,1.0.2,MIT,https://www.npmjs.com/package/has-tostringtag,no
+Backend services (Node.js),hasown,2.0.4,MIT,https://www.npmjs.com/package/hasown,no
+Backend services (Node.js),heap-js,2.7.1,BSD-3-Clause,https://www.npmjs.com/package/heap-js,no
+Backend services (Node.js),heic-convert,2.1.0,ISC,https://www.npmjs.com/package/heic-convert,yes
+Backend services (Node.js),heic-decode,2.1.0,ISC,https://www.npmjs.com/package/heic-decode,no
+Backend services (Node.js),helmet,8.1.0,MIT,https://www.npmjs.com/package/helmet,no
+Backend services (Node.js),help-me,5.0.0,MIT,https://www.npmjs.com/package/help-me,no
+Backend services (Node.js),html-entities,2.6.0,MIT,https://www.npmjs.com/package/html-entities,no
+Backend services (Node.js),http-errors,2.0.1,MIT,https://www.npmjs.com/package/http-errors,no
+Backend services (Node.js),http-parser-js,0.5.10,MIT,https://www.npmjs.com/package/http-parser-js,no
+Backend services (Node.js),https-proxy-agent,7.0.6,MIT,https://www.npmjs.com/package/https-proxy-agent,no
+Backend services (Node.js),iceberg-js,0.8.1,MIT,https://www.npmjs.com/package/iceberg-js,no
+Backend services (Node.js),ieee754,1.2.1,BSD-3-Clause,https://www.npmjs.com/package/ieee754,no
+Backend services (Node.js),immediate,3.0.6,MIT,https://www.npmjs.com/package/immediate,no
+Backend services (Node.js),import-in-the-middle,3.6.0,Apache-2.0,https://www.npmjs.com/package/import-in-the-middle,no
+Backend services (Node.js),import-in-the-middle/node_modules/es-module-lexer,3.0.4,MIT,https://www.npmjs.com/package/import-in-the-middle/node_modules/es-module-lexer,no
+Backend services (Node.js),inflight,1.0.6,ISC,https://www.npmjs.com/package/inflight,no
+Backend services (Node.js),inherits,2.0.4,ISC,https://www.npmjs.com/package/inherits,no
+Backend services (Node.js),internal-slot,1.1.0,MIT,https://www.npmjs.com/package/internal-slot,no
+Backend services (Node.js),ioredis,5.10.1,MIT,https://www.npmjs.com/package/ioredis,yes
+Backend services (Node.js),ipaddr.js,2.3.0,MIT,https://www.npmjs.com/package/ipaddr.js,no
+Backend services (Node.js),is-array-buffer,3.0.5,MIT,https://www.npmjs.com/package/is-array-buffer,no
+Backend services (Node.js),is-async-function,2.1.1,MIT,https://www.npmjs.com/package/is-async-function,no
+Backend services (Node.js),is-bigint,1.1.0,MIT,https://www.npmjs.com/package/is-bigint,no
+Backend services (Node.js),is-boolean-object,1.2.2,MIT,https://www.npmjs.com/package/is-boolean-object,no
+Backend services (Node.js),is-callable,1.2.7,MIT,https://www.npmjs.com/package/is-callable,no
+Backend services (Node.js),is-core-module,2.18.0,MIT,https://www.npmjs.com/package/is-core-module,no
+Backend services (Node.js),is-data-view,1.0.2,MIT,https://www.npmjs.com/package/is-data-view,no
+Backend services (Node.js),is-date-object,1.1.0,MIT,https://www.npmjs.com/package/is-date-object,no
+Backend services (Node.js),is-document.all,1.0.0,MIT,https://www.npmjs.com/package/is-document.all,no
+Backend services (Node.js),is-finalizationregistry,1.1.1,MIT,https://www.npmjs.com/package/is-finalizationregistry,no
+Backend services (Node.js),is-fullwidth-code-point,3.0.0,MIT,https://www.npmjs.com/package/is-fullwidth-code-point,no
+Backend services (Node.js),is-generator-function,1.1.2,MIT,https://www.npmjs.com/package/is-generator-function,no
+Backend services (Node.js),is-map,2.0.3,MIT,https://www.npmjs.com/package/is-map,no
+Backend services (Node.js),is-negative-zero,2.0.3,MIT,https://www.npmjs.com/package/is-negative-zero,no
+Backend services (Node.js),is-number-object,1.1.1,MIT,https://www.npmjs.com/package/is-number-object,no
+Backend services (Node.js),is-regex,1.2.1,MIT,https://www.npmjs.com/package/is-regex,no
+Backend services (Node.js),is-set,2.0.3,MIT,https://www.npmjs.com/package/is-set,no
+Backend services (Node.js),is-shared-array-buffer,1.0.4,MIT,https://www.npmjs.com/package/is-shared-array-buffer,no
+Backend services (Node.js),is-stream,2.0.1,MIT,https://www.npmjs.com/package/is-stream,no
+Backend services (Node.js),is-string,1.1.1,MIT,https://www.npmjs.com/package/is-string,no
+Backend services (Node.js),is-symbol,1.1.1,MIT,https://www.npmjs.com/package/is-symbol,no
+Backend services (Node.js),is-typed-array,1.1.15,MIT,https://www.npmjs.com/package/is-typed-array,no
+Backend services (Node.js),is-weakmap,2.0.2,MIT,https://www.npmjs.com/package/is-weakmap,no
+Backend services (Node.js),is-weakref,1.1.1,MIT,https://www.npmjs.com/package/is-weakref,no
+Backend services (Node.js),is-weakset,2.0.4,MIT,https://www.npmjs.com/package/is-weakset,no
+Backend services (Node.js),isarray,1.0.0,MIT,https://www.npmjs.com/package/isarray,no
+Backend services (Node.js),isexe,2.0.0,ISC,https://www.npmjs.com/package/isexe,no
+Backend services (Node.js),jose,6.2.3,MIT,https://www.npmjs.com/package/jose,yes
+Backend services (Node.js),joycon,3.1.1,MIT,https://www.npmjs.com/package/joycon,no
+Backend services (Node.js),jpeg-js,0.4.4,BSD-3-Clause,https://www.npmjs.com/package/jpeg-js,no
+Backend services (Node.js),js-cookie,3.0.5,MIT,https://www.npmjs.com/package/js-cookie,no
+Backend services (Node.js),js-md5,0.8.3,MIT,https://www.npmjs.com/package/js-md5,no
+Backend services (Node.js),json-bigint,1.0.0,MIT,https://www.npmjs.com/package/json-bigint,no
+Backend services (Node.js),json-schema,0.4.0,(AFL-2.1 OR BSD-3-Clause),https://www.npmjs.com/package/json-schema,no
+Backend services (Node.js),json-schema-ref-resolver,3.0.0,MIT,https://www.npmjs.com/package/json-schema-ref-resolver,no
+Backend services (Node.js),json-schema-resolver,3.0.0,MIT,https://www.npmjs.com/package/json-schema-resolver,no
+Backend services (Node.js),json-schema-traverse,1.0.0,MIT,https://www.npmjs.com/package/json-schema-traverse,no
+Backend services (Node.js),json-stringify-safe,5.0.1,ISC,https://www.npmjs.com/package/json-stringify-safe,no
+Backend services (Node.js),jsonrepair,3.15.0,ISC,https://www.npmjs.com/package/jsonrepair,no
+Backend services (Node.js),jsonwebtoken,9.0.3,MIT,https://www.npmjs.com/package/jsonwebtoken,yes
+Backend services (Node.js),jszip,3.10.1,(MIT OR GPL-3.0-or-later),https://www.npmjs.com/package/jszip,no
+Backend services (Node.js),jszip/node_modules/readable-stream,2.3.8,MIT,https://www.npmjs.com/package/jszip/node_modules/readable-stream,no
+Backend services (Node.js),jszip/node_modules/safe-buffer,5.1.2,MIT,https://www.npmjs.com/package/jszip/node_modules/safe-buffer,no
+Backend services (Node.js),jszip/node_modules/string_decoder,1.1.1,MIT,https://www.npmjs.com/package/jszip/node_modules/string_decoder,no
+Backend services (Node.js),jwa,2.0.1,MIT,https://www.npmjs.com/package/jwa,no
+Backend services (Node.js),jwks-rsa,3.2.2,MIT,https://www.npmjs.com/package/jwks-rsa,no
+Backend services (Node.js),jwks-rsa/node_modules/jose,4.15.9,MIT,https://www.npmjs.com/package/jwks-rsa/node_modules/jose,no
+Backend services (Node.js),jws,4.0.1,MIT,https://www.npmjs.com/package/jws,no
+Backend services (Node.js),lazystream,1.0.1,MIT,https://www.npmjs.com/package/lazystream,no
+Backend services (Node.js),lazystream/node_modules/readable-stream,2.3.8,MIT,https://www.npmjs.com/package/lazystream/node_modules/readable-stream,no
+Backend services (Node.js),lazystream/node_modules/safe-buffer,5.1.2,MIT,https://www.npmjs.com/package/lazystream/node_modules/safe-buffer,no
+Backend services (Node.js),lazystream/node_modules/string_decoder,1.1.1,MIT,https://www.npmjs.com/package/lazystream/node_modules/string_decoder,no
+Backend services (Node.js),libheif-js,1.19.8,LGPL-3.0,https://www.npmjs.com/package/libheif-js,no
+Backend services (Node.js),lie,3.3.0,MIT,https://www.npmjs.com/package/lie,no
+Backend services (Node.js),light-my-request,6.6.0,BSD-3-Clause,https://www.npmjs.com/package/light-my-request,no
+Backend services (Node.js),light-my-request/node_modules/process-warning,4.0.1,MIT,https://www.npmjs.com/package/light-my-request/node_modules/process-warning,no
+Backend services (Node.js),limiter,1.1.5,See package,https://www.npmjs.com/package/limiter,no
+Backend services (Node.js),linebreak,1.1.0,MIT,https://www.npmjs.com/package/linebreak,no
+Backend services (Node.js),linebreak/node_modules/base64-js,0.0.8,MIT,https://www.npmjs.com/package/linebreak/node_modules/base64-js,no
+Backend services (Node.js),listenercount,1.0.1,ISC,https://www.npmjs.com/package/listenercount,no
+Backend services (Node.js),livekit-server-sdk,2.17.0,Apache-2.0,https://www.npmjs.com/package/livekit-server-sdk,yes
+Backend services (Node.js),livekit-server-sdk/node_modules/jose,5.10.0,MIT,https://www.npmjs.com/package/livekit-server-sdk/node_modules/jose,no
+Backend services (Node.js),lodash.camelcase,4.3.0,MIT,https://www.npmjs.com/package/lodash.camelcase,no
+Backend services (Node.js),lodash.clonedeep,4.5.0,MIT,https://www.npmjs.com/package/lodash.clonedeep,no
+Backend services (Node.js),lodash.defaults,4.2.0,MIT,https://www.npmjs.com/package/lodash.defaults,no
+Backend services (Node.js),lodash.difference,4.5.0,MIT,https://www.npmjs.com/package/lodash.difference,no
+Backend services (Node.js),lodash.escaperegexp,4.1.2,MIT,https://www.npmjs.com/package/lodash.escaperegexp,no
+Backend services (Node.js),lodash.flatten,4.4.0,MIT,https://www.npmjs.com/package/lodash.flatten,no
+Backend services (Node.js),lodash.groupby,4.6.0,MIT,https://www.npmjs.com/package/lodash.groupby,no
+Backend services (Node.js),lodash.includes,4.3.0,MIT,https://www.npmjs.com/package/lodash.includes,no
+Backend services (Node.js),lodash.isarguments,3.1.0,MIT,https://www.npmjs.com/package/lodash.isarguments,no
+Backend services (Node.js),lodash.isboolean,3.0.3,MIT,https://www.npmjs.com/package/lodash.isboolean,no
+Backend services (Node.js),lodash.isequal,4.5.0,MIT,https://www.npmjs.com/package/lodash.isequal,no
+Backend services (Node.js),lodash.isfunction,3.0.9,MIT,https://www.npmjs.com/package/lodash.isfunction,no
+Backend services (Node.js),lodash.isinteger,4.0.4,MIT,https://www.npmjs.com/package/lodash.isinteger,no
+Backend services (Node.js),lodash.isnil,4.0.0,MIT,https://www.npmjs.com/package/lodash.isnil,no
+Backend services (Node.js),lodash.isnumber,3.0.3,MIT,https://www.npmjs.com/package/lodash.isnumber,no
+Backend services (Node.js),lodash.isplainobject,4.0.6,MIT,https://www.npmjs.com/package/lodash.isplainobject,no
+Backend services (Node.js),lodash.isstring,4.0.1,MIT,https://www.npmjs.com/package/lodash.isstring,no
+Backend services (Node.js),lodash.isundefined,3.0.1,MIT,https://www.npmjs.com/package/lodash.isundefined,no
+Backend services (Node.js),lodash.once,4.1.1,MIT,https://www.npmjs.com/package/lodash.once,no
+Backend services (Node.js),lodash.union,4.6.0,MIT,https://www.npmjs.com/package/lodash.union,no
+Backend services (Node.js),lodash.uniq,4.5.0,MIT,https://www.npmjs.com/package/lodash.uniq,no
+Backend services (Node.js),long,5.3.2,Apache-2.0,https://www.npmjs.com/package/long,no
+Backend services (Node.js),lop,0.4.2,BSD-2-Clause,https://www.npmjs.com/package/lop,no
+Backend services (Node.js),lru-cache,11.3.5,BlueOak-1.0.0,https://www.npmjs.com/package/lru-cache,no
+Backend services (Node.js),lru-memoizer,2.3.0,MIT,https://www.npmjs.com/package/lru-memoizer,no
+Backend services (Node.js),lru-memoizer/node_modules/lru-cache,6.0.0,ISC,https://www.npmjs.com/package/lru-memoizer/node_modules/lru-cache,no
+Backend services (Node.js),lru-memoizer/node_modules/yallist,4.0.0,ISC,https://www.npmjs.com/package/lru-memoizer/node_modules/yallist,no
+Backend services (Node.js),luxon,3.7.2,MIT,https://www.npmjs.com/package/luxon,no
+Backend services (Node.js),magic-string,0.30.21,MIT,https://www.npmjs.com/package/magic-string,no
+Backend services (Node.js),mammoth,1.12.2,BSD-2-Clause,https://www.npmjs.com/package/mammoth,yes
+Backend services (Node.js),mammoth/node_modules/argparse,1.0.10,MIT,https://www.npmjs.com/package/mammoth/node_modules/argparse,no
+Backend services (Node.js),mammoth/node_modules/sprintf-js,1.0.3,BSD-3-Clause,https://www.npmjs.com/package/mammoth/node_modules/sprintf-js,no
+Backend services (Node.js),mammoth/node_modules/xmlbuilder,10.1.1,MIT,https://www.npmjs.com/package/mammoth/node_modules/xmlbuilder,no
+Backend services (Node.js),matcher,3.0.0,MIT,https://www.npmjs.com/package/matcher,no
+Backend services (Node.js),math-intrinsics,1.1.0,MIT,https://www.npmjs.com/package/math-intrinsics,no
+Backend services (Node.js),meriyah,6.1.4,ISC,https://www.npmjs.com/package/meriyah,no
+Backend services (Node.js),mime,3.0.0,MIT,https://www.npmjs.com/package/mime,no
+Backend services (Node.js),mime-db,1.52.0,MIT,https://www.npmjs.com/package/mime-db,no
+Backend services (Node.js),mime-types,2.1.35,MIT,https://www.npmjs.com/package/mime-types,no
+Backend services (Node.js),minimatch,10.2.5,BlueOak-1.0.0,https://www.npmjs.com/package/minimatch,no
+Backend services (Node.js),minimist,1.2.8,MIT,https://www.npmjs.com/package/minimist,no
+Backend services (Node.js),minipass,7.1.3,BlueOak-1.0.0,https://www.npmjs.com/package/minipass,no
+Backend services (Node.js),mitt,3.0.1,MIT,https://www.npmjs.com/package/mitt,no
+Backend services (Node.js),mkdirp,0.5.6,MIT,https://www.npmjs.com/package/mkdirp,no
+Backend services (Node.js),mnemonist,0.40.0,MIT,https://www.npmjs.com/package/mnemonist,no
+Backend services (Node.js),modern-tar,0.7.6,MIT,https://www.npmjs.com/package/modern-tar,no
+Backend services (Node.js),module-details-from-path,1.0.4,MIT,https://www.npmjs.com/package/module-details-from-path,no
+Backend services (Node.js),ms,2.1.3,MIT,https://www.npmjs.com/package/ms,no
+Backend services (Node.js),msgpackr,2.0.1,MIT,https://www.npmjs.com/package/msgpackr,no
+Backend services (Node.js),msgpackr-extract,3.0.3,MIT,https://www.npmjs.com/package/msgpackr-extract,no
+Backend services (Node.js),neo-async,2.6.2,MIT,https://www.npmjs.com/package/neo-async,no
+Backend services (Node.js),node-abi,3.95.0,MIT,https://www.npmjs.com/package/node-abi,no
+Backend services (Node.js),node-abort-controller,3.1.1,MIT,https://www.npmjs.com/package/node-abort-controller,no
+Backend services (Node.js),node-domexception,1.0.0,MIT,https://www.npmjs.com/package/node-domexception,no
+Backend services (Node.js),node-fetch,2.7.0,MIT,https://www.npmjs.com/package/node-fetch,no
+Backend services (Node.js),node-fetch-native,1.6.7,MIT,https://www.npmjs.com/package/node-fetch-native,no
+Backend services (Node.js),node-gyp-build,4.8.4,MIT,https://www.npmjs.com/package/node-gyp-build,no
+Backend services (Node.js),node-gyp-build-optional-packages,5.2.2,MIT,https://www.npmjs.com/package/node-gyp-build-optional-packages,no
+Backend services (Node.js),node-readable-to-web-readable-stream,0.4.2,MIT,https://www.npmjs.com/package/node-readable-to-web-readable-stream,no
+Backend services (Node.js),normalize-path,3.0.0,MIT,https://www.npmjs.com/package/normalize-path,no
+Backend services (Node.js),object-hash,3.0.0,MIT,https://www.npmjs.com/package/object-hash,no
+Backend services (Node.js),object-inspect,1.13.4,MIT,https://www.npmjs.com/package/object-inspect,no
+Backend services (Node.js),object-keys,1.1.1,MIT,https://www.npmjs.com/package/object-keys,no
+Backend services (Node.js),object.assign,4.1.7,MIT,https://www.npmjs.com/package/object.assign,no
+Backend services (Node.js),obliterator,2.0.5,MIT,https://www.npmjs.com/package/obliterator,no
+Backend services (Node.js),ofetch,1.5.1,MIT,https://www.npmjs.com/package/ofetch,no
+Backend services (Node.js),on-exit-leak-free,2.1.2,MIT,https://www.npmjs.com/package/on-exit-leak-free,no
+Backend services (Node.js),once,1.4.0,ISC,https://www.npmjs.com/package/once,no
+Backend services (Node.js),onnxruntime-common,1.24.3,MIT,https://www.npmjs.com/package/onnxruntime-common,no
+Backend services (Node.js),onnxruntime-node,1.24.3,MIT,https://www.npmjs.com/package/onnxruntime-node,no
+Backend services (Node.js),openai,6.48.0,Apache-2.0,https://www.npmjs.com/package/openai,no
+Backend services (Node.js),openapi-types,12.1.3,MIT,https://www.npmjs.com/package/openapi-types,no
+Backend services (Node.js),option,0.2.4,BSD-2-Clause,https://www.npmjs.com/package/option,no
+Backend services (Node.js),own-keys,1.0.2,MIT,https://www.npmjs.com/package/own-keys,no
+Backend services (Node.js),p-retry,4.6.2,MIT,https://www.npmjs.com/package/p-retry,no
+Backend services (Node.js),pako,1.0.11,(MIT AND Zlib),https://www.npmjs.com/package/pako,no
+Backend services (Node.js),path-expression-matcher,1.5.0,MIT,https://www.npmjs.com/package/path-expression-matcher,no
+Backend services (Node.js),path-is-absolute,1.0.1,MIT,https://www.npmjs.com/package/path-is-absolute,no
+Backend services (Node.js),path-parse,1.0.7,MIT,https://www.npmjs.com/package/path-parse,no
+Backend services (Node.js),path-scurry,2.0.2,BlueOak-1.0.0,https://www.npmjs.com/package/path-scurry,no
+Backend services (Node.js),path-source,0.1.3,BSD-3-Clause,https://www.npmjs.com/package/path-source,no
+Backend services (Node.js),pbf,3.3.0,BSD-3-Clause,https://www.npmjs.com/package/pbf,no
+Backend services (Node.js),pdf-lib,1.17.1,MIT,https://www.npmjs.com/package/pdf-lib,yes
+Backend services (Node.js),pdf-lib/node_modules/tslib,1.14.1,0BSD,https://www.npmjs.com/package/pdf-lib/node_modules/tslib,no
+Backend services (Node.js),pdf-to-png-converter,3.18.0,MIT,https://www.npmjs.com/package/pdf-to-png-converter,yes
+Backend services (Node.js),pdf-to-png-converter/node_modules/pdfjs-dist,5.6.205,Apache-2.0,https://www.npmjs.com/package/pdf-to-png-converter/node_modules/pdfjs-dist,no
+Backend services (Node.js),pdfjs-dist,4.10.38,Apache-2.0,https://www.npmjs.com/package/pdfjs-dist,yes
+Backend services (Node.js),pdfkit,0.19.1,MIT,https://www.npmjs.com/package/pdfkit,yes
+Backend services (Node.js),pg,8.20.0,MIT,https://www.npmjs.com/package/pg,yes
+Backend services (Node.js),pg-cloudflare,1.3.0,MIT,https://www.npmjs.com/package/pg-cloudflare,no
+Backend services (Node.js),pg-connection-string,2.12.0,MIT,https://www.npmjs.com/package/pg-connection-string,no
+Backend services (Node.js),pg-int8,1.0.1,ISC,https://www.npmjs.com/package/pg-int8,no
+Backend services (Node.js),pg-pool,3.13.0,MIT,https://www.npmjs.com/package/pg-pool,no
+Backend services (Node.js),pg-protocol,1.13.0,MIT,https://www.npmjs.com/package/pg-protocol,no
+Backend services (Node.js),pg-types,2.2.0,MIT,https://www.npmjs.com/package/pg-types,no
+Backend services (Node.js),pgpass,1.0.5,MIT,https://www.npmjs.com/package/pgpass,no
+Backend services (Node.js),pidusage,4.0.1,MIT,https://www.npmjs.com/package/pidusage,no
+Backend services (Node.js),pino,10.3.1,MIT,https://www.npmjs.com/package/pino,no
+Backend services (Node.js),pino-abstract-transport,3.0.0,MIT,https://www.npmjs.com/package/pino-abstract-transport,no
+Backend services (Node.js),pino-pretty,11.3.0,MIT,https://www.npmjs.com/package/pino-pretty,no
+Backend services (Node.js),pino-pretty/node_modules/pino-abstract-transport,2.0.0,MIT,https://www.npmjs.com/package/pino-pretty/node_modules/pino-abstract-transport,no
+Backend services (Node.js),pino-pretty/node_modules/readable-stream,4.7.0,MIT,https://www.npmjs.com/package/pino-pretty/node_modules/readable-stream,no
+Backend services (Node.js),pino-pretty/node_modules/secure-json-parse,2.7.0,BSD-3-Clause,https://www.npmjs.com/package/pino-pretty/node_modules/secure-json-parse,no
+Backend services (Node.js),pino-std-serializers,7.1.0,MIT,https://www.npmjs.com/package/pino-std-serializers,no
+Backend services (Node.js),png-js,1.1.0,See package,https://www.npmjs.com/package/png-js,no
+Backend services (Node.js),pngjs,6.0.0,MIT,https://www.npmjs.com/package/pngjs,no
+Backend services (Node.js),point-in-polygon-hao,1.2.4,MIT,https://www.npmjs.com/package/point-in-polygon-hao,no
+Backend services (Node.js),possible-typed-array-names,1.1.0,MIT,https://www.npmjs.com/package/possible-typed-array-names,no
+Backend services (Node.js),postgres-array,2.0.0,MIT,https://www.npmjs.com/package/postgres-array,no
+Backend services (Node.js),postgres-bytea,1.0.1,MIT,https://www.npmjs.com/package/postgres-bytea,no
+Backend services (Node.js),postgres-date,1.0.7,MIT,https://www.npmjs.com/package/postgres-date,no
+Backend services (Node.js),postgres-interval,1.2.0,MIT,https://www.npmjs.com/package/postgres-interval,no
+Backend services (Node.js),process,0.11.10,MIT,https://www.npmjs.com/package/process,no
+Backend services (Node.js),process-nextick-args,2.0.1,MIT,https://www.npmjs.com/package/process-nextick-args,no
+Backend services (Node.js),process-warning,5.0.0,MIT,https://www.npmjs.com/package/process-warning,no
+Backend services (Node.js),proto3-json-serializer,2.0.2,Apache-2.0,https://www.npmjs.com/package/proto3-json-serializer,no
+Backend services (Node.js),protobufjs,7.5.6,BSD-3-Clause,https://www.npmjs.com/package/protobufjs,no
+Backend services (Node.js),protocol-buffers-schema,3.6.1,MIT,https://www.npmjs.com/package/protocol-buffers-schema,no
+Backend services (Node.js),proxy-from-env,1.1.0,MIT,https://www.npmjs.com/package/proxy-from-env,no
+Backend services (Node.js),pump,3.0.4,MIT,https://www.npmjs.com/package/pump,no
+Backend services (Node.js),puppeteer-core,25.1.0,Apache-2.0,https://www.npmjs.com/package/puppeteer-core,yes
+Backend services (Node.js),qs,6.15.1,BSD-3-Clause,https://www.npmjs.com/package/qs,no
+Backend services (Node.js),quick-format-unescaped,4.0.4,MIT,https://www.npmjs.com/package/quick-format-unescaped,no
+Backend services (Node.js),readable-stream,3.6.2,MIT,https://www.npmjs.com/package/readable-stream,no
+Backend services (Node.js),readdir-glob,1.1.3,Apache-2.0,https://www.npmjs.com/package/readdir-glob,no
+Backend services (Node.js),readdir-glob/node_modules/balanced-match,1.0.2,MIT,https://www.npmjs.com/package/readdir-glob/node_modules/balanced-match,no
+Backend services (Node.js),readdir-glob/node_modules/brace-expansion,2.1.7,MIT,https://www.npmjs.com/package/readdir-glob/node_modules/brace-expansion,no
+Backend services (Node.js),readdir-glob/node_modules/minimatch,5.1.9,ISC,https://www.npmjs.com/package/readdir-glob/node_modules/minimatch,no
+Backend services (Node.js),real-require,0.2.0,MIT,https://www.npmjs.com/package/real-require,no
+Backend services (Node.js),redis-errors,1.2.0,MIT,https://www.npmjs.com/package/redis-errors,no
+Backend services (Node.js),redis-parser,3.0.0,MIT,https://www.npmjs.com/package/redis-parser,no
+Backend services (Node.js),reflect.getprototypeof,1.0.10,MIT,https://www.npmjs.com/package/reflect.getprototypeof,no
+Backend services (Node.js),regexp.prototype.flags,1.5.4,MIT,https://www.npmjs.com/package/regexp.prototype.flags,no
+Backend services (Node.js),require-directory,2.1.1,MIT,https://www.npmjs.com/package/require-directory,no
+Backend services (Node.js),require-from-string,2.0.2,MIT,https://www.npmjs.com/package/require-from-string,no
+Backend services (Node.js),require-in-the-middle,8.0.1,MIT,https://www.npmjs.com/package/require-in-the-middle,no
+Backend services (Node.js),resolve,1.22.14,MIT,https://www.npmjs.com/package/resolve,no
+Backend services (Node.js),resolve-protobuf-schema,2.1.0,MIT,https://www.npmjs.com/package/resolve-protobuf-schema,no
+Backend services (Node.js),restructure,3.0.2,MIT,https://www.npmjs.com/package/restructure,no
+Backend services (Node.js),ret,0.5.0,MIT,https://www.npmjs.com/package/ret,no
+Backend services (Node.js),retry,0.13.1,MIT,https://www.npmjs.com/package/retry,no
+Backend services (Node.js),retry-request,7.0.2,MIT,https://www.npmjs.com/package/retry-request,no
+Backend services (Node.js),reusify,1.1.0,MIT,https://www.npmjs.com/package/reusify,no
+Backend services (Node.js),rfdc,1.4.1,MIT,https://www.npmjs.com/package/rfdc,no
+Backend services (Node.js),rimraf,2.7.1,ISC,https://www.npmjs.com/package/rimraf,no
+Backend services (Node.js),rimraf/node_modules/balanced-match,1.0.2,MIT,https://www.npmjs.com/package/rimraf/node_modules/balanced-match,no
+Backend services (Node.js),rimraf/node_modules/brace-expansion,1.1.21,MIT,https://www.npmjs.com/package/rimraf/node_modules/brace-expansion,no
+Backend services (Node.js),rimraf/node_modules/glob,7.2.3,ISC,https://www.npmjs.com/package/rimraf/node_modules/glob,no
+Backend services (Node.js),rimraf/node_modules/minimatch,3.1.5,ISC,https://www.npmjs.com/package/rimraf/node_modules/minimatch,no
+Backend services (Node.js),roarr,2.15.4,BSD-3-Clause,https://www.npmjs.com/package/roarr,no
+Backend services (Node.js),robust-predicates,3.0.3,Unlicense,https://www.npmjs.com/package/robust-predicates,no
+Backend services (Node.js),safe-array-concat,1.1.4,MIT,https://www.npmjs.com/package/safe-array-concat,no
+Backend services (Node.js),safe-array-concat/node_modules/isarray,2.0.5,MIT,https://www.npmjs.com/package/safe-array-concat/node_modules/isarray,no
+Backend services (Node.js),safe-buffer,5.2.1,MIT,https://www.npmjs.com/package/safe-buffer,no
+Backend services (Node.js),safe-push-apply,1.0.0,MIT,https://www.npmjs.com/package/safe-push-apply,no
+Backend services (Node.js),safe-push-apply/node_modules/isarray,2.0.5,MIT,https://www.npmjs.com/package/safe-push-apply/node_modules/isarray,no
+Backend services (Node.js),safe-regex-test,1.1.0,MIT,https://www.npmjs.com/package/safe-regex-test,no
+Backend services (Node.js),safe-regex2,5.1.1,MIT,https://www.npmjs.com/package/safe-regex2,no
+Backend services (Node.js),safe-stable-stringify,2.5.0,MIT,https://www.npmjs.com/package/safe-stable-stringify,no
+Backend services (Node.js),saxes,5.0.1,ISC,https://www.npmjs.com/package/saxes,no
+Backend services (Node.js),scmp,2.1.0,BSD-3-Clause,https://www.npmjs.com/package/scmp,no
+Backend services (Node.js),secure-json-parse,4.1.0,BSD-3-Clause,https://www.npmjs.com/package/secure-json-parse,no
+Backend services (Node.js),semifies,1.0.0,Apache-2.0,https://www.npmjs.com/package/semifies,no
+Backend services (Node.js),semver,7.7.4,ISC,https://www.npmjs.com/package/semver,no
+Backend services (Node.js),semver-compare,1.0.0,MIT,https://www.npmjs.com/package/semver-compare,no
+Backend services (Node.js),serialize-error,7.0.1,MIT,https://www.npmjs.com/package/serialize-error,no
+Backend services (Node.js),set-cookie-parser,2.7.2,MIT,https://www.npmjs.com/package/set-cookie-parser,no
+Backend services (Node.js),set-function-length,1.2.2,MIT,https://www.npmjs.com/package/set-function-length,no
+Backend services (Node.js),set-function-name,2.0.2,MIT,https://www.npmjs.com/package/set-function-name,no
+Backend services (Node.js),set-proto,1.0.0,MIT,https://www.npmjs.com/package/set-proto,no
+Backend services (Node.js),setimmediate,1.0.5,MIT,https://www.npmjs.com/package/setimmediate,no
+Backend services (Node.js),setprototypeof,1.2.0,ISC,https://www.npmjs.com/package/setprototypeof,no
+Backend services (Node.js),shapefile,0.6.6,BSD-3-Clause,https://www.npmjs.com/package/shapefile,no
+Backend services (Node.js),shapefile/node_modules/commander,2.20.3,MIT,https://www.npmjs.com/package/shapefile/node_modules/commander,no
+Backend services (Node.js),sharp,0.34.5,Apache-2.0,https://www.npmjs.com/package/sharp,yes
+Backend services (Node.js),shimmer,1.2.1,BSD-2-Clause,https://www.npmjs.com/package/shimmer,no
+Backend services (Node.js),side-channel,1.1.0,MIT,https://www.npmjs.com/package/side-channel,no
+Backend services (Node.js),side-channel-list,1.0.1,MIT,https://www.npmjs.com/package/side-channel-list,no
+Backend services (Node.js),side-channel-map,1.0.1,MIT,https://www.npmjs.com/package/side-channel-map,no
+Backend services (Node.js),side-channel-weakmap,1.0.2,MIT,https://www.npmjs.com/package/side-channel-weakmap,no
+Backend services (Node.js),slice-source,0.4.1,BSD-3-Clause,https://www.npmjs.com/package/slice-source,no
+Backend services (Node.js),sonic-boom,4.2.1,MIT,https://www.npmjs.com/package/sonic-boom,no
+Backend services (Node.js),source-map,0.6.1,BSD-3-Clause,https://www.npmjs.com/package/source-map,no
+Backend services (Node.js),split2,4.2.0,ISC,https://www.npmjs.com/package/split2,no
+Backend services (Node.js),sprintf-js,1.1.3,BSD-3-Clause,https://www.npmjs.com/package/sprintf-js,no
+Backend services (Node.js),standard-as-callback,2.1.0,MIT,https://www.npmjs.com/package/standard-as-callback,no
+Backend services (Node.js),standardwebhooks,1.0.0,MIT,https://www.npmjs.com/package/standardwebhooks,no
+Backend services (Node.js),statuses,2.0.2,MIT,https://www.npmjs.com/package/statuses,no
+Backend services (Node.js),std-env,3.10.0,MIT,https://www.npmjs.com/package/std-env,no
+Backend services (Node.js),stop-iteration-iterator,1.1.0,MIT,https://www.npmjs.com/package/stop-iteration-iterator,no
+Backend services (Node.js),stream-events,1.0.5,MIT,https://www.npmjs.com/package/stream-events,no
+Backend services (Node.js),stream-shift,1.0.3,MIT,https://www.npmjs.com/package/stream-shift,no
+Backend services (Node.js),stream-source,0.3.5,BSD-3-Clause,https://www.npmjs.com/package/stream-source,no
+Backend services (Node.js),streamx,2.28.0,MIT,https://www.npmjs.com/package/streamx,no
+Backend services (Node.js),string-width,4.2.3,MIT,https://www.npmjs.com/package/string-width,no
+Backend services (Node.js),string-width/node_modules/ansi-regex,5.0.1,MIT,https://www.npmjs.com/package/string-width/node_modules/ansi-regex,no
+Backend services (Node.js),string-width/node_modules/strip-ansi,6.0.1,MIT,https://www.npmjs.com/package/string-width/node_modules/strip-ansi,no
+Backend services (Node.js),string.prototype.trim,1.2.11,MIT,https://www.npmjs.com/package/string.prototype.trim,no
+Backend services (Node.js),string.prototype.trimend,1.0.10,MIT,https://www.npmjs.com/package/string.prototype.trimend,no
+Backend services (Node.js),string.prototype.trimstart,1.0.8,MIT,https://www.npmjs.com/package/string.prototype.trimstart,no
+Backend services (Node.js),string_decoder,1.3.0,MIT,https://www.npmjs.com/package/string_decoder,no
+Backend services (Node.js),strip-json-comments,3.1.1,MIT,https://www.npmjs.com/package/strip-json-comments,no
+Backend services (Node.js),strnum,2.2.3,MIT,https://www.npmjs.com/package/strnum,no
+Backend services (Node.js),stubs,3.0.0,MIT,https://www.npmjs.com/package/stubs,no
+Backend services (Node.js),supports-preserve-symlinks-flag,1.0.0,MIT,https://www.npmjs.com/package/supports-preserve-symlinks-flag,no
+Backend services (Node.js),svix,1.92.2,MIT,https://www.npmjs.com/package/svix,yes
+Backend services (Node.js),tar-fs,3.1.2,MIT,https://www.npmjs.com/package/tar-fs,no
+Backend services (Node.js),tar-stream,3.2.0,MIT,https://www.npmjs.com/package/tar-stream,no
+Backend services (Node.js),teeny-request,9.0.0,Apache-2.0,https://www.npmjs.com/package/teeny-request,no
+Backend services (Node.js),teeny-request/node_modules/agent-base,6.0.2,MIT,https://www.npmjs.com/package/teeny-request/node_modules/agent-base,no
+Backend services (Node.js),teeny-request/node_modules/http-proxy-agent,5.0.0,MIT,https://www.npmjs.com/package/teeny-request/node_modules/http-proxy-agent,no
+Backend services (Node.js),teeny-request/node_modules/https-proxy-agent,5.0.1,MIT,https://www.npmjs.com/package/teeny-request/node_modules/https-proxy-agent,no
+Backend services (Node.js),teeny-request/node_modules/uuid,9.0.1,MIT,https://www.npmjs.com/package/teeny-request/node_modules/uuid,no
+Backend services (Node.js),teex,1.0.1,MIT,https://www.npmjs.com/package/teex,no
+Backend services (Node.js),text-decoder,1.2.7,Apache-2.0,https://www.npmjs.com/package/text-decoder,no
+Backend services (Node.js),text-encoding,0.6.4,Unlicense,https://www.npmjs.com/package/text-encoding,no
+Backend services (Node.js),thread-stream,4.0.0,MIT,https://www.npmjs.com/package/thread-stream,no
+Backend services (Node.js),tiny-inflate,1.0.3,MIT,https://www.npmjs.com/package/tiny-inflate,no
+Backend services (Node.js),tmp,0.2.5,MIT,https://www.npmjs.com/package/tmp,no
+Backend services (Node.js),toad-cache,3.7.0,MIT,https://www.npmjs.com/package/toad-cache,no
+Backend services (Node.js),toidentifier,1.0.1,MIT,https://www.npmjs.com/package/toidentifier,no
+Backend services (Node.js),tr46,0.0.3,MIT,https://www.npmjs.com/package/tr46,no
+Backend services (Node.js),traverse,0.3.10,MIT,https://www.npmjs.com/package/traverse,no
+Backend services (Node.js),tslib,2.8.1,0BSD,https://www.npmjs.com/package/tslib,no
+Backend services (Node.js),twilio,6.0.2,MIT,https://www.npmjs.com/package/twilio,yes
+Backend services (Node.js),twilio/node_modules/agent-base,6.0.2,MIT,https://www.npmjs.com/package/twilio/node_modules/agent-base,no
+Backend services (Node.js),twilio/node_modules/https-proxy-agent,5.0.1,MIT,https://www.npmjs.com/package/twilio/node_modules/https-proxy-agent,no
+Backend services (Node.js),twilio/node_modules/xmlbuilder,13.0.2,MIT,https://www.npmjs.com/package/twilio/node_modules/xmlbuilder,no
+Backend services (Node.js),type-fest,0.13.1,(MIT OR CC0-1.0),https://www.npmjs.com/package/type-fest,no
+Backend services (Node.js),typed-array-buffer,1.0.3,MIT,https://www.npmjs.com/package/typed-array-buffer,no
+Backend services (Node.js),typed-array-byte-length,1.0.3,MIT,https://www.npmjs.com/package/typed-array-byte-length,no
+Backend services (Node.js),typed-array-byte-offset,1.0.5,MIT,https://www.npmjs.com/package/typed-array-byte-offset,no
+Backend services (Node.js),typed-array-length,1.0.8,MIT,https://www.npmjs.com/package/typed-array-length,no
+Backend services (Node.js),typed-query-selector,2.12.2,MIT,https://www.npmjs.com/package/typed-query-selector,no
+Backend services (Node.js),typedarray,0.0.6,MIT,https://www.npmjs.com/package/typedarray,no
+Backend services (Node.js),typedarray.prototype.slice,1.0.6,MIT,https://www.npmjs.com/package/typedarray.prototype.slice,no
+Backend services (Node.js),typescript,5.9.3,Apache-2.0,https://www.npmjs.com/package/typescript,no
+Backend services (Node.js),ufo,1.6.4,MIT,https://www.npmjs.com/package/ufo,no
+Backend services (Node.js),uglify-js,3.19.3,BSD-2-Clause,https://www.npmjs.com/package/uglify-js,no
+Backend services (Node.js),unbox-primitive,1.1.0,MIT,https://www.npmjs.com/package/unbox-primitive,no
+Backend services (Node.js),underscore,1.13.8,MIT,https://www.npmjs.com/package/underscore,no
+Backend services (Node.js),undici-types,6.21.0,MIT,https://www.npmjs.com/package/undici-types,no
+Backend services (Node.js),unicode-properties,1.4.1,MIT,https://www.npmjs.com/package/unicode-properties,no
+Backend services (Node.js),unicode-trie,2.0.0,MIT,https://www.npmjs.com/package/unicode-trie,no
+Backend services (Node.js),unicode-trie/node_modules/pako,0.2.9,MIT,https://www.npmjs.com/package/unicode-trie/node_modules/pako,no
+Backend services (Node.js),unzipper,0.10.14,MIT,https://www.npmjs.com/package/unzipper,no
+Backend services (Node.js),unzipper/node_modules/readable-stream,2.3.8,MIT,https://www.npmjs.com/package/unzipper/node_modules/readable-stream,no
+Backend services (Node.js),unzipper/node_modules/safe-buffer,5.1.2,MIT,https://www.npmjs.com/package/unzipper/node_modules/safe-buffer,no
+Backend services (Node.js),unzipper/node_modules/string_decoder,1.1.1,MIT,https://www.npmjs.com/package/unzipper/node_modules/string_decoder,no
+Backend services (Node.js),util-deprecate,1.0.2,MIT,https://www.npmjs.com/package/util-deprecate,no
+Backend services (Node.js),web-streams-polyfill,3.3.3,MIT,https://www.npmjs.com/package/web-streams-polyfill,no
+Backend services (Node.js),webdriver-bidi-protocol,0.4.2,Apache-2.0,https://www.npmjs.com/package/webdriver-bidi-protocol,no
+Backend services (Node.js),webidl-conversions,3.0.1,BSD-2-Clause,https://www.npmjs.com/package/webidl-conversions,no
+Backend services (Node.js),websocket-driver,0.7.5,Apache-2.0,https://www.npmjs.com/package/websocket-driver,no
+Backend services (Node.js),websocket-extensions,0.1.4,Apache-2.0,https://www.npmjs.com/package/websocket-extensions,no
+Backend services (Node.js),whatwg-url,5.0.0,MIT,https://www.npmjs.com/package/whatwg-url,no
+Backend services (Node.js),which-boxed-primitive,1.1.1,MIT,https://www.npmjs.com/package/which-boxed-primitive,no
+Backend services (Node.js),which-builtin-type,1.2.1,MIT,https://www.npmjs.com/package/which-builtin-type,no
+Backend services (Node.js),which-builtin-type/node_modules/isarray,2.0.5,MIT,https://www.npmjs.com/package/which-builtin-type/node_modules/isarray,no
+Backend services (Node.js),which-collection,1.0.2,MIT,https://www.npmjs.com/package/which-collection,no
+Backend services (Node.js),which-typed-array,1.1.24,MIT,https://www.npmjs.com/package/which-typed-array,no
+Backend services (Node.js),wordwrap,1.0.0,MIT,https://www.npmjs.com/package/wordwrap,no
+Backend services (Node.js),wrap-ansi,7.0.0,MIT,https://www.npmjs.com/package/wrap-ansi,no
+Backend services (Node.js),wrap-ansi/node_modules/ansi-regex,5.0.1,MIT,https://www.npmjs.com/package/wrap-ansi/node_modules/ansi-regex,no
+Backend services (Node.js),wrap-ansi/node_modules/strip-ansi,6.0.1,MIT,https://www.npmjs.com/package/wrap-ansi/node_modules/strip-ansi,no
+Backend services (Node.js),wrappy,1.0.2,ISC,https://www.npmjs.com/package/wrappy,no
+Backend services (Node.js),ws,8.21.0,MIT,https://www.npmjs.com/package/ws,no
+Backend services (Node.js),xmlchars,2.2.0,MIT,https://www.npmjs.com/package/xmlchars,no
+Backend services (Node.js),xtend,4.0.2,MIT,https://www.npmjs.com/package/xtend,no
+Backend services (Node.js),y18n,5.0.8,ISC,https://www.npmjs.com/package/y18n,no
+Backend services (Node.js),yaml,2.8.4,ISC,https://www.npmjs.com/package/yaml,no
+Backend services (Node.js),yargs,17.7.2,MIT,https://www.npmjs.com/package/yargs,no
+Backend services (Node.js),yargs-parser,21.1.1,ISC,https://www.npmjs.com/package/yargs-parser,no
+Backend services (Node.js),yocto-queue,0.1.0,MIT,https://www.npmjs.com/package/yocto-queue,no
+Backend services (Node.js),zip-stream,4.1.1,MIT,https://www.npmjs.com/package/zip-stream,no
+Backend services (Node.js),zip-stream/node_modules/archiver-utils,3.0.4,MIT,https://www.npmjs.com/package/zip-stream/node_modules/archiver-utils,no
+Backend services (Node.js),zip-stream/node_modules/balanced-match,1.0.2,MIT,https://www.npmjs.com/package/zip-stream/node_modules/balanced-match,no
+Backend services (Node.js),zip-stream/node_modules/brace-expansion,1.1.21,MIT,https://www.npmjs.com/package/zip-stream/node_modules/brace-expansion,no
+Backend services (Node.js),zip-stream/node_modules/glob,7.2.3,ISC,https://www.npmjs.com/package/zip-stream/node_modules/glob,no
+Backend services (Node.js),zip-stream/node_modules/minimatch,3.1.5,ISC,https://www.npmjs.com/package/zip-stream/node_modules/minimatch,no
+Backend services (Node.js),zod,3.25.76,MIT,https://www.npmjs.com/package/zod,yes
+Backend services (Node.js),zod-to-json-schema,3.25.2,ISC,https://www.npmjs.com/package/zod-to-json-schema,no
+ios-native,CwlCatchException,2.2.1,ISC,https://github.com/mattgallagher/CwlCatchException,
+ios-native,CwlCatchExceptionSupport,2.2.1,ISC,https://github.com/mattgallagher/CwlCatchException,
+ios-native,DKImagePickerController,4.3.9,MIT,https://github.com/zhangao0086/DKImagePickerController,
+ios-native,DKPhotoGallery,0.0.19,MIT,https://github.com/zhangao0086/DKPhotoGallery,
+ios-native,Firebase,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseABTesting,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseCore,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseCoreInternal,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseInstallations,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseMessaging,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseRemoteConfig,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseRemoteConfigInterop,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseSharedSwift,12.15.0,Apache-2.0,https://developers.google.com/,
+ios-native,GoogleDataTransport,10.1.0,Apache-2.0,https://developers.google.com/,
+ios-native,GoogleUtilities,8.1.2,Apache-2.0,https://github.com/google/GoogleUtilities,
+ios-native,libwebp,1.5.0,BSD,https://developers.google.com/speed/webp/,
+ios-native,nanopb,3.30910.0,zlib,https://github.com/nanopb/nanopb,
+ios-native,PromisesObjC,2.4.1,Apache-2.0,https://github.com/google/promises,
+ios-native,SDWebImage,5.21.7,MIT,https://github.com/SDWebImage/SDWebImage,
+ios-native,SDWebImageWebPCoder,0.15.0,MIT,https://github.com/SDWebImage/SDWebImageWebPCoder,
+ios-native,Sentry,8.58.2,mit,https://github.com/getsentry/sentry-cocoa,
+ios-native,SwiftyGif,5.4.5,MIT,https://github.com/kirualex/SwiftyGif,
+ios-native,WebRTC-SDK,125.6422.06,BSD,https://github.com/webrtc-sdk/Specs,
+android-native,androidx.activity:activity,1.12.4,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.activity/activity/1.12.4,image_picker_android
+android-native,androidx.annotation:annotation,1.1.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.annotation/annotation/1.1.0,flutter_webrtc
+android-native,androidx.annotation:annotation,1.7.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.annotation/annotation/1.7.0,"firebase_core, firebase_remote_config"
+android-native,androidx.annotation:annotation,1.7.1,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.annotation/annotation/1.7.1,firebase_messaging
+android-native,androidx.annotation:annotation,1.9.1,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.annotation/annotation/1.9.1,"app_links, file_picker, flutter_plugin_android_lifecycle, image_picker_android, path_provider_android, share_plus, url_launcher_android"
+android-native,androidx.browser:browser,1.9.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.browser/browser/1.9.0,url_launcher_android
+android-native,androidx.core:core,1.13.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.13.0,geolocator_android
+android-native,androidx.core:core,1.15.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.15.0,file_picker
+android-native,androidx.core:core,1.17.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.17.0,url_launcher_android
+android-native,androidx.core:core,1.18.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.18.0,image_picker_android
+android-native,androidx.core:core,1.3.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.3.0,flutter_local_notifications
+android-native,androidx.core:core-ktx,1.15.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core-ktx/1.15.0,file_picker
+android-native,androidx.core:core-ktx,1.16.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core-ktx/1.16.0,share_plus
+android-native,androidx.core:core-ktx,1.8.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core-ktx/1.8.0,flutter_tts
+android-native,androidx.datastore:datastore,1.1.7,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.datastore/datastore/1.1.7,shared_preferences_android
+android-native,androidx.datastore:datastore-preferences,1.1.7,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.datastore/datastore-preferences/1.1.7,shared_preferences_android
+android-native,androidx.exifinterface:exifinterface,1.4.2,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.exifinterface/exifinterface/1.4.2,"flutter_image_compress_common, image_picker_android, native_exif"
+android-native,androidx.heifwriter:heifwriter,1.0.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.heifwriter/heifwriter/1.0.0,flutter_image_compress_common
+android-native,androidx.lifecycle:lifecycle-runtime,2.8.7,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.lifecycle/lifecycle-runtime/2.8.7,file_picker
+android-native,androidx.localbroadcastmanager:localbroadcastmanager,1.1.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.localbroadcastmanager/localbroadcastmanager/1.1.0,firebase_messaging
+android-native,androidx.media:media,1.1.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.media/media/1.1.0,flutter_local_notifications
+android-native,androidx.preference:preference,1.2.1,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.preference/preference/1.2.1,shared_preferences_android
+android-native,androidx.security:security-crypto,1.1.0-alpha06,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.security/security-crypto/1.1.0-alpha06,flutter_secure_storage
+android-native,com.android.tools:desugar_jdk_libs,2.1.4,"GNU General Public License, version 2, with the Classpath Exception",https://mvnrepository.com/artifact/com.android.tools/desugar_jdk_libs/2.1.4,DirtView
+android-native,com.github.davidliu:audioswitch,89582c47c9a04c62f90aa5e57251af4800a62c9a,Unknown,https://mvnrepository.com/artifact/com.github.davidliu/audioswitch/89582c47c9a04c62f90aa5e57251af4800a62c9a,flutter_webrtc
+android-native,com.github.paramsen:noise,2.0.0,Unknown,https://mvnrepository.com/artifact/com.github.paramsen/noise/2.0.0,livekit_client
+android-native,com.google.android.gms:play-services-location,21.2.0,Android Software Development Kit License,https://mvnrepository.com/artifact/com.google.android.gms/play-services-location/21.2.0,geolocator_android
+android-native,com.google.code.gson:gson,2.12.0,Apache-2.0,https://mvnrepository.com/artifact/com.google.code.gson/gson/2.12.0,flutter_local_notifications
+android-native,com.google.crypto.tink:tink-android,1.9.0,"Apache License, Version 2.0",https://mvnrepository.com/artifact/com.google.crypto.tink/tink-android/1.9.0,flutter_secure_storage
+android-native,com.google.guava:guava,33.4.0-android,Unknown,https://mvnrepository.com/artifact/com.google.guava/guava/33.4.0-android,camerawesome
+android-native,commons-io:commons-io,2.16.1,Unknown,https://mvnrepository.com/artifact/commons-io/commons-io/2.16.1,flutter_image_compress_common
+android-native,io.github.webrtc-sdk:android,125.6422.03,The 3-Clause BSD License,https://mvnrepository.com/artifact/io.github.webrtc-sdk/android/125.6422.03,"flutter_webrtc, livekit_client"
+android-native,io.reactivex.rxjava3:rxandroid,3.0.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/io.reactivex.rxjava3/rxandroid/3.0.0,camerawesome
+android-native,io.reactivex.rxjava3:rxjava,3.0.4,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/io.reactivex.rxjava3/rxjava/3.0.4,camerawesome
+android-native,io.sentry:sentry-android,8.41.0,MIT,https://mvnrepository.com/artifact/io.sentry/sentry-android/8.41.0,sentry_flutter
+android-native,org.apache.tika:tika-core,3.2.3,Unknown,https://mvnrepository.com/artifact/org.apache.tika/tika-core/3.2.3,file_picker
+android-native,org.jetbrains.kotlinx:kotlinx-coroutines-android,1.7.3,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.7.3,camerawesome

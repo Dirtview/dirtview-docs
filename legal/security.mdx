@@ -1,0 +1,31 @@
+---
+title: "Data privacy and security policy"
+description: "High-level information about DirtView data privacy and security practices."
+icon: "shield-halved"
+---
+
+<Warning>**Draft for counsel review.** This page is not final. The Software as a Service Agreement controls if anything here conflicts with it.</Warning>
+
+This is the data privacy and security policy referred to in Section 7.1 of the Software as a Service Agreement.
+
+Section 6:
+
+> The Subscription Services do not replace the need for Customer to maintain regular data backups or redundant data archives. Provider shall maintain all commercially reasonable backup and recovery practices; however, recovery is not guaranteed.
+
+## What DirtView uses
+
+DirtView uses Clerk for sign-in and JWT verification. DirtView uses Supabase PostgreSQL and Storage. DirtView uses tenant-scoped resources and database row-level security as described in the architecture documentation. DirtView uses Sentry for error monitoring. The application uploads and downloads files through Supabase Storage signed URLs.
+
+{/* CONFIRM: encryption at rest and in transit, hosting regions, backup frequency, access controls, and any other security practice to publish. */}
+
+## Your responsibilities
+
+You are responsible for your Customer Data, your Customer Systems, your Access Credentials, and access to the Subscription Services through your systems and credentials. You must use safeguards to administer Access Credentials securely, prevent unauthorized access, and control the content and use of Customer Data. These duties come from Sections 7.3 and 7.4 of the Software as a Service Agreement.
+
+## Privacy
+
+Read the [Website Privacy Policy](https://www.dirtview.com/privacy). Send privacy requests to [privacy@dirtview.com](mailto:privacy@dirtview.com).
+
+## Incident response
+
+Read the [incident response plan](/legal/incident-response) for the public plan. To report a security issue, email [support@dirtview.com](mailto:support@dirtview.com).

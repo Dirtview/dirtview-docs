@@ -181,6 +181,18 @@
               "help/glossary",
               "help/support"
             ]
+          },
+          {
+            "group": "Legal & security",
+            "icon": "scale-balanced",
+            "pages": [
+              "legal/index",
+              "legal/open-source",
+              "legal/third-party-materials",
+              "legal/ai-acceptable-use-policy",
+              "legal/security",
+              "legal/incident-response"
+            ]
           }
         ]
       },
