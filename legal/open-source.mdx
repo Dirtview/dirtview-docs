@@ -1251,4 +1251,84 @@ The lockfile does not provide enough information to exclude transitive packages 
 
 ## iOS and Android native libraries
 
-You can also find these notices in the DirtView app under Settings > About > Open Source Licenses.
+The Flutter packages above include native code for iOS and Android. The native libraries they bring in are listed here, and their notices are on this page.
+
+### iOS (CocoaPods)
+
+<Accordion title="All iOS libraries (23)">
+
+| Library | Version | License |
+| --- | --- | --- |
+| [CwlCatchException](https://github.com/mattgallagher/CwlCatchException) | 2.2.1 | ISC |
+| [CwlCatchExceptionSupport](https://github.com/mattgallagher/CwlCatchException) | 2.2.1 | ISC |
+| [DKImagePickerController](https://github.com/zhangao0086/DKImagePickerController) | 4.3.9 | MIT |
+| [DKPhotoGallery](https://github.com/zhangao0086/DKPhotoGallery) | 0.0.19 | MIT |
+| [Firebase](https://firebase.google.com) | 12.15.0 | Apache-2.0 |
+| [FirebaseABTesting](https://firebase.google.com) | 12.15.0 | Apache-2.0 |
+| [FirebaseCore](https://firebase.google.com) | 12.15.0 | Apache-2.0 |
+| [FirebaseCoreInternal](https://firebase.google.com) | 12.15.0 | Apache-2.0 |
+| [FirebaseInstallations](https://firebase.google.com) | 12.15.0 | Apache-2.0 |
+| [FirebaseMessaging](https://firebase.google.com) | 12.15.0 | Apache-2.0 |
+| [FirebaseRemoteConfig](https://firebase.google.com) | 12.15.0 | Apache-2.0 |
+| [FirebaseRemoteConfigInterop](https://firebase.google.com) | 12.15.0 | Apache-2.0 |
+| [FirebaseSharedSwift](https://developers.google.com/) | 12.15.0 | Apache-2.0 |
+| [GoogleDataTransport](https://developers.google.com/) | 10.1.0 | Apache-2.0 |
+| [GoogleUtilities](https://github.com/google/GoogleUtilities) | 8.1.2 | Apache-2.0 |
+| [libwebp](https://developers.google.com/speed/webp/) | 1.5.0 | BSD |
+| [nanopb](https://github.com/nanopb/nanopb) | 3.30910.0 | zlib |
+| [PromisesObjC](https://github.com/google/promises) | 2.4.1 | Apache-2.0 |
+| [SDWebImage](https://github.com/SDWebImage/SDWebImage) | 5.21.7 | MIT |
+| [SDWebImageWebPCoder](https://github.com/SDWebImage/SDWebImageWebPCoder) | 0.15.0 | MIT |
+| [Sentry](https://github.com/getsentry/sentry-cocoa) | 8.58.2 | mit |
+| [SwiftyGif](https://github.com/kirualex/SwiftyGif) | 5.4.5 | MIT |
+| [WebRTC-SDK](https://github.com/webrtc-sdk/Specs) | 125.6422.06 | BSD |
+
+</Accordion>
+
+### Android
+
+Android libraries declared by DirtView and by the Flutter plugins above. Libraries resolved at build time through version catalogs or BOMs (for example Firebase) are covered by the notice of the plugin that brings them in.
+
+<Accordion title="All Android libraries (37)">
+
+| Library | Version | License | Declared by |
+| --- | --- | --- | --- |
+| [androidx.activity:activity](https://mvnrepository.com/artifact/androidx.activity/activity/1.12.4) | 1.12.4 | The Apache Software License, Version 2.0 | image_picker_android |
+| [androidx.annotation:annotation](https://mvnrepository.com/artifact/androidx.annotation/annotation/1.1.0) | 1.1.0 | The Apache Software License, Version 2.0 | flutter_webrtc |
+| [androidx.annotation:annotation](https://mvnrepository.com/artifact/androidx.annotation/annotation/1.7.0) | 1.7.0 | The Apache Software License, Version 2.0 | firebase_core, firebase_remote_config |
+| [androidx.annotation:annotation](https://mvnrepository.com/artifact/androidx.annotation/annotation/1.7.1) | 1.7.1 | The Apache Software License, Version 2.0 | firebase_messaging |
+| [androidx.annotation:annotation](https://mvnrepository.com/artifact/androidx.annotation/annotation/1.9.1) | 1.9.1 | The Apache Software License, Version 2.0 | app_links, file_picker, flutter_plugin_android_lifecycle, image_picker_android, path_provider_android, share_plus, url_launcher_android |
+| [androidx.browser:browser](https://mvnrepository.com/artifact/androidx.browser/browser/1.9.0) | 1.9.0 | The Apache Software License, Version 2.0 | url_launcher_android |
+| [androidx.core:core](https://mvnrepository.com/artifact/androidx.core/core/1.13.0) | 1.13.0 | The Apache Software License, Version 2.0 | geolocator_android |
+| [androidx.core:core](https://mvnrepository.com/artifact/androidx.core/core/1.15.0) | 1.15.0 | The Apache Software License, Version 2.0 | file_picker |
+| [androidx.core:core](https://mvnrepository.com/artifact/androidx.core/core/1.17.0) | 1.17.0 | The Apache Software License, Version 2.0 | url_launcher_android |
+| [androidx.core:core](https://mvnrepository.com/artifact/androidx.core/core/1.18.0) | 1.18.0 | The Apache Software License, Version 2.0 | image_picker_android |
+| [androidx.core:core](https://mvnrepository.com/artifact/androidx.core/core/1.3.0) | 1.3.0 | The Apache Software License, Version 2.0 | flutter_local_notifications |
+| [androidx.core:core-ktx](https://mvnrepository.com/artifact/androidx.core/core-ktx/1.15.0) | 1.15.0 | The Apache Software License, Version 2.0 | file_picker |
+| [androidx.core:core-ktx](https://mvnrepository.com/artifact/androidx.core/core-ktx/1.16.0) | 1.16.0 | The Apache Software License, Version 2.0 | share_plus |
+| [androidx.core:core-ktx](https://mvnrepository.com/artifact/androidx.core/core-ktx/1.8.0) | 1.8.0 | The Apache Software License, Version 2.0 | flutter_tts |
+| [androidx.datastore:datastore](https://mvnrepository.com/artifact/androidx.datastore/datastore/1.1.7) | 1.1.7 | The Apache Software License, Version 2.0 | shared_preferences_android |
+| [androidx.datastore:datastore-preferences](https://mvnrepository.com/artifact/androidx.datastore/datastore-preferences/1.1.7) | 1.1.7 | The Apache Software License, Version 2.0 | shared_preferences_android |
+| [androidx.exifinterface:exifinterface](https://mvnrepository.com/artifact/androidx.exifinterface/exifinterface/1.4.2) | 1.4.2 | The Apache Software License, Version 2.0 | flutter_image_compress_common, image_picker_android, native_exif |
+| [androidx.heifwriter:heifwriter](https://mvnrepository.com/artifact/androidx.heifwriter/heifwriter/1.0.0) | 1.0.0 | The Apache Software License, Version 2.0 | flutter_image_compress_common |
+| [androidx.lifecycle:lifecycle-runtime](https://mvnrepository.com/artifact/androidx.lifecycle/lifecycle-runtime/2.8.7) | 2.8.7 | The Apache Software License, Version 2.0 | file_picker |
+| [androidx.localbroadcastmanager:localbroadcastmanager](https://mvnrepository.com/artifact/androidx.localbroadcastmanager/localbroadcastmanager/1.1.0) | 1.1.0 | The Apache Software License, Version 2.0 | firebase_messaging |
+| [androidx.media:media](https://mvnrepository.com/artifact/androidx.media/media/1.1.0) | 1.1.0 | The Apache Software License, Version 2.0 | flutter_local_notifications |
+| [androidx.preference:preference](https://mvnrepository.com/artifact/androidx.preference/preference/1.2.1) | 1.2.1 | The Apache Software License, Version 2.0 | shared_preferences_android |
+| [androidx.security:security-crypto](https://mvnrepository.com/artifact/androidx.security/security-crypto/1.1.0-alpha06) | 1.1.0-alpha06 | The Apache Software License, Version 2.0 | flutter_secure_storage |
+| [com.android.tools:desugar_jdk_libs](https://mvnrepository.com/artifact/com.android.tools/desugar_jdk_libs/2.1.4) | 2.1.4 | GNU General Public License, version 2, with the Classpath Exception | DirtView |
+| [com.github.davidliu:audioswitch](https://mvnrepository.com/artifact/com.github.davidliu/audioswitch/89582c47c9a04c62f90aa5e57251af4800a62c9a) | 89582c47c9a04c62f90aa5e57251af4800a62c9a | Unknown | flutter_webrtc |
+| [com.github.paramsen:noise](https://mvnrepository.com/artifact/com.github.paramsen/noise/2.0.0) | 2.0.0 | Unknown | livekit_client |
+| [com.google.android.gms:play-services-location](https://mvnrepository.com/artifact/com.google.android.gms/play-services-location/21.2.0) | 21.2.0 | Android Software Development Kit License | geolocator_android |
+| [com.google.code.gson:gson](https://mvnrepository.com/artifact/com.google.code.gson/gson/2.12.0) | 2.12.0 | Apache-2.0 | flutter_local_notifications |
+| [com.google.crypto.tink:tink-android](https://mvnrepository.com/artifact/com.google.crypto.tink/tink-android/1.9.0) | 1.9.0 | Apache License, Version 2.0 | flutter_secure_storage |
+| [com.google.guava:guava](https://mvnrepository.com/artifact/com.google.guava/guava/33.4.0-android) | 33.4.0-android | Unknown | camerawesome |
+| [commons-io:commons-io](https://mvnrepository.com/artifact/commons-io/commons-io/2.16.1) | 2.16.1 | Unknown | flutter_image_compress_common |
+| [io.github.webrtc-sdk:android](https://mvnrepository.com/artifact/io.github.webrtc-sdk/android/125.6422.03) | 125.6422.03 | The 3-Clause BSD License | flutter_webrtc, livekit_client |
+| [io.reactivex.rxjava3:rxandroid](https://mvnrepository.com/artifact/io.reactivex.rxjava3/rxandroid/3.0.0) | 3.0.0 | The Apache Software License, Version 2.0 | camerawesome |
+| [io.reactivex.rxjava3:rxjava](https://mvnrepository.com/artifact/io.reactivex.rxjava3/rxjava/3.0.4) | 3.0.4 | The Apache Software License, Version 2.0 | camerawesome |
+| [io.sentry:sentry-android](https://mvnrepository.com/artifact/io.sentry/sentry-android/8.41.0) | 8.41.0 | MIT | sentry_flutter |
+| [org.apache.tika:tika-core](https://mvnrepository.com/artifact/org.apache.tika/tika-core/3.2.3) | 3.2.3 | Unknown | file_picker |
+| [org.jetbrains.kotlinx:kotlinx-coroutines-android](https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.7.3) | 1.7.3 | The Apache Software License, Version 2.0 | camerawesome |
+
+</Accordion>

@@ -1116,3 +1116,63 @@ Backend services (Node.js),zip-stream/node_modules/glob,7.2.3,ISC,https://www.np
 Backend services (Node.js),zip-stream/node_modules/minimatch,3.1.5,ISC,https://www.npmjs.com/package/zip-stream/node_modules/minimatch,no
 Backend services (Node.js),zod,3.25.76,MIT,https://www.npmjs.com/package/zod,yes
 Backend services (Node.js),zod-to-json-schema,3.25.2,ISC,https://www.npmjs.com/package/zod-to-json-schema,no
+ios-native,CwlCatchException,2.2.1,ISC,https://github.com/mattgallagher/CwlCatchException,
+ios-native,CwlCatchExceptionSupport,2.2.1,ISC,https://github.com/mattgallagher/CwlCatchException,
+ios-native,DKImagePickerController,4.3.9,MIT,https://github.com/zhangao0086/DKImagePickerController,
+ios-native,DKPhotoGallery,0.0.19,MIT,https://github.com/zhangao0086/DKPhotoGallery,
+ios-native,Firebase,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseABTesting,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseCore,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseCoreInternal,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseInstallations,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseMessaging,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseRemoteConfig,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseRemoteConfigInterop,12.15.0,Apache-2.0,https://firebase.google.com,
+ios-native,FirebaseSharedSwift,12.15.0,Apache-2.0,https://developers.google.com/,
+ios-native,GoogleDataTransport,10.1.0,Apache-2.0,https://developers.google.com/,
+ios-native,GoogleUtilities,8.1.2,Apache-2.0,https://github.com/google/GoogleUtilities,
+ios-native,libwebp,1.5.0,BSD,https://developers.google.com/speed/webp/,
+ios-native,nanopb,3.30910.0,zlib,https://github.com/nanopb/nanopb,
+ios-native,PromisesObjC,2.4.1,Apache-2.0,https://github.com/google/promises,
+ios-native,SDWebImage,5.21.7,MIT,https://github.com/SDWebImage/SDWebImage,
+ios-native,SDWebImageWebPCoder,0.15.0,MIT,https://github.com/SDWebImage/SDWebImageWebPCoder,
+ios-native,Sentry,8.58.2,mit,https://github.com/getsentry/sentry-cocoa,
+ios-native,SwiftyGif,5.4.5,MIT,https://github.com/kirualex/SwiftyGif,
+ios-native,WebRTC-SDK,125.6422.06,BSD,https://github.com/webrtc-sdk/Specs,
+android-native,androidx.activity:activity,1.12.4,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.activity/activity/1.12.4,image_picker_android
+android-native,androidx.annotation:annotation,1.1.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.annotation/annotation/1.1.0,flutter_webrtc
+android-native,androidx.annotation:annotation,1.7.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.annotation/annotation/1.7.0,"firebase_core, firebase_remote_config"
+android-native,androidx.annotation:annotation,1.7.1,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.annotation/annotation/1.7.1,firebase_messaging
+android-native,androidx.annotation:annotation,1.9.1,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.annotation/annotation/1.9.1,"app_links, file_picker, flutter_plugin_android_lifecycle, image_picker_android, path_provider_android, share_plus, url_launcher_android"
+android-native,androidx.browser:browser,1.9.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.browser/browser/1.9.0,url_launcher_android
+android-native,androidx.core:core,1.13.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.13.0,geolocator_android
+android-native,androidx.core:core,1.15.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.15.0,file_picker
+android-native,androidx.core:core,1.17.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.17.0,url_launcher_android
+android-native,androidx.core:core,1.18.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.18.0,image_picker_android
+android-native,androidx.core:core,1.3.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core/1.3.0,flutter_local_notifications
+android-native,androidx.core:core-ktx,1.15.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core-ktx/1.15.0,file_picker
+android-native,androidx.core:core-ktx,1.16.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core-ktx/1.16.0,share_plus
+android-native,androidx.core:core-ktx,1.8.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.core/core-ktx/1.8.0,flutter_tts
+android-native,androidx.datastore:datastore,1.1.7,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.datastore/datastore/1.1.7,shared_preferences_android
+android-native,androidx.datastore:datastore-preferences,1.1.7,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.datastore/datastore-preferences/1.1.7,shared_preferences_android
+android-native,androidx.exifinterface:exifinterface,1.4.2,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.exifinterface/exifinterface/1.4.2,"flutter_image_compress_common, image_picker_android, native_exif"
+android-native,androidx.heifwriter:heifwriter,1.0.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.heifwriter/heifwriter/1.0.0,flutter_image_compress_common
+android-native,androidx.lifecycle:lifecycle-runtime,2.8.7,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.lifecycle/lifecycle-runtime/2.8.7,file_picker
+android-native,androidx.localbroadcastmanager:localbroadcastmanager,1.1.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.localbroadcastmanager/localbroadcastmanager/1.1.0,firebase_messaging
+android-native,androidx.media:media,1.1.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.media/media/1.1.0,flutter_local_notifications
+android-native,androidx.preference:preference,1.2.1,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.preference/preference/1.2.1,shared_preferences_android
+android-native,androidx.security:security-crypto,1.1.0-alpha06,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/androidx.security/security-crypto/1.1.0-alpha06,flutter_secure_storage
+android-native,com.android.tools:desugar_jdk_libs,2.1.4,"GNU General Public License, version 2, with the Classpath Exception",https://mvnrepository.com/artifact/com.android.tools/desugar_jdk_libs/2.1.4,DirtView
+android-native,com.github.davidliu:audioswitch,89582c47c9a04c62f90aa5e57251af4800a62c9a,Unknown,https://mvnrepository.com/artifact/com.github.davidliu/audioswitch/89582c47c9a04c62f90aa5e57251af4800a62c9a,flutter_webrtc
+android-native,com.github.paramsen:noise,2.0.0,Unknown,https://mvnrepository.com/artifact/com.github.paramsen/noise/2.0.0,livekit_client
+android-native,com.google.android.gms:play-services-location,21.2.0,Android Software Development Kit License,https://mvnrepository.com/artifact/com.google.android.gms/play-services-location/21.2.0,geolocator_android
+android-native,com.google.code.gson:gson,2.12.0,Apache-2.0,https://mvnrepository.com/artifact/com.google.code.gson/gson/2.12.0,flutter_local_notifications
+android-native,com.google.crypto.tink:tink-android,1.9.0,"Apache License, Version 2.0",https://mvnrepository.com/artifact/com.google.crypto.tink/tink-android/1.9.0,flutter_secure_storage
+android-native,com.google.guava:guava,33.4.0-android,Unknown,https://mvnrepository.com/artifact/com.google.guava/guava/33.4.0-android,camerawesome
+android-native,commons-io:commons-io,2.16.1,Unknown,https://mvnrepository.com/artifact/commons-io/commons-io/2.16.1,flutter_image_compress_common
+android-native,io.github.webrtc-sdk:android,125.6422.03,The 3-Clause BSD License,https://mvnrepository.com/artifact/io.github.webrtc-sdk/android/125.6422.03,"flutter_webrtc, livekit_client"
+android-native,io.reactivex.rxjava3:rxandroid,3.0.0,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/io.reactivex.rxjava3/rxandroid/3.0.0,camerawesome
+android-native,io.reactivex.rxjava3:rxjava,3.0.4,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/io.reactivex.rxjava3/rxjava/3.0.4,camerawesome
+android-native,io.sentry:sentry-android,8.41.0,MIT,https://mvnrepository.com/artifact/io.sentry/sentry-android/8.41.0,sentry_flutter
+android-native,org.apache.tika:tika-core,3.2.3,Unknown,https://mvnrepository.com/artifact/org.apache.tika/tika-core/3.2.3,file_picker
+android-native,org.jetbrains.kotlinx:kotlinx-coroutines-android,1.7.3,"The Apache Software License, Version 2.0",https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.7.3,camerawesome
