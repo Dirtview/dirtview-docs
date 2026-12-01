@@ -1,0 +1,48 @@
+---
+title: "Third-party services and AI"
+description: "Third-party services used with DirtView."
+icon: "cloud"
+---
+
+<Warning>**Draft for counsel review.** This page is not final. The Software as a Service Agreement controls if anything here conflicts with it.</Warning>
+
+{/* CONFIRM: Ayush to approve this list and purposes before publishing. */}
+
+The Software as a Service Agreement calls these Approved Third-Party Materials when they are identified for the applicable Subscription Services. This page lists services evidenced in the DirtView source or architecture documentation.
+
+| Service | What DirtView uses it for |
+| --- | --- |
+| Clerk | Sign-in and JWT verification |
+| Supabase | PostgreSQL database and file storage |
+| Railway | Hosting the API, worker, and voice agents |
+| Vercel | Hosting the Flutter web build and bridge |
+| Sentry | Error monitoring and alerts |
+| Google Cloud Vertex AI | Main app AI model access through Google Gemini |
+| LiveKit | Voice agents and real-time audio transport |
+| Firebase Cloud Messaging | Push notifications |
+| Twilio | SMS notifications |
+| Svix | Webhook delivery |
+| Procore | Procore integration |
+| Redis | Job queue storage |
+
+## AI models
+
+- Google Gemini, through Google Cloud Vertex AI, powers AI Features in the DirtView app.
+- Anthropic models are used in the DirtView glasses backend.
+
+Third-Party AI Technology is treated as Third-Party Material under the Software as a Service Agreement and may be subject to the provider's own terms.
+
+{/* Evidence:
+Clerk -> `@clerk/backend`, `app/pubspec.yaml`, `docs/ARCHITECTURE.md`
+Supabase -> `@supabase/supabase-js`, `docs/ARCHITECTURE.md`
+Railway -> `docs/ARCHITECTURE.md`
+Vercel -> `docs/ARCHITECTURE.md`
+Sentry -> `@sentry/node`, `sentry_flutter`, `docs/ARCHITECTURE.md`
+Google Cloud Vertex AI -> `@google/genai`, `docs/ARCHITECTURE.md`
+LiveKit -> `@livekit/agents`, `livekit_client`, `docs/ARCHITECTURE.md`
+Firebase Cloud Messaging -> `firebase-admin`, `firebase_messaging`, `docs/ARCHITECTURE.md`
+Twilio -> `twilio`, `docs/ARCHITECTURE.md`
+Svix -> `svix`
+Procore -> `docs/ARCHITECTURE.md`
+Redis -> `ioredis`, `docs/ARCHITECTURE.md`
+*/}
