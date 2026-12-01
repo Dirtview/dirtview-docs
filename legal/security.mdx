@@ -16,7 +16,15 @@ Section 6:
 
 DirtView uses Clerk for sign-in and JWT verification. DirtView uses Supabase PostgreSQL and Storage. DirtView uses tenant-scoped resources and database row-level security as described in the architecture documentation. DirtView uses Sentry for error monitoring. The application uploads and downloads files through Supabase Storage signed URLs.
 
-{/* CONFIRM: encryption at rest and in transit, hosting regions, backup frequency, access controls, and any other security practice to publish. */}
+## Encryption and hosting
+
+DirtView hosts its production database and uploaded project files in Supabase's AWS US West (Oregon) region. Supabase encrypts this data at rest with AES-256 and protects it in transit with TLS. These protections apply continuously. The production API and background workers run in Railway's US West region.
+
+## Backups
+
+Supabase automatically backs up the production database daily around midnight Pacific and retains seven days of backups. These backups include database records and file metadata. Uploaded file contents require separate backup coverage. Point-in-time recovery is disabled.
+
+{/* CONFIRM: access controls and any other security practice to publish. */}
 
 ## Your responsibilities
 
