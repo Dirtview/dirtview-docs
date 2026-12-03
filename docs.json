@@ -229,16 +229,6 @@
     ]
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Video library",
-        "href": "https://docs.dirtview.com/video-library"
-      },
-      {
-        "label": "Support",
-        "href": "https://docs.dirtview.com/help/support"
-      }
-    ],
     "primary": {
       "type": "button",
       "label": "Book a Demo",
@@ -261,6 +251,10 @@
           {
             "label": "Glossary",
             "href": "https://docs.dirtview.com/help/glossary"
+          },
+          {
+            "label": "Support",
+            "href": "https://docs.dirtview.com/help/support"
           }
         ]
       },

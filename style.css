@@ -67,31 +67,32 @@ a[class*="card"]:hover {
   a[class*="card"] { transition: none; }
 }
 
-/* Search bar: centered across the top of every page on desktop, and it stays
-   there while you scroll. Mintlify's maple theme puts search in the sidebar,
-   so we pin the same button (same search, same Ctrl K) to a top band instead.
-   Phones and tablets (<1024px) keep Mintlify's own search icon in the top bar. */
+/* Top navigation bar (desktop, 1024px and up).
+   Mintlify's maple theme has no top bar: the logo, theme switch and search sit
+   at the top of the sidebar, and the navbar button and language picker sit at
+   its bottom. We pin those same elements into one bar across the whole page:
+     left   - logo
+     centre - search (same search, same Ctrl K)
+     right  - theme switch, language, Book a Demo (docs.json navbar.primary)
+   The sidebar starts under the bar. Phones and tablets (<1024px) keep
+   Mintlify's own top bar. */
 @media (min-width: 1024px) {
   :root {
-    --dv-sidebar-w: var(--sidebar-width, 19rem);
-    --dv-search-band: 76px;
-    --dv-search-w: min(640px, calc(100vw - var(--dv-sidebar-w) - 64px));
+    --dv-nav-h: 64px;
+    --dv-nav-gap: 32px;              /* space between the bar and page content */
+    --dv-demo-w: 136px;              /* Book a Demo button */
+    --dv-lang-w: 132px;              /* language picker */
+    --dv-search-w: max(180px, min(560px, calc(100% - 860px))); /* leaves room for the right-side controls */
   }
 
-  /* The sidebar is its own stacking layer; lift it so the search button
-     inside it draws above the band. */
-  #sidebar {
-    z-index: 30 !important;
-  }
-
-  /* The band behind the search bar, so text doesn't scroll under it. */
+  /* The bar itself. */
   #content-container::before {
     content: "";
     position: fixed;
     top: 0;
-    left: var(--dv-sidebar-w);
+    left: 0;
     right: 0;
-    height: var(--dv-search-band);
+    height: var(--dv-nav-h);
     background: var(--dv-cream);
     border-bottom: 1px solid var(--dv-border);
     z-index: 15;
@@ -102,12 +103,35 @@ a[class*="card"]:hover {
     border-bottom-color: #3B3531;
   }
 
+  /* The sidebar is its own stacking layer: lift it so the pieces pinned out of
+     it draw above the bar, and start it below the bar. */
+  #sidebar {
+    z-index: 30 !important;
+    top: var(--dv-nav-h) !important;
+    height: calc(100vh - var(--dv-nav-h)) !important;
+  }
+
+  /* Logo, top left. */
+  #sidebar-content a:has(img[alt="light logo"]) {
+    position: fixed !important;
+    top: 16px;
+    left: 28px;
+    z-index: 41;
+  }
+
+  /* Theme switch (system / light / dark), right side, left of the language. */
+  #sidebar-content div:has(> button[aria-label="Switch to system theme"]) {
+    position: fixed !important;
+    top: 20px;
+    right: calc(24px + var(--dv-demo-w) + 12px + var(--dv-lang-w) + 12px);
+    z-index: 41;
+  }
+
+  /* Search, centred on the page. */
   #search-bar-entry {
     position: fixed !important;
-    top: 14px;
-    /* Centered on the page (where the search results open), but never
-       sliding under the sidebar on narrower screens. */
-    left: max(50%, calc(var(--dv-sidebar-w) + 32px + var(--dv-search-w) / 2));
+    top: 8px;
+    left: 50%;
     transform: translateX(-50%);
     width: var(--dv-search-w) !important;
     max-width: none !important;
@@ -131,18 +155,97 @@ a[class*="card"]:hover {
     border-color: var(--dv-accent) !important;
   }
 
-  /* Make room for the band: page content, the "On this page" panel,
+  /* Language picker, right side, left of Book a Demo. */
+  #sidebar li:has(#localization-select-trigger) {
+    position: fixed !important;
+    top: 14px;
+    right: calc(24px + var(--dv-demo-w) + 12px);
+    width: var(--dv-lang-w) !important;
+    z-index: 41;
+  }
+
+  #localization-select-trigger {
+    height: 36px;
+    border: 1px solid var(--dv-border) !important;
+    border-radius: 10px !important;
+    background: #FFFFFF !important;
+  }
+
+  html.dark #localization-select-trigger {
+    background: #252525 !important;
+    border-color: #3B3531 !important;
+  }
+
+  /* Book a Demo (docs.json navbar.primary), top right, as a filled button. */
+  #sidebar li[id="https://dirtview.com/contact"] {
+    position: fixed !important;
+    top: 14px;
+    right: 24px;
+    width: var(--dv-demo-w) !important;
+    z-index: 41;
+  }
+
+  #sidebar li[id="https://dirtview.com/contact"] > a {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 36px;
+    padding: 0 16px !important;
+    border-radius: 10px;
+    background: var(--dv-brown) !important;
+    color: #FFFFFF !important;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 160ms ease;
+  }
+
+  #sidebar li[id="https://dirtview.com/contact"] > a * {
+    color: #FFFFFF !important;
+  }
+
+  #sidebar li[id="https://dirtview.com/contact"] > a svg {
+    display: none;                   /* the "opens elsewhere" arrow */
+  }
+
+  #sidebar li[id="https://dirtview.com/contact"] > a:hover {
+    background: var(--dv-accent) !important;
+  }
+
+  html.dark #sidebar li[id="https://dirtview.com/contact"] > a {
+    background: var(--dv-accent) !important;
+  }
+
+  /* Close the gaps the logo and search leave at the top of the sidebar. */
+  #sidebar-content div:has(> div > #search-bar-entry) {
+    margin-top: 0 !important;
+  }
+
+  #navigation-items > ul:empty {
+    margin-top: 0 !important;
+  }
+
+  /* With its items pinned into the bar, the sidebar's bottom menu is empty. */
+  #sidebar > ul {
+    height: 0 !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    overflow: visible;
+  }
+
+  /* Make room for the bar: page content, the "On this page" panel,
      and jump-to-heading links all start below it. */
   #content-container {
-    padding-top: calc(var(--dv-search-band) + 36px) !important;
+    padding-top: calc(var(--dv-nav-h) + var(--dv-nav-gap)) !important;
   }
 
   #content-side-layout {
-    top: calc(var(--dv-search-band) + 36px) !important;
+    top: calc(var(--dv-nav-h) + var(--dv-nav-gap)) !important;
   }
 
   #content-area :is(h1, h2, h3, h4, [id]) {
-    scroll-margin-top: calc(var(--dv-search-band) + 24px) !important;
+    scroll-margin-top: calc(var(--dv-nav-h) + 24px) !important;
   }
 }
 
@@ -214,25 +317,10 @@ body:has(.dv-home-hero) #header {
   display: none !important;
 }
 
-/* ...and for the top search bar, so there's one search box, not two. */
+/* ...and for the search in the top bar, so there's one search box, not two.
+   The rest of the bar (logo, language, Book a Demo) stays. */
 @media (min-width: 1024px) {
-  body:has(.dv-home-hero) #content-container::before {
-    display: none;
-  }
-
   body:has(.dv-home-hero) #search-bar-entry {
     visibility: hidden;
-  }
-
-  body:has(.dv-home-hero) #content-container {
-    padding-top: 40px !important;
-  }
-
-  body:has(.dv-home-hero) #content-side-layout {
-    top: 40px !important;
-  }
-
-  body:has(.dv-home-hero) #content-area :is(h1, h2, h3, h4, [id]) {
-    scroll-margin-top: 40px !important;
   }
 }
