@@ -66,3 +66,82 @@ a[class*="card"]:hover {
 @media (prefers-reduced-motion: reduce) {
   a[class*="card"] { transition: none; }
 }
+
+/* Search bar: centered across the top of every page on desktop, and it stays
+   there while you scroll. Mintlify's maple theme puts search in the sidebar,
+   so we pin the same button (same search, same Ctrl K) to a top band instead.
+   Phones and tablets (<1024px) keep Mintlify's own search icon in the top bar. */
+@media (min-width: 1024px) {
+  :root {
+    --dv-sidebar-w: 304px;
+    --dv-search-band: 76px;
+    --dv-search-w: min(640px, calc(100vw - var(--dv-sidebar-w) - 64px));
+  }
+
+  /* The sidebar is its own stacking layer; lift it so the search button
+     inside it draws above the band. */
+  #sidebar {
+    z-index: 30 !important;
+  }
+
+  /* The band behind the search bar, so text doesn't scroll under it. */
+  #content-container::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: var(--dv-sidebar-w);
+    right: 0;
+    height: var(--dv-search-band);
+    background: var(--dv-cream);
+    border-bottom: 1px solid var(--dv-border);
+    z-index: 15;
+  }
+
+  html.dark #content-container::before {
+    background: var(--dv-dark);
+    border-bottom-color: #3B3531;
+  }
+
+  #search-bar-entry {
+    position: fixed !important;
+    top: 14px;
+    /* Centered on the page (where the search results open), but never
+       sliding under the sidebar on narrower screens. */
+    left: max(50%, calc(var(--dv-sidebar-w) + 32px + var(--dv-search-w) / 2));
+    transform: translateX(-50%);
+    width: var(--dv-search-w) !important;
+    max-width: none !important;
+    height: 48px !important;
+    margin: 0 !important;
+    padding: 0 16px !important;
+    z-index: 41;
+    font-size: 15px;
+    background: #FFFFFF !important;
+    border: 1px solid var(--dv-border) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  }
+
+  html.dark #search-bar-entry {
+    background: #252525 !important;
+    border-color: #3B3531 !important;
+  }
+
+  #search-bar-entry:hover {
+    border-color: var(--dv-accent) !important;
+  }
+
+  /* Make room for the band: page content, the "On this page" panel,
+     and jump-to-heading links all start below it. */
+  #content-container {
+    padding-top: calc(var(--dv-search-band) + 36px) !important;
+  }
+
+  #content-side-layout {
+    top: calc(var(--dv-search-band) + 36px) !important;
+  }
+
+  #content-area :is(h1, h2, h3, h4, [id]) {
+    scroll-margin-top: calc(var(--dv-search-band) + 24px) !important;
+  }
+}
