@@ -82,7 +82,7 @@ a[class*="card"]:hover {
     --dv-nav-gap: 32px;              /* space between the bar and page content */
     --dv-demo-w: 136px;              /* Book a Demo button */
     --dv-lang-w: 132px;              /* language picker */
-    --dv-search-w: max(220px, min(560px, calc(100vw - 860px)));
+    --dv-search-w: max(180px, min(560px, calc(100% - 860px))); /* leaves room for the right-side controls */
   }
 
   /* The bar itself. */
