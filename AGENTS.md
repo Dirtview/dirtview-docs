@@ -32,7 +32,7 @@ Write for that person. Not for a developer, and not for a buyer.
 Every guide page follows the same skeleton, in this order:
 
 1. Frontmatter: `title`, `description`, `icon`
-2. `import { Video } from '/snippets/video.mdx';`
+2. `import { Video } from '/snippets/video.jsx';`
 3. `<Video id="NN.N" />` — the video first, so someone can watch instead of read
 4. A `<Note>` with the one-line version of the answer
 5. The steps, as `<Steps>`
@@ -95,7 +95,7 @@ Bold for UI elements: click **Submit**. Code formatting for file names and paths
 
 ## Videos
 
-Never hard-code an embed in a page. Add the link to `snippets/video.mdx` and
+Never hard-code an embed in a page. Add the link to `snippets/video.jsx` and
 reference the ID. That keeps one file as the source of truth for all 48 videos.
 
 ## Content boundaries
