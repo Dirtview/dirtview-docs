@@ -206,8 +206,17 @@ a[class*="card"]:hover {
     font-weight: 700 !important;
   }
 
-  #sidebar li[id="https://dirtview.com/contact"] > a svg {
-    display: none;                   /* the "opens elsewhere" arrow */
+  /* Drop the "opens elsewhere" arrow and its empty slot, and let the label
+     shrink to its text, so it sits dead centre with even padding. */
+  #sidebar li[id="https://dirtview.com/contact"] > a div:has(> svg) {
+    display: none !important;
+  }
+
+  #sidebar li[id="https://dirtview.com/contact"] > a div {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    gap: 0 !important;
+    justify-content: center !important;
   }
 
   #sidebar li[id="https://dirtview.com/contact"] > a:hover {
