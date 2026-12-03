@@ -50,7 +50,7 @@ export const Video = ({ id, title, runtime, url }) => {
     "20.1": { series: "20", title: "Uploading a plan set and how it splits into sheets", runtime: "2:00", track: "Core", url: "https://youtu.be/9_YqXkph11k?si=_7p9WBfZBSypbhXG" },
     "20.2": { series: "20", title: "Finding a sheet fast", runtime: "1:30", track: "Extended", url: "" },
     "20.3": { series: "20", title: "The sheet viewer: pan, zoom, page through the set", runtime: "2:00", track: "Core", url: "" },
-    "20.4": { series: "20", title: "Marking up a sheet: pen, highlighter, box, measure", runtime: "2:30", track: "Core", url: "" },
+    "20.4": { series: "20", title: "Marking up a sheet: pen, shapes, measure, RFIs", runtime: "2:30", track: "Core", url: "" },
     "20.5": { series: "20", title: "Revisions: drawing date vs. revision date", runtime: "2:00", track: "Extended", url: "" },
 
     // 30 — Specifications
@@ -64,15 +64,15 @@ export const Video = ({ id, title, runtime, url }) => {
     "40.3": { series: "40", title: "Building a template: the full field palette", runtime: "3:00", track: "Core", url: "https://youtu.be/nS2YZTDWDGk?si=XjzBYofmRZ9hPmmr" },
     "40.4": { series: "40", title: "Field settings: Required, Visible To, Edited By", runtime: "2:00", track: "Extended", url: "" },
     "40.5": { series: "40", title: "Scope and versions: Global vs. This Project, Draft vs. Published", runtime: "2:00", track: "Core", url: "" },
-    "40.6": { series: "40", title: "The built-in forms: Daily Field Log and Transmittal", runtime: "2:00", track: "Extended", url: "" },
+    "40.6": { series: "40", title: "The built-in forms: the DirtView template library", runtime: "2:00", track: "Extended", url: "" },
 
     // 50 — The approval loops
     "50.1": { series: "50", title: "Writing an RFI that gets answered", runtime: "2:30", track: "Core", url: "https://youtu.be/lAfMo1752Xo?si=oGdPDcc-_J2YOo7v" },
     "50.2": { series: "50", title: "Statuses and Ball in Court", runtime: "2:00", track: "Core", url: "" },
     "50.3": { series: "50", title: "Review Routing: adding, reordering, locked reviewers", runtime: "2:00", track: "Core", url: "https://youtu.be/bS-Bv6ew8O0?si=0iMGGSqSan2BlJjl" },
     "50.4": { series: "50", title: "Answering an RFI, and reading the History tab", runtime: "1:30", track: "Extended", url: "" },
-    "50.5": { series: "50", title: "Creating a submittal: number, version, revision", runtime: "2:30", track: "Core", url: "" },
-    "50.6": { series: "50", title: "Submittal review: In Review, Outstanding, Approved, Rejected", runtime: "2:00", track: "Core", url: "" },
+    "50.5": { series: "50", title: "Creating a submittal: number, revision and the required fields", runtime: "2:30", track: "Core", url: "" },
+    "50.6": { series: "50", title: "Submittal review: statuses and the reviewer's answer", runtime: "2:00", track: "Core", url: "" },
     "50.7": { series: "50", title: "Change Orders: cost impact and schedule impact", runtime: "2:00", track: "Core", url: "" },
 
     // 60 — T&M tickets

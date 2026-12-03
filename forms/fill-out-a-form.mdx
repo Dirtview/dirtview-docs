@@ -1,6 +1,6 @@
 ---
 title: "Filling out and submitting a form"
-description: "Draft vs. Submitted, who gets notified when, and what happens to a draft nobody finishes."
+description: "Draft vs. Submitted, who gets notified when, and why a form you opened and walked away from is still a draft."
 icon: "pen-to-square"
 ---
 
@@ -16,16 +16,22 @@ import { Video } from '/snippets/video.jsx';
 
 <Steps>
   <Step title="Pick the form">
-    Submissions tab → new → choose the template.
+    **Forms** → **+ Fill Out** on the template's card. If the template you need isn't pinned, find it in **Show Template Directory**.
+
+    The draft is created the moment you click **+ Fill Out**. Back out without saving and it's still in the list as a draft.
   </Step>
   <Step title="Fill in what you know">
-    Required fields are marked. You can save as a draft at any point and come back — useful when you're waiting on a delivery ticket.
+    Required fields are marked. **Save Draft** at any point and come back — useful when you're waiting on a delivery ticket.
+
+    Same form as yesterday? Try **Copy From Previous** at the top, then change what's different.
+
+    {/* TODO: confirm exactly what Copy From Previous copies — your last submission of this template, or one you pick. */}
   </Step>
   <Step title="Attach your photos">
     Attach them here, on the form, not in a text message. On the form they're part of the record.
   </Step>
   <Step title="Submit">
-    Now it's real, and the people set up to be notified get notified.
+    Press **Submit**. Now it's real, and the people set up to be notified get notified.
   </Step>
 </Steps>
 
@@ -33,14 +39,23 @@ import { Video } from '/snippets/video.jsx';
 
 | | Draft | Submitted |
 | --- | --- | --- |
-| Who can see it | Just you | The project team |
-| Notifications sent | None | Yes |
-| Counts on the tile as | `draft` | `submitted` |
-| Can you still change it | Yes | To be confirmed |
+| Who can see it | Not private — it shows in the Forms list with your name on it | The project team |
+| Notifications sent | None | Yes, to the people in the form's notification rules |
+| Counts on the tile as | `drafts` | `submitted` |
+| Can you still change it | Yes | Yes — **⋮** → **Edit** |
 
-{/* TODO: confirm whether a submitted form can be edited after the fact, and whether an edit creates a new version. Fill in the last cell above. */}
+{/* TODO: confirm which roles can see someone else's draft (seen as an Admin on dev), and whether editing a submitted form keeps the original as a version. */}
 
-{/* TODO: confirm exactly who gets notified on submit — everyone on the project, a distribution group, or the template's configured recipients. */}
+## Who gets notified
+
+Each form has its own **Notification Rules** — the **⋮** on its row in the Forms list. The list shows **Not set up** until someone sets them.
+
+- **Notifications** — on or off for this form.
+- **Assignees** — the people responsible for submitting it. They're notified when it's submitted or overdue, by **Email**, **SMS** or **In-app**.
+- **Submission Schedule** — the time of day (for example 5:00 PM) after which it counts as overdue.
+- **Add notification rule** — adds another rule to the form.
+
+The same **⋮** menu has **PDF Viewer**, **PDF Download** and **Share**.
 
 <Tip>
 End-of-shift habit: submit before you leave the site. A draft written in the truck at 3pm and submitted Thursday is worth a lot less than the same words submitted Monday.
@@ -50,7 +65,7 @@ End-of-shift habit: submit before you leave the site. A draft written in the tru
 
 <CardGroup cols={2}>
   <Card title="The built-in forms" icon="file-lines" href="/forms/built-in-forms">
-    Daily Field Log and Transmittal, ready to use.
+    Six starter forms, ready to import.
   </Card>
   <Card title="T&M tickets" icon="ticket" href="/tm-tickets/create-a-ticket">
     Extra work, six steps, signed on site.

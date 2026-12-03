@@ -1,6 +1,6 @@
 ---
 title: "Marking up a sheet"
-description: "Pen, highlighter, box and measure — plus the one thing everyone forgets: markup isn't saved until you press Save."
+description: "Pen, shapes, measure, comments and RFIs on the sheet — plus the one thing everyone forgets: markup isn't saved until you press Save."
 icon: "pen"
 ---
 
@@ -14,24 +14,31 @@ import { Video } from '/snippets/video.jsx';
 
 ## The tools
 
-<CardGroup cols={2}>
-  <Card title="Pen" icon="pen">
-    Freehand. Circle the thing you're asking about.
-  </Card>
-  <Card title="Highlighter" icon="highlighter">
-    Draw attention without covering the linework underneath.
-  </Card>
-  <Card title="Box" icon="square">
-    A clean rectangle around an area — reads better than a scribble when it's going out to the GC.
-  </Card>
-  <Card title="Measure" icon="ruler">
-    Distance on the sheet. **Needs to be calibrated first** or the numbers are meaningless.
-  </Card>
-</CardGroup>
+The toolbar runs down the right side of the sheet.
+
+| Tool | What it does |
+| --- | --- |
+| **Save** | Saves your markup. Nothing is kept until you press it |
+| **Pen** | Freehand. Circle the thing you're asking about. **Pen Options** sets the colour and thickness |
+| **Eraser** | Takes markup off |
+| **Shapes** | **Circle**, **Rectangle** or **Arrow**. A clean rectangle reads better than a scribble when it's going out to the GC |
+| **Measure** | Distance on the sheet. **Set the scale first** or the numbers are meaningless |
+| **Create RFI** | Starts an RFI from the sheet. RFIs show on the sheet as pins, like `RFI-003` |
+
+The toolbar also has **Select**, **Area**, **Comment**, **Link**, **Colour** and **Hide**.
+
+{/* TODO: document Select, Area, Comment, Link, Colour and Hide once each is confirmed — what Link connects to, and whether Hide hides everyone's markup or just yours. */}
 
 ## Before you trust the measure tool
 
-{/* TODO: document the calibration step exactly — what you set it against (a known dimension? the scale?), whether it persists per sheet or per session, and what happens on a sheet printed to the wrong scale. Until this is written, tell users to verify against a dimension on the sheet. */}
+Press **Change Scale**. The **Measurement Scale** box gives you two ways:
+
+- **Preset Scale** — pick the sheet's scale from **Select standard scale**. Use it when the sheet is printed to its stated scale.
+- **Custom Scale** — **Calibrate on drawing**: drag over a distance you know (a dimensioned wall, a grid spacing), then release. Use it when you're not sure the sheet is to scale.
+
+Tick **Save measurements as annotations** to keep your measurements on the sheet. The scale you set shows under **Scale** in the sheet's **Info** panel.
+
+{/* TODO: confirm whether the scale is kept per sheet or per session. */}
 
 <Warning>
 Always check a measured distance against a dimension printed on the sheet before you order material off it. The tool is as accurate as its calibration and no more.

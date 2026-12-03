@@ -9,7 +9,7 @@ import { Video } from '/snippets/video.jsx';
 <Video id="20.3" />
 
 <Note>
-**The short version.** The `25 / 25` pager at the edge of the viewer walks you through the **drawing set** — sheet 1 to sheet 25. It is not the revision history of the sheet you're looking at.
+**The short version.** The `2 / 17` pager walks you through the sheets in the **folder** — sheet 2 of 17. It is not the revision history of the sheet you're looking at. That's the **Rev** button in the header.
 </Note>
 
 ## Getting around
@@ -17,20 +17,26 @@ import { Video } from '/snippets/video.jsx';
 | To do this | On a phone | On a computer |
 | --- | --- | --- |
 | Move around the sheet | Drag with one finger | Click and drag |
-| Zoom in | Pinch out | Scroll, or the zoom control |
-| Next or previous sheet | The pager arrows | The pager arrows |
+| Zoom in or out | Pinch | The **−** and **+** buttons under the sheet |
+| Fit the whole sheet on screen | — | The fit button next to the zoom % |
+| Next or previous sheet | The pager arrows | The pager arrows, or the **←** and **→** keys |
+| Jump to a sheet | — | Click the pager number (`2 / 17`) |
 
-{/* TODO: confirm the real gestures and any keyboard shortcuts. If there are shortcuts, list them — PMs live on them. */}
+The pager shows twice: top right in the header and bottom left under the sheet.
+
+{/* TODO: confirm the phone gestures (drag, pinch) and whether mouse-wheel zoom works on a computer. On dev, ← / → and the zoom buttons are confirmed. */}
 
 <Tip>
-To see the earlier versions of the sheet you're on, that's revisions, not the pager. See [Revisions](/drawings/revisions).
+To see the earlier versions of the sheet you're on, use the **Rev** button in the header (it shows `Rev 0`, `Rev 1`…), not the pager. See [Revisions](/drawings/revisions).
+
+The header also shows the sheet's **Drawing Date** and **Revision Date**. The **Info** button on the toolbar shows its sheet number, name, discipline, revision, upload date and scale.
 </Tip>
 
 ## Next
 
 <CardGroup cols={2}>
   <Card title="Mark it up" icon="pen" href="/drawings/markup-a-sheet">
-    Pen, highlighter, box and measure.
+    Pen, shapes, measure and RFIs.
   </Card>
   <Card title="Revisions" icon="clock-rotate-left" href="/drawings/revisions">
     Which sheet was the crew building from?

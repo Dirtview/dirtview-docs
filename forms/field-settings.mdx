@@ -28,9 +28,15 @@ import { Video } from '/snippets/video.jsx';
 
 ## The case this exists for
 
-A T&M-style form with a labor table: the foreman fills in names, trades and hours. The billing rate column is visible and editable to the PM and the office, and invisible to the foreman. One form, one submission, one record — and nobody in the field is looking at rates.
+A T&M-style form: the foreman fills in the **Labor Table** — names and hours. A separate **Number** or **Table** field holds the billing rates. That rate field is visible and editable to the Project Manager and Admin, and not visible to the Foreman. One form, one submission, one record — and nobody in the field is looking at rates.
 
-{/* TODO: confirm whether Visible To / Edited By target roles, individual people, or both. */}
+<Note>
+Settings apply to a **whole field**, not to one column inside it. To hide rates, put them in their own field — you can't hide one column of the Labor Table.
+</Note>
+
+## You pick roles, not people
+
+**Visible To** and **Edited By** each open a list of roles, with **All** ticked by default: Admin, Foreman, Project Manager, Safety Manager, Superintendent, Viewer, Design Team, Subcontractor, View Only, plus any custom roles your company made. Untick **All** and tick the roles that should have it.
 
 <Warning>
 Test it. Log in as — or sit with — someone in the restricted role and open the form before you rely on it. Assumed permissions are how rate sheets end up in the wrong hands.

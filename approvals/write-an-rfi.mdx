@@ -1,6 +1,6 @@
 ---
 title: "Writing an RFI that gets answered"
-description: "What goes in Question vs. References, why Location matters, and what Hot priority actually changes."
+description: "What goes in Subject, Question and the attachments, why Location and Due Date matter, and how to set priority honestly."
 icon: "circle-question"
 ---
 
@@ -9,40 +9,51 @@ import { Video } from '/snippets/video.jsx';
 <Video id="50.1" />
 
 <Note>
-**The short version.** One question per RFI. Put the question in **Question**, the evidence in **References**, and say where on the job it is.
+**The short version.** One question per RFI. Put the question in **Question**, the evidence in **Attachments** and **Drawing Sheets**, and say where on the job it is.
 </Note>
 
 ## Write it
 
+RFIs → **+ Create RFI**. Fields marked * are required.
+
 <Steps>
-  <Step title="Ask one question">
+  <Step title="Subject*">
+    A short name people will recognise in the log — "Slab thickness at Grid C-5".
+  </Step>
+  <Step title="Question* — ask one question">
     One question per RFI. Three questions in one RFI comes back with one answer and you've lost two weeks.
 
     Ask it so a yes/no or a dimension answers it. "Which detail governs at the column line — A-501/3 or S-201/5?" beats "Please clarify the column detail."
   </Step>
-  <Step title="Put the evidence in References">
-    **Question** is what you're asking. **References** is what you're pointing at — the sheet, the spec section, the photo, the marked-up detail.
+  <Step title="Attach the evidence">
+    **Question** is what you're asking. The evidence is what you're pointing at — the sheet, the spec section, the photo, the marked-up detail.
 
-    A marked-up sheet in References is the single biggest thing you can do to get a fast answer. → [Marking up a sheet](/drawings/markup-a-sheet)
+    - **Drawing Sheets** — tick **Attach RFI in Drawing Sheet** and search for the sheet. The RFI then shows as a pin on that sheet.
+    - **Attachments** — photos and files: up to 10 files, 30 MB each, PDF, JPG, PNG or HEIC.
+
+    On the finished RFI, all of this shows under **References**. A marked-up sheet is the single biggest thing you can do to get a fast answer. → [Marking up a sheet](/drawings/markup-a-sheet)
   </Step>
   <Step title="Set the Location">
     Where on the job. It's how somebody finds it six months later, and it's what makes the RFI log readable when there are 200 of them.
   </Step>
+  <Step title="Due Date*">
+    When you need the answer by. After that date the RFI is flagged **Overdue**.
+  </Step>
   <Step title="Set the priority honestly">
-    **Hot** flags the RFI as urgent.
+    **Super Hot**, **Hot** or **Normal**. Normal is the default.
 
-    {/* TODO: confirm exactly what Hot changes — notification behaviour, sort order, an overdue clock? The curriculum flags this as a known point of confusion, so answer it precisely. */}
+    {/* TODO: confirm exactly what Hot and Super Hot change — notification behaviour, sort order, an overdue clock? The curriculum flags this as a known point of confusion, so answer it precisely. */}
   </Step>
-  <Step title="Set the review routing">
-    Who needs to see it, in what order. → [Review Routing](/approvals/review-routing)
+  <Step title="Approval Workflow* — who reviews it">
+    Who needs to see it, in what order. Use **CC / Distribution Group** for people who should get a copy but don't have to answer. → [Review Routing](/approvals/review-routing)
   </Step>
-  <Step title="Submit it">
-    A draft RFI is not asked. Nobody is notified until you submit.
+  <Step title="Create RFI">
+    Press **Create RFI**. **Save as Draft** keeps it to finish later — a draft RFI is not asked, and nobody is notified until you create it.
   </Step>
 </Steps>
 
 <Warning>
-**Don't mark everything Hot.** Once everything is hot, nothing is, and the one that actually stops work gets the same attention as the rest.
+**Don't mark everything Hot or Super Hot.** Once everything is hot, nothing is, and the one that actually stops work gets the same attention as the rest.
 </Warning>
 
 ## What a good RFI looks like

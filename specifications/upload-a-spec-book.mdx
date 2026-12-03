@@ -9,7 +9,7 @@ import { Video } from '/snippets/video.jsx';
 <Video id="30.1" />
 
 <Warning>
-**This is the thing nobody guesses.** The Specifications screen shows two lists — **Uploaded** and **Published**. Uploading a spec book does almost nothing on its own. **Publishing** is what makes it searchable and available to attach to submittals.
+**This is the thing nobody guesses.** The Specifications screen shows two lists — **Uploaded Documents** and **Published Documents**. Uploading a spec book does almost nothing on its own. **Publishing** is what makes it searchable and available to attach to submittals.
 </Warning>
 
 ## What each list means
@@ -19,7 +19,7 @@ import { Video } from '/snippets/video.jsx';
     The file is in DirtView and is being read and indexed. It is not usable yet. Nobody can search it, and you can't attach its sections to anything.
   </Card>
   <Card title="Published" icon="circle-check">
-    The book is live. Sections are searchable, they can be attached to submittals, and Spec Ask can answer against them.
+    The book is live. Sections are searchable, they can be attached to submittals, and **Ask** can answer against them.
   </Card>
 </CardGroup>
 
@@ -27,12 +27,14 @@ import { Video } from '/snippets/video.jsx';
 
 <Steps>
   <Step title="Upload the spec book PDF">
-    The whole book, one file.
+    Specifications → **Upload**. The whole book, one file.
   </Step>
   <Step title="Wait for indexing to finish">
     It's reading the book and finding the sections.
 
-    {/* TODO: state realistic indexing time for a typical book and what the UI shows while it runs. */}
+    While it works, the upload shows **Processing…**. Track it on **Manage uploads**, which lists your drafts and your published sets.
+
+    {/* TODO: state realistic indexing time for a typical book, and what the review and publish screens look like (no book was waiting in Uploaded on dev to check). */}
   </Step>
   <Step title="Review what it found">
     Check that the section numbers look like your book before you publish.
@@ -40,7 +42,12 @@ import { Video } from '/snippets/video.jsx';
   <Step title="Publish">
     Now it's real. **Skip this step and everything downstream quietly doesn't work** — that's the support ticket.
   </Step>
+  <Step title="Open it and check the count">
+    Press **View** on the published book. The header shows how many sections and divisions it found — `38 sections · 6 divisions`. If it says **0 sections** or **No published specifications yet**, the sections are still sitting in drafts: press **Open Drafts** and finish them.
+  </Step>
 </Steps>
+
+Inside a book, sections are grouped by division, with their **Rev** and the date they were published. **Current revision only** hides older revisions of a section.
 
 ## Next
 

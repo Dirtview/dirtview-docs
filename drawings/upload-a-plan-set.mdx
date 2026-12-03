@@ -1,6 +1,6 @@
 ---
 title: "Uploading a plan set"
-description: "You upload the whole PDF once. DirtView splits it into sheets and reads the number and title off each sheet."
+description: "You upload the whole PDF once. DirtView splits it into sheets and reads the number and title off each — then you review and confirm them before they go in the set."
 icon: "cloud-arrow-up"
 ---
 
@@ -9,7 +9,7 @@ import { Video } from '/snippets/video.jsx';
 <Video id="20.1" />
 
 <Note>
-**The short version.** Upload the entire plan set as one PDF. DirtView splits it into individual sheets and reads the sheet number and title off the drawing itself. You don't upload sheets one at a time.
+**The short version.** Upload the entire plan set as one PDF. DirtView splits it into sheets and reads the sheet number and title off each one. Then you **review** what it read and confirm it. The sheets aren't in your set until you finish that review.
 </Note>
 
 ## Upload it
@@ -20,26 +20,35 @@ import { Video } from '/snippets/video.jsx';
   </Step>
   <Step title="Upload the whole PDF">
     The full set, in one file. Don't split it up first — that's the software's job.
-  </Step>
-  <Step title="Let it process, then check the index">
-    Each page becomes a sheet, with its number and title taken from the sheet. Scan the list and make sure the numbers look like your set.
 
-    {/* TODO: state the realistic processing time for a 200-sheet set and what the screen shows while it works. */}
-  </Step>
-  <Step title="Fix anything it misread">
-    Hand-drawn or stamped title blocks are the usual culprits.
+    The **Upload** button at the top of Drawings asks you to name a new folder first. To add to a folder you already have, use the **Upload** button on that folder.
 
-    {/* TODO: confirm how to correct a sheet number or title after upload. */}
+    {/* TODO: confirm whether a top-level upload always needs a new folder (on dev, top-level Upload opens a New Folder dialog) or whether that's a bug. */}
+  </Step>
+  <Step title="Wait for it to read the set">
+    A card at the top of Drawings shows the file. When it's done it reads **Extraction complete — 25 sheets ready for review**, with a **Ready to review** label.
+
+    {/* TODO: state the realistic processing time for a 200-sheet set and what the card shows while it works. */}
+  </Step>
+  <Step title="Review every sheet">
+    Press **Review**. The **Confirm New Drawing Information** screen shows one sheet at a time with what it read: **Drawing Number**, **Title**, **Discipline** and **Drawing Set / Folder**.
+
+    Fix anything it misread — type it, or use **Pick** to grab it straight off the title block. Hand-drawn or stamped title blocks are the usual culprits. Then **Confirmed, Next**. The top bar counts the sheets left to review.
+  </Step>
+  <Step title="Complete">
+    Press **Complete** when the last sheet is confirmed.
   </Step>
 </Steps>
 
-## Folders are optional, sheets are not
+## Fixing a sheet later
 
-Every page becomes a sheet whether you organize it or not. Folders are just a way to group sheets into discipline packages — architectural, structural, mechanical — so people can find things faster. A job with zero folders and 25 sheets is perfectly normal.
+After the review, the pencil on a sheet's row edits its **Title**. The sheet's number, discipline and scale show in the viewer's **Info** panel.
 
-<Tip>
-If your tile reads `0 folders / 25 sheets`, nothing is wrong. You just haven't grouped them.
-</Tip>
+{/* TODO: confirm how to correct a sheet number after the review is completed. */}
+
+## Folders
+
+Folders group sheets into discipline packages — architectural, structural, mechanical — so people can find things faster. A folder can hold **sub-folders** (**New Sub-folder**). The project tile counts both: `2 Folders / 18 Sheets`.
 
 ## Next
 

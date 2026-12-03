@@ -1,6 +1,6 @@
 ---
-title: "The built-in forms: Daily Field Log and Transmittal"
-description: "What ships ready to use, and how to copy one into your own house version instead of starting from zero."
+title: "The built-in forms: the DirtView template library"
+description: "Six starter forms ready to import — Daily Field Log, Transmittal and four more — and how to make one your own instead of starting from zero."
 icon: "file-lines"
 ---
 
@@ -9,27 +9,36 @@ import { Video } from '/snippets/video.jsx';
 <Video id="40.6" />
 
 <Note>
-**The short version.** Two forms ship ready to use. Don't start from a blank page — copy one and change it.
+**The short version.** Six starter forms ship in the template library. Don't start from a blank page — import one and change it.
 </Note>
+
+## Where they are
+
+**Forms** → **Show Template Directory** → **Create** → **Import from Library**. That opens **DirtView Templates**.
 
 ## What ships
 
-<CardGroup cols={2}>
-  <Card title="Daily Field Log" icon="calendar-day">
-    Crew, hours, weather, work performed, photos. The daily record of what happened on site.
-  </Card>
-  <Card title="Transmittal" icon="paper-plane">
-    A cover record for sending documents out, so there's proof of what went where and when.
-  </Card>
-</CardGroup>
+| Template | Fields | What it's for |
+| --- | --- | --- |
+| Daily Field Log | 12 | Labor, work performed, weather, site photos and notes |
+| Daily Field Report | 18 | Work performed, quantities, site conditions |
+| Daily Log | 21 | Labor, mobilization, work performed, weather, questions and answers |
+| Pre Task Plan | 17 | Crew safety planning before work starts: PPE, equipment, tools, site conditions, hazards, supervisor sign-off |
+| Site Safety Walk | 11 | Pre-shift inspection: site conditions, crew safety checklist, sign-off |
+| Transmittal | 13 | Proof of what documents went to whom, and when |
+
+A template you've already imported shows **Added**, with **Update Template** instead of **Use Template**.
+
+{/* TODO: confirm what Update Template does to an imported template you've already changed, and which scope (Global / This Project) an imported template lands in. */}
 
 ## Make it your own
 
 <Steps>
-  <Step title="Copy the built-in form">
-    Duplicate it rather than editing it, so you always have the original to fall back to.
-
-    {/* TODO: confirm whether built-in forms can be edited directly, and the exact duplicate/copy action. */}
+  <Step title="Import it">
+    **Use Template** on the one closest to what you need. It lands in your template list.
+  </Step>
+  <Step title="Duplicate it before you change it">
+    In the template list, **⋮** → **Duplicate**. Change the copy, so you always have the original to fall back to.
   </Step>
   <Step title="Rename it with your company's name for it">
     If your crews call it a "day sheet," call it a day sheet. Matching your own vocabulary matters more than matching ours.
@@ -37,8 +46,8 @@ import { Video } from '/snippets/video.jsx';
   <Step title="Add the fields your jobs actually need">
     Cost codes, the owner's required fields, your safety questions.
   </Step>
-  <Step title="Publish it as Global">
-    Once it's right for every job.
+  <Step title="Make it Global">
+    Once it's right for every job. → [Scope and versions](/forms/scope-and-versions)
   </Step>
 </Steps>
 
@@ -46,7 +55,7 @@ import { Video } from '/snippets/video.jsx';
 
 <CardGroup cols={2}>
   <Card title="Field types" icon="sliders" href="/forms/build-a-template">
-    All twenty, and when to use each.
+    All 23, and when to use each.
   </Card>
   <Card title="T&M tickets" icon="ticket" href="/tm-tickets/create-a-ticket">
     Extra work, start to finish.

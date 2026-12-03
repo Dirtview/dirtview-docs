@@ -1,6 +1,6 @@
 ---
 title: "Building a template: the full field palette"
-description: "All twenty field types and what each one is for — including when to use Quantity instead of Number."
+description: "All 23 field types and what each one is for — including when to use Quantity instead of Number."
 icon: "sliders"
 ---
 
@@ -9,40 +9,54 @@ import { Video } from '/snippets/video.jsx';
 <Video id="40.3" />
 
 <Note>
-**The short version.** Twenty field types. Pick the most specific one that fits — a specific field type gives you data you can add up later, where a text box gives you a paragraph nobody can total.
+**The short version.** 23 field types. Pick the most specific one that fits — a specific field type gives you data you can add up later, where a text box gives you a paragraph nobody can total.
 </Note>
 
 <Tip>
 This is desk work. Build templates on a computer, not in a truck.
 </Tip>
 
-## The twenty field types
+## The 23 field types
+
+The **Add Form Fields** panel groups them in three. Names below are as they appear in the panel.
+
+**Informational fields** — guidance on the form, not something anyone fills in.
 
 | Field | Use it for |
 | --- | --- |
-| Text | Names, notes, anything written |
+| Section Header | Breaks a long form into parts |
+| Instructional | On-form guidance: "Photo the delivery ticket, front and back" |
+
+**Input fields**
+
+| Field | Use it for |
+| --- | --- |
+| Text Field | Names, notes, anything written |
 | Number | A plain count with no unit |
 | Quantity | An amount **with a unit** — 12 CY, 400 LF |
 | Attachment | Photos, delivery tickets, PDFs |
-| Date | A single date |
-| Date range | From and to |
+| Dates | A date, a date and time, or a time — you pick which (**Date Picker**, **Date & Time**, **Time**). There's no from–to range; use two Dates fields |
 | Signature | A signature captured on the device |
 | Location | Where on the job |
 | Weather | Conditions, for daily logs |
+
+**Option fields**
+
+| Field | Use it for |
+| --- | --- |
 | Choices | Pick one from a set you define |
-| Checkbox | A single yes/no that stays unchecked by default |
+| Check Box | A yes/no box |
+| List | A bulleted list — "Pour foundation", "Frame walls" |
 | Toggle | An on/off switch |
 | Dropdown | Pick one from a long list |
-| Project members | Pick people already on this job |
+| Proj Members | Pick people already on this job |
 | Equipment | What was on site |
-| Labor table | Rows of crew, trade and hours |
-| Items table | Rows of materials or line items |
+| Labor Table | Rows of crew time: Employee, Reg. Hrs, Overtime, Account # |
+| Items Table | Rows of materials or line items |
 | Rating | A score on a scale |
-| Drawing markup | Point at the sheet from inside the form |
-| Section header | Breaks a long form into parts — not an input |
-| Instructional text | On-form guidance — not an input |
-
-{/* TODO: verify this list and the exact in-product names against dev.dirtview.com. The curriculum lists twenty components; the two non-input types above are included in that count. */}
+| Subcontractors | Rows of Subcontractor, Man Power and Work Completed, with total man power |
+| Table | Your own table — up to 10 columns, each with its own type and Required box, plus minimum and maximum rows |
+| Drawing Markup | Point at the sheet from inside the form |
 
 ## Quantity, not Number
 
@@ -68,7 +82,7 @@ This is the one that bites. **Number** stores `12`. **Quantity** stores `12 CY`.
     → [Field settings](/forms/field-settings)
   </Step>
   <Step title="Test it on a phone before you publish">
-    Fill it out yourself, outside, with gloves on if that's the job. Then publish.
+    **Preview** it, then fill it out yourself, outside, with gloves on if that's the job. Then **Publish** (**Save & Publish** when you're editing one that's already published).
   </Step>
 </Steps>
 

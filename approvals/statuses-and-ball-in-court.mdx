@@ -16,14 +16,14 @@ import { Video } from '/snippets/video.jsx';
 
 <CardGroup cols={2}>
   <Card title="Status — where is this document?" icon="signal">
-    **Open** · **In Review** · **Answered** · **Closed**
+    **Draft** · **Open** · **In Review** · **Closed** · **Void** (RFIs)
 
     A stage in the document's life. It belongs to the document.
   </Card>
   <Card title="Ball in Court — who has to act?" icon="hand">
     A **person's name**.
 
-    The one human the whole thing is waiting on right now.
+    The human the whole thing is waiting on right now — or a reviewer group, where any one of them can answer.
   </Card>
 </CardGroup>
 
@@ -37,19 +37,30 @@ That's why:
 - **"Who's got the ball?"** tells you who to call this morning.
 
 <Tip>
-In a coordination meeting, read the ball in court column, not the status column. Status tells you nothing about who's late.
+In a coordination meeting, read Ball in Court, not status. Status tells you nothing about who's late.
+
+Where to find it: on every RFI, submittal and change order under **Details**, and marked in the **Approval Process** list. The submittals list has a **Ball In Court** column. The RFI list doesn't — use its **With Reviewer** and **With Creator** counts at the top, then open the RFI.
 </Tip>
 
 ## The statuses
 
+Each document type has its own list. Use the **Filter** on its list to see them.
+
+**RFIs**
+
 | Status | What it means | What you do |
 | --- | --- | --- |
+| Draft | Saved, not sent. Nobody has it | Finish it and press **Create RFI** |
 | Open | Submitted, not picked up yet | Watch the ball in court |
-| In Review | Somebody is working on it | Chase whoever holds the ball |
-| Answered | You have an answer | Read it, and act or push back |
+| In Review | With the reviewers. It stays In Review after a reviewer answers — the ball comes back to the person who asked | Chase whoever holds the ball. If it's you: read the answer, then **Close RFI** or **Return to Reviewer** |
 | Closed | Done, on the record | Nothing — it's evidence now |
+| Void | Cancelled (**⋮** → **Void**) | Nothing |
 
-{/* TODO: confirm this is the exact status set for RFIs, and note any differences for Submittals and Change Orders. Submittals additionally use Outstanding / Approved / Rejected — see /approvals/submittal-review. */}
+There is no "Answered" status. An answered RFI is **In Review** with the ball back on the person who asked.
+
+**Submittals:** Draft, Open, Closed, Void. Each reviewer's own answer is separate — see [Submittal review](/approvals/submittal-review).
+
+**Change orders:** Draft, In Review, Approved, Rejected.
 
 ## Next
 
@@ -58,6 +69,6 @@ In a coordination meeting, read the ball in court column, not the status column.
     How the ball actually moves, and who's locked.
   </Card>
   <Card title="Submittal review" icon="clipboard-check" href="/approvals/submittal-review">
-    Outstanding is not the same as In Review.
+    What each reviewer's answer means.
   </Card>
 </CardGroup>
