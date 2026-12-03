@@ -73,7 +73,7 @@ a[class*="card"]:hover {
    Phones and tablets (<1024px) keep Mintlify's own search icon in the top bar. */
 @media (min-width: 1024px) {
   :root {
-    --dv-sidebar-w: 304px;
+    --dv-sidebar-w: var(--sidebar-width, 19rem);
     --dv-search-band: 76px;
     --dv-search-w: min(640px, calc(100vw - var(--dv-sidebar-w) - 64px));
   }

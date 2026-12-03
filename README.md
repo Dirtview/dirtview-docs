@@ -29,7 +29,7 @@ what makes the site linkable answer-by-answer, which is how support will use it.
 
 ## Publishing a video
 
-**Edit one file: `snippets/video.mdx`.**
+**Edit one file: `snippets/video.jsx`.**
 
 Find the video's ID in the `VIDEOS` map and paste in its share link:
 
