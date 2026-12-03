@@ -216,6 +216,15 @@ a[class*="card"]:hover {
     background: var(--dv-accent) !important;
   }
 
+  /* Close the gaps the logo and search leave at the top of the sidebar. */
+  #sidebar-content div:has(> div > #search-bar-entry) {
+    margin-top: 0 !important;
+  }
+
+  #navigation-items > ul:empty {
+    margin-top: 0 !important;
+  }
+
   /* With its items pinned into the bar, the sidebar's bottom menu is empty. */
   #sidebar > ul {
     height: 0 !important;
