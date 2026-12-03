@@ -1,6 +1,6 @@
 ---
 title: "Change Orders: cost impact and schedule impact"
-description: "Why schedule impact can sit at TBD, and how a change order relates to the T&M tickets and RFIs behind it."
+description: "The three steps of a change order, why schedule impact can sit at Undetermined, and how it relates to the T&M tickets and RFIs behind it."
 icon: "money-bill-trend-up"
 ---
 
@@ -16,19 +16,51 @@ import { Video } from '/snippets/video.jsx';
 
 <CardGroup cols={2}>
   <Card title="Cost impact" icon="dollar-sign">
-    What the change costs. Built up from labor, material and equipment — the same things on your T&M tickets.
+    What the change costs. Built up on the **Cost Summary** step from line items, then markups.
   </Card>
   <Card title="Schedule impact" icon="calendar-days">
-    How many days it adds. Often genuinely unknown when you write the change order.
+    How many days it adds or saves. Often genuinely unknown when you write the change order.
   </Card>
 </CardGroup>
 
-## Why schedule impact sits at TBD
+## Create it
+
+Change Orders → **+ Create**. Three steps. Fields marked * are required.
+
+<Steps>
+  <Step title="Overview">
+    - **PCO Number** — leave it blank and it's assigned when you submit, or type your own.
+    - **Change Reason** — pick one or add your own.
+    - **Subject\*** and **Description** — what's changing.
+    - **Proposal Date\*** — today by default.
+    - **Time Impact** — **Increase**, **Decrease**, **No Impact** or **Undetermined** (the default), and **How many days?**
+  </Step>
+  <Step title="Cost Summary">
+    - **Subcontractor Cost of the Work** — a line per item, with its cost.
+    - **Contractor Cost of the Work** — your own line items.
+    - **Markups** — a category and a rate in %. The dollar amount works itself out.
+
+    The **Total** is the cost impact.
+  </Step>
+  <Step title="Distribution">
+    **Due Date\***, **Approval Flow\*** (who reviews it, in order → [Review Routing](/approvals/review-routing)), **CC / Distribution Group**, and **Attachments**. Then **Submit**.
+  </Step>
+</Steps>
+
+<Warning>
+**Next saves a draft.** Moving from one step to the next saves the change order as a draft ("Draft saved"). If you close it, you're asked to **Save as Draft and Exit** or **Discard and Exit** — Discard deletes everything you entered.
+</Warning>
+
+The list shows each change order's **PCO Number**, **ECO Number**, status, **Schedule Impact** and **Cost Impact**. Statuses: Draft, In Review, Approved, Rejected.
+
+{/* TODO: confirm when an ECO Number is assigned (on approval?) and what Hide Markups changes in the downloaded change order. */}
+
+## Why schedule impact sits at Undetermined
 
 Because it honestly often is. You know the extra work costs $14,000 on the day you price it; whether it costs you eight days depends on weather, on the crew you can get, and on three other trades.
 
 <Warning>
-**TBD is a placeholder, not a waiver.** Leaving schedule impact at TBD keeps the claim open — but only if you come back and fill it in. Get a habit: review every TBD change order weekly and put a number on it as soon as you have one.
+**Undetermined is a placeholder, not a waiver.** Leaving Time Impact at Undetermined keeps the claim open — but only if you come back and fill it in. Get a habit: review every Undetermined change order weekly and put a number on it as soon as you have one.
 </Warning>
 
 ## The paper trail behind it
@@ -51,7 +83,7 @@ A defensible change order points at the documents that created it:
 The change order is where you get paid. The RFI, the ticket and the revision are what make it stick. Do those three well and the change order writes itself.
 </Tip>
 
-{/* TODO: confirm whether DirtView links change orders to RFIs and T&M tickets explicitly (a reference field), or whether the connection is by hand. If it's explicit, this page should show how. */}
+There's no field that links a change order to an RFI or a T&M ticket. Make the connection yourself: name them in the **Description** ("See RFI-012 and T&M tickets 41–44") and attach the signed tickets.
 
 ## Next
 

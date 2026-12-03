@@ -14,9 +14,14 @@ import { Video } from '/snippets/video.jsx';
 
 ## Set up the route
 
+You set it when you create the item. The section has a different name on each form — **Approval Workflow** on an RFI, **Review Routing** on a submittal, **Approval Flow** on a change order — and works the same way.
+
 <Steps>
   <Step title="Add reviewers in the order they should see it">
-    Usually: the person who can actually answer, then whoever needs it for the record.
+    Type a name or email into **Reviewer 1**. Press **Next Reviewer** to add the next step. Usually: the person who can actually answer, then whoever needs it for the record.
+  </Step>
+  <Step title="Put more than one person in a step when any of them can answer">
+    A step is a **reviewer group**. Type several names into the same step and it's done as soon as **any one** of them responds. Use it for "whoever's on at the architect's office."
   </Step>
   <Step title="Keep it short">
     Every reviewer is a day. Two reviewers who can decide beats five who can comment.
@@ -25,6 +30,10 @@ import { Video } from '/snippets/video.jsx';
     Rearranging mid-review is where things get confusing.
   </Step>
 </Steps>
+
+## Changing the route mid-review
+
+Open the item and find **Review Routing**. Reviewers who already responded sit under **Completed (locked)**. Everyone still to come sits under **Pending reviewers** — add, remove or reorder them there, then **Save reviewers**.
 
 ## Locked reviewers
 

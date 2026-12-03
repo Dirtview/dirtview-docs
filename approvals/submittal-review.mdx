@@ -1,6 +1,6 @@
 ---
-title: "Submittal review: In Review, Outstanding, Approved, Rejected"
-description: "Outstanding is not the same as In Review. What turns a submittal Overdue, and who sees the flag."
+title: "Submittal review: statuses and the reviewer's answer"
+description: "A submittal's status vs. a reviewer's answer — Approved, Approved As Noted, Revise & Resubmit, Rejected — and how to record an answer that came by phone."
 icon: "magnifying-glass"
 ---
 
@@ -9,28 +9,56 @@ import { Video } from '/snippets/video.jsx';
 <Video id="50.6" />
 
 <Warning>
-**In Review and Outstanding are not the same thing.** In Review means somebody has it and is working on it. Outstanding means it's still owed — nobody has it yet.
+**Status and the reviewer's answer are two different things.** A submittal's status says where the document is — Draft, Open, Closed, Void. Each reviewer's answer — Approved, Approved As Noted, Revise & Resubmit, Rejected — says what they decided.
 </Warning>
 
-## The four states
+## The submittal's status
 
-| State | Meaning | Who's holding it |
-| --- | --- | --- |
-| Outstanding | Still owed. Not sent, or sent and not picked up. | You, usually |
-| In Review | A reviewer has it and is working on it | The reviewer |
-| Approved | Cleared. You can build or order to it. | Nobody |
-| Rejected | Not cleared. Fix it and resubmit as a new revision. | You |
+| Status | Meaning |
+| --- | --- |
+| Draft | Saved, not sent. The clock hasn't started |
+| Open | Sent out for review |
+| Closed | Done, on the record |
+| Void | Cancelled (**⋮** → **Void**) |
 
-{/* TODO: confirm whether there is a "revise and resubmit" / "approved as noted" state distinct from Rejected. Most construction workflows have one, and if DirtView does, it belongs in this table. */}
+The **Approval Process** list on the right shows where each reviewer is: **Submitted** (the person who sent it), **In Review** (has the ball now), **Pending** (still to come).
+
+## The reviewer's answer
+
+| Answer | Meaning |
+| --- | --- |
+| Approved | Cleared. You can build or order to it |
+| Approved As Noted | Cleared, with the reviewer's notes. Build or order to the notes, not just the original |
+| Revise & Resubmit | Not cleared yet. Make the changes and send it again |
+| Rejected | Not cleared. Fix it and resubmit as a new revision |
+
+{/* TODO: confirm what Revise & Resubmit and Rejected do to the submittal automatically — does a resubmission bump the Rev badge? */}
+
+## Recording an answer that came by phone or email
+
+Reviewers don't always answer in DirtView. When the ball is with someone who answered another way, press **Upload Response** under their name in **Approval Process**. You're recording it on their behalf — the record shows that you entered it.
+
+- **Updated submittal status** — their answer, from the four above.
+- **Reviewer comments** (required) — what they said.
+- **How did you receive this response?** (required) — **By phone**, **By email**, **In person** or **Other**, with optional details.
+- **Attachments** — the email or marked-up PDF they sent back.
+
+Then **Send**.
+
+## The counts at the top of the list
+
+The Submittals list opens with four counts: **In Review**, **Outstanding**, **Approved** and **Rejected**. They're a quick read on the whole job, not statuses — one submittal can count in more than one.
+
+{/* TODO: confirm exactly what puts a submittal in the Outstanding count. */}
 
 ## Overdue
 
-A submittal goes Overdue when the review time runs out.
+Every submittal has a **Due Date**, set when it's created, and each reviewer has their own due date under **Approval Process**. Past it, the list shows an **Overdue** tag and the date turns red.
 
-{/* TODO: confirm what sets the due date (a project-level review period? a per-submittal date?) and exactly who sees the Overdue flag — the reviewer, the submitter, the PM, all three. The curriculum calls out "who sees the flag" as a specific confusion. */}
+{/* TODO: confirm exactly who sees the Overdue flag and who gets notified — the reviewer, the submitter, the PM, all three. The curriculum calls out "who sees the flag" as a specific confusion. */}
 
 <Tip>
-Outstanding submittals are the quietest way a job falls behind. Nothing is late yet, nobody's been notified, and material isn't ordered. Read the Outstanding list weekly.
+Submittals that are still owed are the quietest way a job falls behind. Material isn't ordered until one comes back Approved or Approved As Noted. Read the list weekly, oldest due date first.
 </Tip>
 
 ## Next

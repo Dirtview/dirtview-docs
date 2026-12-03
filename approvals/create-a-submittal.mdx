@@ -1,6 +1,6 @@
 ---
-title: "Creating a submittal: number, version, revision"
-description: "Three numbers that look alike. How to override the auto-suggested number, and which iteration the list shows you."
+title: "Creating a submittal: number, revision and the required fields"
+description: "Submittal Number vs. Rev, the five required fields, and how to override the auto-suggested number."
 icon: "clipboard-check"
 ---
 
@@ -9,56 +9,66 @@ import { Video } from '/snippets/video.jsx';
 <Video id="50.5" />
 
 <Note>
-**The short version.** Three different numbers, and people mix them up constantly.
+**The short version.** Two numbers: the **Submittal Number** names the item, the **Rev** counts the resubmissions. Five fields are required — Title, Submittal Number, Responsible Contractor, Due Date and Review Routing.
 </Note>
 
-## The three numbers
+## The two numbers
 
-<CardGroup cols={3}>
-  <Card title="Submittal number" icon="hashtag">
-    Identifies the **item** — usually tied to the spec section. It doesn't change.
-  </Card>
-  <Card title="Version" icon="code-branch">
-    Which iteration of that item you sent.
+<CardGroup cols={2}>
+  <Card title="Submittal Number" icon="hashtag">
+    Identifies the **item** — `SUB-001`, `SUB-002`… DirtView fills in the next one. It doesn't change.
   </Card>
   <Card title="Revision" icon="rotate">
-    The resubmission count after a rejection or a "revise and resubmit."
+    The **Rev** badge at the top of the submittal — `Rev 0` for the first time it goes out. The resubmission count after a "revise and resubmit" or a rejection.
   </Card>
 </CardGroup>
 
-{/* TODO: nail down the precise distinction between Version and Revision in the product, with a worked example (e.g. 03 30 00-001, v2, Rev 1) and say which field increments automatically. The curriculum calls these "three numbers that look alike" — the video and this page have to be exact. */}
+The spec section is **not** part of the number. It's a separate field.
+
+{/* TODO: confirm how a resubmission is made and that it bumps Rev 0 → Rev 1. No "Version" field was found on dev — confirm the curriculum's "version" is the same thing as Rev. */}
 
 ## Create it
 
+Submittals → **+ Add**. Fields marked * are required.
+
 <Steps>
-  <Step title="Pick the spec section">
-    From your published spec book. If the list is empty, the book isn't published. → [Uploaded vs. Published](/specifications/upload-a-spec-book)
+  <Step title="Title* and Submittal Type">
+    A name people will recognise in the log. Then the type: **Document**, **Product Data**, **Product Manual**, **Closeout Documents**, **Sample**, **Shop Drawing** or **Other**. Add detail in **Subject** if it needs it.
   </Step>
-  <Step title="Accept or override the suggested number">
-    DirtView suggests the next number. Override it if your GC or the owner requires their own numbering — but then be consistent for the whole job.
+  <Step title="Spec Section">
+    Search for the section this submittal answers to. It comes from your published spec book. It isn't required, but a submittal without one is hard to check and hard to find later. → [Spec sections and submittals](/specifications/spec-sections-and-submittals)
+  </Step>
+  <Step title="Submittal Number* — accept or override">
+    DirtView fills in the next number. Override it if your GC or the owner requires their own numbering — but then be consistent for the whole job.
+  </Step>
+  <Step title="Responsible Contractor*">
+    Who owes this submittal — usually the sub doing the work.
+  </Step>
+  <Step title="Due Date* and who gets a copy">
+    When the review needs to be back. Add anyone who should get a copy without reviewing under **CC / Distribution Group**.
+  </Step>
+  <Step title="Review Routing*">
+    Who reviews it, in what order. → [Review Routing](/approvals/review-routing)
   </Step>
   <Step title="Attach the package">
-    Product data, shop drawings, samples documentation — whatever the section requires.
+    Product data, shop drawings, samples documentation — whatever the section requires. Up to 10 files, 30 MB each.
   </Step>
-  <Step title="Set the review routing">
-    → [Review Routing](/approvals/review-routing)
-  </Step>
-  <Step title="Submit">
-    A draft submittal is not submitted, and the clock hasn't started.
+  <Step title="Create Submittal">
+    Press **Create Submittal**. **Save as Draft** keeps it to finish later — a draft submittal is not submitted, and the clock hasn't started.
   </Step>
 </Steps>
 
 ## Which iteration the list shows
 
-The submittal log shows one row per item — the current iteration, not every version you ever sent. To see the earlier ones, open the submittal and look at its versions.
+The submittal log shows one row per item, filtered by **Status**, **Submittal Type**, **Spec Section** and **Ball In Court**. The current revision is on the **Rev** badge when you open it.
 
-{/* TODO: confirm the log's default behaviour and how to view superseded versions. */}
+{/* TODO: confirm how to view earlier revisions of a submittal. */}
 
 ## Next
 
 <CardGroup cols={2}>
   <Card title="Submittal review" icon="magnifying-glass" href="/approvals/submittal-review">
-    In Review, Outstanding, Approved, Rejected.
+    Approved, Approved As Noted, Revise & Resubmit, Rejected.
   </Card>
   <Card title="Build the register automatically" icon="file-import" href="/ai/extract-tools">
     Submittal Extract reads the spec book for you.
