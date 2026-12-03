@@ -80,7 +80,7 @@ a[class*="card"]:hover {
   :root {
     --dv-nav-h: 64px;
     --dv-nav-gap: 32px;              /* space between the bar and page content */
-    --dv-demo-w: 136px;              /* Book a Demo button */
+    --dv-demo-w: 148px;              /* Book a Demo button */
     --dv-lang-w: 132px;              /* language picker */
     --dv-search-w: max(180px, min(560px, calc(100% - 860px))); /* leaves room for the right-side controls */
   }
@@ -179,7 +179,7 @@ a[class*="card"]:hover {
   /* Book a Demo (docs.json navbar.primary), top right, as a filled button. */
   #sidebar li[id="https://dirtview.com/contact"] {
     position: fixed !important;
-    top: 14px;
+    top: 12px;
     right: 24px;
     width: var(--dv-demo-w) !important;
     z-index: 41;
@@ -190,18 +190,20 @@ a[class*="card"]:hover {
     align-items: center;
     justify-content: center;
     gap: 6px;
-    height: 36px;
-    padding: 0 16px !important;
-    border-radius: 10px;
+    height: 40px;
+    padding: 0 22px !important;
+    border-radius: 9999px;           /* pill */
     background: var(--dv-brown) !important;
     color: #FFFFFF !important;
-    font-weight: 600;
+    font-size: 15px;
+    font-weight: 700;
     white-space: nowrap;
     transition: background-color 160ms ease;
   }
 
   #sidebar li[id="https://dirtview.com/contact"] > a * {
     color: #FFFFFF !important;
+    font-weight: 700 !important;
   }
 
   #sidebar li[id="https://dirtview.com/contact"] > a svg {
